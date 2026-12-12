@@ -1,0 +1,46 @@
+# 1980s time tunnel
+
+A 3D page that flies from 1980 to 1989 through every event in the store, plus the store itself.
+
+## Files
+- `index.html` — the tunnel page (three.js r128). It reads the two data files below.
+- `data/events.json` — the events, one per line. Each has `id`, `date`, `precision` (day, month or year), `cat`,
+  `title`, `text`, `image` (null for now: photo placeholders), `prov` (which source set each field),
+  `sources` (every source that reports it, with its ref) and `history` (replaced versions).
+- `data/sources.json` — the sources, each with a `quality` from 1 (weak) to 5 (authoritative).
+- `tools/ingest.py` — adds a new source and merges it.
+- `reports/` — one report per ingest: added, upgraded, corroborated, conflicts.
+- `inbox/` — drop new source files here.
+
+Categories: w World & politics, m Music, s Film & TV, p Sports, t Science & tech, c Crime, d Disasters, o Business & oddities.
+
+## Adding a source
+    python3 tools/ingest.py inbox/wikipedia-1983.json --source wiki-1983 \
+      --name "Wikipedia, 1983 in the United States" --kind web --url https://en.wikipedia.org/wiki/1983_in_the_United_States --quality 4
+    python3 tools/ingest.py inbox/file.json --source wiki-1983 --dry-run   # preview first
+
+Input: `.json` array of {date, cat, title, text, ref?, image?, match?}, `.csv` with those headers,
+or `.txt` lines `date|cat|title|text|ref`. `match` forces a merge into an existing event id.
+
+Merge rule: an incoming record matches an event by date (within ~45 days, wider for month or year dates)
+and title-word overlap. A field is replaced only when the new source's quality is higher than the source
+that set it (or the field is empty, or the new date is more exact at equal quality). The old value goes
+into `history`. Unmatched records become new events. Then republish index.html + data/ to the artifact.
+
+## Seed
+475 events from Weird History, "Timeline: The 80s" (quality 2), ingested 2026-12-11.
+Artifact: 1980s time tunnel (slug in project memory).
+
+## Versions
+- 0.01: fixed 45° slice per category, fixed time scale. Frozen copy in versions/0.01 and its own artifact ("1980s time tunnel 0.01").
+- 0.1 (main artifact): visible categories share the full circle (cards glide when filters change); elastic time
+  (0.6 units per day + 7 units per visible event, spread over ±2 days) so busy weeks stretch; cards placed nearest
+  their slice centre without touching any card within 11 units of depth. Playback moves at constant depth speed,
+  so time slows through busy stretches.
+- 0.2 (artifact "1980s night drive 0.2", files in versions/0.2): a different design. Night drive down a neon highway; events are
+  roadside billboards (DOM buttons scaled by a hand-rolled perspective, no WebGL), road and sky on 2D canvas, controls on a
+  car dashboard (VFD date, radio-dial year tuner, preset keys for categories). Same layout rules as 0.1, applied to the arch of
+  sky above the road. Fonts are shipped as files in fonts/ (Tilt Neon, Barlow Condensed, Barlow, Orbitron, DSEG14; all OFL).
+
+Version naming (Murat): 0.01, 0.02, 0.03 ... continue the first tunnel idea; 0.2, 0.21, 0.22 ... continue the night-drive design.
+Each kept version gets its own artifact and a frozen copy in versions/.
