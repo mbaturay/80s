@@ -74,7 +74,8 @@ h1{margin:0;font:30px/1 var(--vt);color:var(--osd)}
 #chips{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:0;border:3px solid var(--osd);padding:0;overflow:visible}
 .chip{min-height:60px;padding:6px 8px;border:0;border-radius:0;background:var(--k);color:var(--kt);font:22px/.95 var(--vt);text-transform:uppercase;text-align:left;display:flex;align-items:flex-end}
 .chip[aria-pressed=false]{background:#1a1b2e;color:#9a9fc4;text-decoration:line-through;box-shadow:inset 0 6px 0 var(--k)}
-.chip:focus-visible{outline-offset:-3px;position:relative;z-index:1}
+.chip:focus-visible{outline-offset:-6px;box-shadow:inset 0 0 0 3px #0a0b1a;position:relative;z-index:1}
+.chip[aria-pressed=false]:focus-visible{box-shadow:inset 0 6px 0 var(--k),inset 0 0 0 3px #0a0b1a}
 #scrub{position:relative;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;height:72px;padding:8px 8px 2px;border:3px solid var(--osd);background:rgba(10,11,26,.88);cursor:pointer;touch-action:none}
 .yr{display:flex;flex-direction:column;justify-content:flex-end;gap:2px}
 .bars{flex:1;display:flex;align-items:flex-end;gap:2px}
@@ -381,7 +382,7 @@ function hud(){
  if(key===lastMonth)return;lastMonth=key;
  $("when").textContent=day<0?"1980":`${MON[d.getUTCMonth()].toUpperCase()}. ${d.getUTCFullYear()}`;
  const n=EV.filter(e=>e.day<=day&&shown(e)).length,tot=EV.filter(shown).length;
- $("count").textContent=`${n}/${tot} events passed`;
+ $("count").textContent=`${n}/${tot} events passed`;tapeNo();
  document.querySelectorAll(".yr").forEach((el,i)=>el.classList.toggle("on",1980+i===d.getUTCFullYear()&&day>=0));
  $("scrub").setAttribute("aria-valuenow",d.getUTCFullYear());$("scrub").setAttribute("aria-valuetext",$("when").textContent);
 }
@@ -401,7 +402,7 @@ function open(e,fly=true){
  if(fly)flyTo(e);
  const c=document.createElement("canvas");c.width=800;c.height=472;freezeFrame(c.getContext("2d"),e,800,472);$("pic").src=c.toDataURL("image/png");
  $("pic").alt="Placeholder freeze-frame for a visual of "+e.title;
- const vis=EV.filter(shown);$("idx").textContent=`Tape ${vis.indexOf(e)+1} of ${vis.length}`;
+ tapeNo();
  $("ttl").textContent=e.title;
  $("date").innerHTML=esc(fmt(e))+(e.precision!=="day"?"<small>(exact day unknown)</small>":"");
  $("cat").innerHTML=`<span class="sw" style="--k:${COL[e.cat]}"></span>${esc(CATS[e.cat])}`;
@@ -410,6 +411,7 @@ function open(e,fly=true){
  $("panel").classList.add("open");
  try{history.replaceState(null,"","#"+e.id)}catch(_){}
 }
+function tapeNo(){if(!sel)return;const vis=EV.filter(shown);$("idx").textContent=`Tape ${vis.indexOf(sel)+1} of ${vis.length}`}
 function closeP(){$("panel").classList.remove("open");sel=null;try{history.replaceState(null,"",location.pathname+location.search)}catch(_){}}
 function step(dir){const vis=EV.filter(shown);if(!vis.length)return;let i=sel?vis.indexOf(sel):-1;
  if(i<0){i=dir>0?vis.findIndex(e=>e.day>day+31):vis.findLastIndex(e=>e.day<day+29);if(i<0)i=dir>0?vis.length-1:0}else i=Math.max(0,Math.min(vis.length-1,i+dir));
