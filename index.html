@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Permanent+Marker&family=VT323&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--px:clamp(1px,min(100vw / 1440,100vh / 900),1.8px);--bg:#0a0b1a;--osd:#f4f4ec;--blue:#1d2bd6;--yellow:#ffe94a;--red:#ff4a3e;--cyan:#3fd4d4;--pink:#ff4a8a;
+:root{color-scheme:dark;--px:clamp(1px,min(100vw / 1440,100vh / 900),1.8px);--pw:min(calc(420*var(--px)),100%);--bg:#0a0b1a;--osd:#f4f4ec;--blue:#1d2bd6;--yellow:#ffe94a;--red:#ff4a3e;--cyan:#3fd4d4;--pink:#ff4a8a;
 --label:#f1eee4;--ink:#1a1a24;--ink-mute:#55556a;--placeholder:#c5cbff;
 --w:#e8e8e2;--o:#e6de3a;--t:#3fd4d4;--p:#46cf52;--d:#f09a30;--m:#dc50d6;--c:#e04a3e;--s:#4a63f0;
 --vt:VT323,'Courier New',monospace;--marker:'Permanent Marker','Comic Sans MS',cursive;--type:'Courier Prime','Courier New',monospace}
@@ -85,7 +85,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 #head{position:absolute;top:0;bottom:calc(24*var(--px));width:calc(3*var(--px));margin-left:calc(-1.5*var(--px));background:var(--red);pointer-events:none}
 #head::before{content:"";position:absolute;top:calc(-3*var(--px));left:50%;margin-left:calc(-9*var(--px));width:calc(18*var(--px));height:calc(12*var(--px));background:var(--red);clip-path:polygon(0 0,100% 0,50% 100%)}
 /* details panel: tape label */
-.side{position:fixed;top:0;right:0;bottom:0;width:min(calc(420*var(--px)),100%);background:var(--label);color:var(--ink);font-family:var(--type);overflow-y:auto;padding:0;display:flex;flex-direction:column;transform:translateX(102%);transition:transform .3s;z-index:6}
+.side{position:fixed;top:0;right:0;bottom:0;width:var(--pw);background:var(--label);color:var(--ink);font-family:var(--type);overflow-y:auto;padding:0;display:flex;flex-direction:column;transform:translateX(102%);transition:transform .3s;z-index:6}
 .side.open{transform:none}
 .side::before{content:"";flex:none;height:calc(12*var(--px));background:linear-gradient(90deg,var(--w) 0 12.5%,var(--o) 0 25%,var(--t) 0 37.5%,var(--p) 0 50%,var(--d) 0 62.5%,var(--m) 0 75%,var(--c) 0 87.5%,var(--s) 0)}
 .lab{flex:1 0 auto;display:flex;flex-direction:column;gap:calc(14*var(--px));padding:calc(14*var(--px)) calc(24*var(--px)) calc(24*var(--px))}
@@ -112,6 +112,12 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 .nav button:hover{background:var(--blue)}
 #prev::before,#next::after{content:"";width:calc(20*var(--px));height:calc(14*var(--px));flex:none;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 14'%3E%3Cpath d='M10 0v14L0 7zM20 0v14L10 7z' fill='%23f4f4ec'/%3E%3C/svg%3E")}
 #next::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 14'%3E%3Cpath d='M0 0l10 7-10 7zM10 0l10 7-10 7z' fill='%23f4f4ec'/%3E%3C/svg%3E")}
+/* wide screens: controls and footer end at the open panel's left edge, moving with it */
+@media(min-width:701px){
+ .top,.foot{transition:right .3s}
+ body.po .top{right:calc(var(--pw) + max(2.5vw,calc(16*var(--px))))}
+ body.po .foot{right:var(--pw)}
+}
 @media(max-width:700px){
  .hud{max-width:none;right:0;padding-top:calc(118*var(--px))}
  .top{left:calc(16*var(--px));right:calc(16*var(--px));width:auto}
@@ -120,7 +126,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
  .chip{min-height:calc(48*var(--px));font-size:calc(19*var(--px))}
  .side{top:auto;height:56%;width:100%;transform:translateY(102%)}
 }
-@media(prefers-reduced-motion:reduce){.side{transition:none}#track{animation:none}}
+@media(prefers-reduced-motion:reduce){.side,.top,.foot{transition:none}#track{animation:none}}
 </style>
 </head>
 <body>
@@ -409,11 +415,11 @@ function open(e,fly=true){
  $("cat").innerHTML=`<span class="sw" style="--k:${COL[e.cat]}"></span>${esc(CATS[e.cat])}`;
  $("notes").textContent=e.text||"";
  $("srcs").innerHTML=(e.sources||[]).map(s=>{const S=SRC[s.src];if(!S)return"";let u=S.url;if(/^t=\d+$/.test(s.ref||""))u+=(u.includes("?")?"&":"?")+s.ref;return`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(S.name)}</a>`}).join("");
- $("panel").classList.add("open");
+ $("panel").classList.add("open");document.body.classList.add("po");
  try{history.replaceState(null,"","#"+e.id)}catch(_){}
 }
 function tapeNo(){if(!sel)return;const vis=EV.filter(shown);$("idx").textContent=`Tape ${vis.indexOf(sel)+1} of ${vis.length}`}
-function closeP(){$("panel").classList.remove("open");sel=null;try{history.replaceState(null,"",location.pathname+location.search)}catch(_){}}
+function closeP(){$("panel").classList.remove("open");document.body.classList.remove("po");sel=null;try{history.replaceState(null,"",location.pathname+location.search)}catch(_){}}
 function step(dir){const vis=EV.filter(shown);if(!vis.length)return;let i=sel?vis.indexOf(sel):-1;
  if(i<0){i=dir>0?vis.findIndex(e=>e.day>day+31):vis.findLastIndex(e=>e.day<day+29);if(i<0)i=dir>0?vis.length-1:0}else i=Math.max(0,Math.min(vis.length-1,i+dir));
  open(vis[i])}
@@ -522,7 +528,7 @@ async function start(data){
   const [ev,src]=await Promise.all([getJSON("data/events.json","events"),getJSON("data/sources.json","sources")]);
   ev.forEach(e=>e.day=dayOf(e));ev.sort((a,b)=>a.day-b.day);EV=ev;src.forEach(s=>SRC[s.id]=s);
   await Promise.race([Promise.all(["44px VT323","48px VT323","420px VT323"].map(f=>document.fonts.load(f))),new Promise(r=>setTimeout(r,2500))]);
-  EV.forEach(e=>e.alpha=shown(e)?1:0);relayout(true);build();sceneZ();chips();scrubBars();bind();syncPlay();trackPos();
+  EV.forEach(e=>e.alpha=shown(e)?1:0);relayout(true);build();sceneZ();chips();scrubBars();bind();syncPlay();trackPos();new ResizeObserver(trackPos).observe(document.querySelector(".foot"));
   if(data&&typeof data.day==="number")day=target=clampD(data.day);
   window.claude?.hot?.snapshot?.(()=>({day}));
   fromHash();
