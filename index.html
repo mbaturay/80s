@@ -448,8 +448,8 @@ function frame(now){
   g.children[0].material.color.copy(NEAR).lerp(FAR,Math.max(0,Math.min(1,(d-30)/220)));
   const op=Math.max(.3,Math.min(.75,.3+.06*i))*Math.max(0,Math.min(1,12-i)); // deepest frame fades in, so the wrap never pops
   for(let j=1;j<4;j++)g.children[j].material.opacity=op;
-  // keep the edge ~STROKE px wide and the colour fringe ~FRINGE px out, like the reference (px measured on a 1200x900 frame)
-  const wpp=2*d*Math.tan(THREE.MathUtils.degToRad(cam.fov/2))/innerHeight*Math.max(innerWidth/1200,innerHeight/900);
+  // colour fringe ±FRINGE and edge STROKE in design px (the CSS --px factor) at this frame's depth, so both stay constant on screen
+  const wpp=pxScale()*2*d*Math.tan(THREE.MathUtils.degToRad(cam.fov/2))/innerHeight;
   const fr=wpp*FR.FRINGE;for(let j=1;j<4;j++)g.children[j].position.x=g.children[j].userData.dx*fr;
   const w=wpp*FR.STROKE/2;if(Math.abs(w-fr2[n+4])>w*.01){fr2[n+4]=w;const a=g.children[1].geometry.attributes.position,A=a.array,{P,N}=EDGE;
    for(let k=0;k<P.length;k++){A[6*k]=P[k].x-N[k].x*w;A[6*k+1]=P[k].y-N[k].y*w;A[6*k+2]=0;A[6*k+3]=P[k].x+N[k].x*w;A[6*k+4]=P[k].y+N[k].y*w;A[6*k+5]=0}
