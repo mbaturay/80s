@@ -8,5 +8,15 @@
   "added": "2026-12-11",
   "notes": "Events taken from the video transcript. Dates as the narration gives them, a few clear slips corrected; ref is the estimated time in the video.",
   "events": 475
+ },
+ {
+  "id": "wikipedia-images",
+  "name": "Wikipedia / Wikimedia Commons (event pictures)",
+  "kind": "web",
+  "url": "https://en.wikipedia.org",
+  "quality": 3,
+  "added": "2026-12-12",
+  "notes": "",
+  "events": 59
  }
 ]

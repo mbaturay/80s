@@ -94,6 +94,8 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 #close{min-height:calc(44*var(--px));padding:0 calc(16*var(--px));border:calc(2*var(--px)) solid var(--ink);border-radius:calc(6*var(--px));background:transparent;color:var(--ink);font:700 calc(14*var(--px))/1 var(--type);letter-spacing:.08em;text-transform:uppercase}
 #close:hover{background:var(--ink);color:var(--label)}
 .side :focus-visible{outline-color:var(--ink);box-shadow:0 0 0 calc(6*var(--px)) var(--yellow)}
+#credit{margin:calc(-8*var(--px)) 0 0;font:calc(12*var(--px))/1.4 var(--type);color:var(--ink-mute)}
+#credit a{color:inherit}
 #pic{width:100%;aspect-ratio:332/196;display:block;border-radius:calc(14*var(--px))}
 .fld{display:flex;flex-direction:column;gap:calc(2*var(--px));padding-bottom:calc(6*var(--px));border-bottom:calc(2*var(--px)) solid rgba(26,26,36,.3)}
 .fld.big{padding-bottom:calc(8*var(--px))}
@@ -136,7 +138,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 <div id="load">Loading the decade…</div>
 <div class="hud">
  <div id="mode"></div>
- <div class="ttl"><h1>1980s time tunnel</h1> <span class="ver">v0.1</span></div>
+ <div class="ttl"><h1>1980s time tunnel</h1> <span class="ver">rewind v3</span></div>
  <div id="when">1980</div>
  <p id="count"></p>
 </div>
@@ -154,6 +156,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
  <div class="lab">
   <div class="row"><span id="idx"></span><button id="close">Close</button></div>
   <img id="pic" alt="">
+  <p id="credit" hidden></p>
   <div class="fld big"><div class="cap">Title</div><h2 id="ttl"></h2></div>
   <div class="two">
    <div class="fld"><div class="cap">Date</div><div class="hand" id="date"></div></div>
@@ -210,17 +213,33 @@ function placeholder(x,e,W,H){
  for(let i=0;i<n;i++){const w=(60+R()*160)*u;x.fillRect(R()*(W-w),(34+R()*(H/u-46))*u,w,6*u)}
 }
 const mixHex=(a,b,t)=>{const A=parseInt(a.slice(1),16),B=parseInt(b.slice(1),16),c=s=>Math.round(((A>>s)&255)*t+((B>>s)&255)*(1-t));return`rgb(${c(16)},${c(8)},${c(0)})`};
+/* event pictures: local files named by e.image, loaded once, drawn when ready */
+const IMG={};
+function imgFor(e,onload){
+ if(!e.image)return null;let r=IMG[e.id];
+ if(!r){r=IMG[e.id]={im:new Image(),ok:false,wait:[]};r.im.onload=()=>{r.ok=true;r.wait.splice(0).forEach(f=>f())};r.im.onerror=()=>{r.wait.length=0};r.im.src=e.image}
+ if(r.ok)return r.im;if(onload)r.wait.push(onload);return null;
+}
+// the picture fitted whole over a dimmed, enlarged copy of itself, like a still on a TV
+function drawPic(x,im,X,Y,W,H){
+ const iw=im.naturalWidth,ih=im.naturalHeight,cs=Math.max(W/iw,H/ih),fs=Math.min(W/iw,H/ih);
+ x.save();x.beginPath();x.rect(X,Y,W,H);x.clip();
+ x.filter="blur(6px) brightness(.45) saturate(.8)";x.drawImage(im,X+(W-iw*cs*1.1)/2,Y+(H-ih*cs*1.1)/2,iw*cs*1.1,ih*cs*1.1);x.filter="none";
+ x.drawImage(im,X+(W-iw*fs)/2,Y+(H-ih*fs)/2,iw*fs,ih*fs);
+ x.restore();
+}
 function freezeFrame(x,e,W,H){
- const u=W/332;
+ const u=W/332,im=imgFor(e);
  rr(x,0,0,W,H,14*u);x.save();x.clip();
  x.fillStyle=mixHex(COL[e.cat],"#0a0b1a",.45);x.fillRect(0,0,W,H);
- x.strokeStyle="rgba(244,244,236,.35)";x.lineWidth=1.5*u;
- [[240,140,10,-3],[160,92,7,1],[96,56,5,5]].forEach(([w,h,r,a])=>{x.save();x.translate(W/2,H/2);x.rotate(a*Math.PI/180);rr(x,-w/2*u,-h/2*u,w*u,h*u,r*u);x.stroke();x.restore()});
- x.fillStyle="rgba(0,0,0,.35)";for(let y=0;y<H;y+=4*u)x.fillRect(0,y,W,1.5*u);
+ if(im)drawPic(x,im,0,0,W,H);
+ else{x.strokeStyle="rgba(244,244,236,.35)";x.lineWidth=1.5*u;
+ [[240,140,10,-3],[160,92,7,1],[96,56,5,5]].forEach(([w,h,r,a])=>{x.save();x.translate(W/2,H/2);x.rotate(a*Math.PI/180);rr(x,-w/2*u,-h/2*u,w*u,h*u,r*u);x.stroke();x.restore()})}
+ x.fillStyle=im?"rgba(0,0,0,.22)":"rgba(0,0,0,.35)";for(let y=0;y<H;y+=4*u)x.fillRect(0,y,W,1.5*u);
  x.font=`${26*u}px VT323, monospace`;
  const t=(s,X,Y,al)=>{x.textAlign=al||"left";x.fillStyle="#000";x.fillText(s,X+2*u,Y+2*u);x.fillStyle="#f4f4ec";x.fillText(s,X,Y)};
  t("PAUSE",18*u,36*u);x.fillRect(82*u,19*u,5*u,18*u);x.fillRect(91*u,19*u,5*u,18*u);
- t("VISUAL TO COME",W/2,106*u,"center");t(osd(e),18*u,176*u);
+ if(!im)t("VISUAL TO COME",W/2,106*u,"center");t(osd(e),18*u,176*u);
  x.restore();x.textAlign="left";
 }
 function wrap(x,t,max,lines){
@@ -231,10 +250,17 @@ function wrap(x,t,max,lines){
  return out;
 }
 function cardCanvas(e){
- const c=document.createElement("canvas");c.width=400;c.height=300;const x=c.getContext("2d");
+ const c=document.createElement("canvas");c.width=400;c.height=300;drawCard(c.getContext("2d"),e);return c;
+}
+function drawCard(x,e){
+ const im=imgFor(e);
+ x.clearRect(0,0,400,300);
  rr(x,0,0,400,300,20);x.save();x.clip();
  x.fillStyle="#0a0b1a";x.fillRect(0,0,400,300);
- placeholder(x,e,400,186);
+ if(im){drawPic(x,im,0,28,400,158);
+  const g=x.createLinearGradient(0,28,0,110);g.addColorStop(0,"rgba(10,11,26,.75)");g.addColorStop(1,"rgba(10,11,26,0)");x.fillStyle=g;x.fillRect(0,28,400,82);
+  x.fillStyle="rgba(0,0,0,.2)";for(let y=28;y<186;y+=4)x.fillRect(0,y,400,1.5)}
+ else placeholder(x,e,400,186);
  x.fillStyle=COL[e.cat];x.fillRect(0,0,400,28);
  x.font="44px VT323, monospace";const d=osd(e);
  x.fillStyle="#000";x.fillText(d,25,87);x.fillStyle="#f4f4ec";x.fillText(d,22,84);
@@ -242,7 +268,6 @@ function cardCanvas(e){
  wrap(x,e.title.toUpperCase(),356,2).forEach((l,i)=>x.fillText(l,22,236+i*44));
  x.restore();
  x.strokeStyle="#f4f4ec";x.lineWidth=6;rr(x,3,3,394,294,17);x.stroke();
- return c;
 }
 function gateCanvas(t){
  const c=document.createElement("canvas");c.width=1024;c.height=768;const x=c.getContext("2d");
@@ -257,7 +282,7 @@ function gateCanvas(t){
 }
 
 /* ---------- 3D ---------- */
-let EV=[],SRC={},R,scene,cam,cardGeo,live=new Map(),gates=[],frames=[],ray,ptr=new THREE.Vector2(9,9),hover=null,sel=null;
+let EV=[],SRC={},CREDITS={},R,scene,cam,cardGeo,live=new Map(),gates=[],frames=[],ray,ptr=new THREE.Vector2(9,9),hover=null,sel=null;
 // video-feedback frames: D0 depth of the reference window, G depth ratio between frames, FLOW travel per frame, TILT/TWIST roll in degrees
 let EDGE,frameW=new Float32Array(17);const FR={D0:39.5,G:1.25,FLOW:40,TILT:8,TWIST:2.2,STROKE:2,FRINGE:3,GATE_MAX:235},NEAR=new THREE.Color("#0a0b1a"),FAR=new THREE.Color("#3038b0");
 const spiralRoll=(d,d0)=>THREE.MathUtils.degToRad(FR.TILT-FR.TWIST*Math.log(d/d0)/Math.log(FR.G));
@@ -419,6 +444,7 @@ function makeCard(e){
  const t=new THREE.CanvasTexture(cardCanvas(e));t.anisotropy=Math.min(8,R.capabilities.getMaxAnisotropy());
  const m=new THREE.Mesh(cardGeo,new THREE.MeshBasicMaterial({map:t,transparent:true,opacity:e.alpha}));
  const p=xyz(e.cur);m.position.set(...p);m.lookAt(0,0,p[2]+50);m.userData.e=e;scene.add(m);live.set(e,m);
+ if(e.image&&!imgFor(e))imgFor(e,()=>{if(live.get(e)===m){drawCard(t.image.getContext("2d"),e);t.needsUpdate=true}});
 }
 function drop(e){const m=live.get(e);scene.remove(m);m.material.map.dispose();m.material.dispose();live.delete(e)}
 function stream(){
@@ -460,8 +486,11 @@ function chips(){
 function open(e,fly=true){
  sel=e;playing=false;syncPlay();
  if(fly)flyTo(e);
- const c=document.createElement("canvas");c.width=800;c.height=472;freezeFrame(c.getContext("2d"),e,800,472);$("pic").src=c.toDataURL("image/png");
- $("pic").alt="Placeholder freeze-frame for a visual of "+e.title;
+ const c=document.createElement("canvas");c.width=800;c.height=472;freezeFrame(c.getContext("2d"),e,800,472);$("pic").src=c.toDataURL("image/jpeg",.9);
+ if(e.image&&!imgFor(e))imgFor(e,()=>{if(sel===e){freezeFrame(c.getContext("2d"),e,800,472);$("pic").src=c.toDataURL("image/jpeg",.9)}});
+ const cr=CREDITS[e.id];$("credit").hidden=!cr;
+ if(cr)$("credit").innerHTML=`Picture: <a href="${esc(cr.page)}" target="_blank" rel="noopener">${esc(cr.author||"Wikipedia")}</a>, ${esc(cr.license)}${cr.kind==="cover"?" (cover art)":""}`;
+ $("pic").alt=e.image?(CREDITS[e.id]?.kind==="cover"?"Cover art for ":"Picture for ")+e.title:"Placeholder freeze-frame for a visual of "+e.title;
  tapeNo();
  $("ttl").textContent=e.title;
  $("date").innerHTML=esc(fmt(e))+(e.precision!=="day"?"<small>(exact day unknown)</small>":"");
@@ -581,6 +610,7 @@ function fromHash(){const id=decodeURIComponent(location.hash.slice(1));const e=
 async function start(data){
  try{
   const [ev,src]=await Promise.all([getJSON("data/events.json","events"),getJSON("data/sources.json","sources")]);
+  try{const r=await fetch("images/credits.json");if(r.ok)CREDITS=await r.json()}catch(_){}
   ev.forEach(e=>e.day=dayOf(e));ev.sort((a,b)=>a.day-b.day);EV=ev;src.forEach(s=>SRC[s.id]=s);
   await Promise.race([Promise.all(["44px VT323","48px VT323","420px VT323"].map(f=>document.fonts.load(f))),new Promise(r=>setTimeout(r,2500))]);
   EV.forEach(e=>e.alpha=shown(e)?1:0);relayout(true);build();sceneZ();chips();scrubBars();bind();syncPlay();trackPos();new ResizeObserver(trackPos).observe(document.querySelector(".foot"));

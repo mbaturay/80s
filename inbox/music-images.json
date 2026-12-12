@@ -1,0 +1,533 @@
+[
+ {
+  "match": "1980-01-16-paul-mccartney-busted-in-tokyo",
+  "date": "1980-01-16",
+  "cat": "m",
+  "title": "Paul McCartney busted in Tokyo",
+  "text": "McCartney is arrested in Japan for marijuana possession, spends nine days in jail and is deported on January 25.",
+  "image": "images/music/1980-01-16-paul-mccartney-busted-in-tokyo.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Paul_McCartney_930-6404_(cropped).jpg"
+ },
+ {
+  "match": "1980-01-19-the-wall-tops-the-charts",
+  "date": "1980-01-19",
+  "cat": "m",
+  "title": "The Wall tops the charts",
+  "text": "Pink Floyd's The Wall hits No. 1 on Billboard and goes on to sell over 30 million copies, the bestselling double album ever.",
+  "image": "images/music/1980-01-19-the-wall-tops-the-charts.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:The_Wall_Cover.svg"
+ },
+ {
+  "match": "1980-07-02-grateful-dead-members-arrested",
+  "date": "1980-07-02",
+  "cat": "m",
+  "title": "Grateful Dead members arrested",
+  "text": "Bob Weir, Mickey Hart and their manager are booked for inciting a riot after protesting a fan's arrest in San Diego.",
+  "image": "images/music/1980-07-02-grateful-dead-members-arrested.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Grateful_Dead_(1970)_(high_quality).png"
+ },
+ {
+  "match": "1980-09-25-john-bonham-dies",
+  "date": "1980-09-25",
+  "cat": "m",
+  "title": "John Bonham dies",
+  "text": "Led Zeppelin's drummer dies after a day of heavy drinking; the band breaks up on December 4.",
+  "image": "images/music/1980-09-25-john-bonham-dies.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:John_Bonham_1975.jpg"
+ },
+ {
+  "match": "1980-12-08-john-lennon-is-killed",
+  "date": "1980-12-08",
+  "cat": "m",
+  "title": "John Lennon is killed",
+  "text": "Lennon is shot outside the Dakota in New York, hours after signing an album for his killer.",
+  "image": "images/music/1980-12-08-john-lennon-is-killed.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_(color)_(cropped).jpg"
+ },
+ {
+  "match": "1981-02-12-rush-releases-moving-pictures",
+  "date": "1981-02-12",
+  "cat": "m",
+  "title": "Rush releases Moving Pictures",
+  "text": "Air drumming is never the same.",
+  "image": "images/music/1981-02-12-rush-releases-moving-pictures.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Moving_Pictures.jpg"
+ },
+ {
+  "match": "1981-05-11-bob-marley-dies",
+  "date": "1981-05-11",
+  "cat": "m",
+  "title": "Bob Marley dies",
+  "text": "Marley dies of melanoma at 36.",
+  "image": "images/music/1981-05-11-bob-marley-dies.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Bob_Marley_circa_1976_(cropped).jpg"
+ },
+ {
+  "match": "1981-05-16-bette-davis-eyes-hits-no-1",
+  "date": "1981-05-16",
+  "cat": "m",
+  "title": "Bette Davis Eyes hits No. 1",
+  "text": "Kim Carnes's hit stays on top for nine weeks.",
+  "image": "images/music/1981-05-16-bette-davis-eyes-hits-no-1.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Kim_Carnes_BDE.jpg"
+ },
+ {
+  "match": "1981-09-28-physical-is-released",
+  "date": "1981-09-28",
+  "cat": "m",
+  "title": "Physical is released",
+  "text": "Olivia Newton-John's single holds No. 1 for 10 weeks, an '80s record.",
+  "image": "images/music/1981-09-28-physical-is-released.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Physical_(Olivia_Newton-John_single)_coverart.jpg"
+ },
+ {
+  "match": "1981-10-09-prince-booed-off-the-stones-stage",
+  "date": "1981-10-09",
+  "cat": "m",
+  "title": "Prince booed off the Stones' stage",
+  "text": "Opening for the Rolling Stones in LA, Prince is pelted with bottles and food.",
+  "image": "images/music/1981-10-09-prince-booed-off-the-stones-stage.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Prince_promo_picture_(1988;_cropped_and_retouched).png"
+ },
+ {
+  "match": "1981-10-28-metallica-forms",
+  "date": "1981-10-28",
+  "cat": "m",
+  "title": "Metallica forms",
+  "text": "The band plays its first gig on March 14, 1982 in Anaheim.",
+  "image": "images/music/1981-10-28-metallica-forms.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Metallica_1983_press_photo_(cropped).jpg"
+ },
+ {
+  "match": "1982-01-19-i-love-rock-n-roll",
+  "date": "1982-01-19",
+  "cat": "m",
+  "title": "I Love Rock 'n' Roll",
+  "text": "Joan Jett and the Blackhearts' cover is released and climbs to No. 1.",
+  "image": "images/music/1982-01-19-i-love-rock-n-roll.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Arrows_I_Love_Rock_n_Roll.jpg"
+ },
+ {
+  "match": "1982-01-20-ozzy-bites-the-head-off-a-bat",
+  "date": "1982-01-20",
+  "cat": "m",
+  "title": "Ozzy bites the head off a bat",
+  "text": "A fan throws a real bat on stage in Des Moines.",
+  "image": "images/music/1982-01-20-ozzy-bites-the-head-off-a-bat.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Ozzy_Osbourne_in_1970_(medium-sized_crop).jpg"
+ },
+ {
+  "match": "1982-02-06-centerfold-hits-no-1",
+  "date": "1982-02-06",
+  "cat": "m",
+  "title": "Centerfold hits No. 1",
+  "text": "The J. Geils Band stays on top for six weeks.",
+  "image": "images/music/1982-02-06-centerfold-hits-no-1.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Centerfold.jpg"
+ },
+ {
+  "match": "1982-02-17-thelonious-monk-dies",
+  "date": "1982-02-17",
+  "cat": "m",
+  "title": "Thelonious Monk dies",
+  "text": "The jazz legend dies.",
+  "image": "images/music/1982-02-17-thelonious-monk-dies.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Thelonious_Monk,_Minton%27s_Playhouse,_New_York,_N.Y.,_ca._Sept._1947_(William_P._Gottlieb_06191).jpg"
+ },
+ {
+  "match": "1982-03-pac-man-fever",
+  "date": "1982-03",
+  "cat": "m",
+  "title": "Pac-Man Fever",
+  "text": "The novelty song reaches No. 9 and sells over a million copies.",
+  "image": "images/music/1982-03-pac-man-fever.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Pac-Man_Fever_by_Buckner_and_Garcia_1981_US_vinyl_A-side.jpg"
+ },
+ {
+  "match": "1982-11-30-thriller-is-released",
+  "date": "1982-11-30",
+  "cat": "m",
+  "title": "Thriller is released",
+  "text": "It becomes the bestselling album of all time.",
+  "image": "images/music/1982-11-30-thriller-is-released.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Michael_Jackson_-_Thriller.png"
+ },
+ {
+  "match": "1983-02-04-karen-carpenter-dies",
+  "date": "1983-02-04",
+  "cat": "m",
+  "title": "Karen Carpenter dies",
+  "text": "The singer dies after years of anorexia.",
+  "image": "images/music/1983-02-04-karen-carpenter-dies.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Karen_Carpenter_in_1972_White_House.png"
+ },
+ {
+  "match": "1983-02-11-total-eclipse-of-the-heart",
+  "date": "1983-02-11",
+  "cat": "m",
+  "title": "Total Eclipse of the Heart",
+  "text": "Bonnie Tyler's ballad is released and later hits No. 1.",
+  "image": "images/music/1983-02-11-total-eclipse-of-the-heart.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Total_Eclipse_of_the_Heart_-_single_cover.jpg"
+ },
+ {
+  "match": "1983-02-26-thriller-reaches-no-1",
+  "date": "1983-02-26",
+  "cat": "m",
+  "title": "Thriller reaches No. 1",
+  "text": "It stays on top for 37 weeks.",
+  "image": "images/music/1983-02-26-thriller-reaches-no-1.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Michael_Jackson_-_Thriller.png"
+ },
+ {
+  "match": "1983-03-25-michael-jackson-moonwalks",
+  "date": "1983-03-25",
+  "cat": "m",
+  "title": "Michael Jackson moonwalks",
+  "text": "The moment comes during \"Billie Jean\" at the Motown 25 TV special.",
+  "image": "images/music/1983-03-25-michael-jackson-moonwalks.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_1983_(3x4_cropped)_(contrast).jpg"
+ },
+ {
+  "match": "1983-04-30-muddy-waters-dies",
+  "date": "1983-04-30",
+  "cat": "m",
+  "title": "Muddy Waters dies",
+  "text": "The blues giant behind the Rolling Stones' name.",
+  "image": "images/music/1983-04-30-muddy-waters-dies.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Muddy_Waters_november_1976.jpg"
+ },
+ {
+  "match": "1983-09-08-madonna-s-lucky-star",
+  "date": "1983-09-08",
+  "cat": "m",
+  "title": "Madonna's Lucky Star",
+  "text": "It becomes the top-charting single from her debut.",
+  "image": "images/music/1983-09-08-madonna-s-lucky-star.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Lucky_Star_by_Madonna_(European_12inch).png"
+ },
+ {
+  "match": "1983-12-02-thriller-video-premieres",
+  "date": "1983-12-02",
+  "cat": "m",
+  "title": "Thriller video premieres",
+  "text": "John Landis directs the $900,000 video.",
+  "image": "images/music/1983-12-02-thriller-video-premieres.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_1983_(3x4_cropped)_(contrast).jpg"
+ },
+ {
+  "match": "1984-01-09-van-halen-s-1984",
+  "date": "1984-01-09",
+  "cat": "m",
+  "title": "Van Halen's 1984",
+  "text": "The album yields \"Jump\" and \"Hot for Teacher\"; Sammy Hagar replaces David Lee Roth by 1985.",
+  "image": "images/music/1984-01-09-van-halen-s-1984.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Van_Halen_-_1984.jpg"
+ },
+ {
+  "match": "1984-01-16-mccartney-busted-again",
+  "date": "1984-01-16",
+  "cat": "m",
+  "title": "McCartney busted again",
+  "text": "This time in Barbados, and fined.",
+  "image": "images/music/1984-01-16-mccartney-busted-again.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Paul_McCartney_1980.jpg"
+ },
+ {
+  "match": "1984-01-27-michael-jackson-s-hair-catches-fire",
+  "date": "1984-01-27",
+  "cat": "m",
+  "title": "Michael Jackson's hair catches fire",
+  "text": "A pyrotechnics accident during a Pepsi commercial shoot.",
+  "image": "images/music/1984-01-27-michael-jackson-s-hair-catches-fire.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_1983_(3x4_cropped)_(contrast).jpg"
+ },
+ {
+  "match": "1984-04-01-marvin-gaye-is-killed",
+  "date": "1984-04-01",
+  "cat": "m",
+  "title": "Marvin Gaye is killed",
+  "text": "He is shot by his father, a day before his 45th birthday.",
+  "image": "images/music/1984-04-01-marvin-gaye-is-killed.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Marvin_Gaye_in_1973.jpg"
+ },
+ {
+  "match": "1984-05-01-mick-fleetwood-goes-bankrupt",
+  "date": "1984-05-01",
+  "cat": "m",
+  "title": "Mick Fleetwood goes bankrupt",
+  "text": "Bad real estate and an $8 million cocaine habit.",
+  "image": "images/music/1984-05-01-mick-fleetwood-goes-bankrupt.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:FleetMacTulsa031018-33_(31359883398).jpg"
+ },
+ {
+  "match": "1984-05-08-bob-marley-s-legend",
+  "date": "1984-05-08",
+  "cat": "m",
+  "title": "Bob Marley's Legend",
+  "text": "The posthumous collection is released.",
+  "image": "images/music/1984-05-08-bob-marley-s-legend.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:BobMarley-Legend.jpg"
+ },
+ {
+  "match": "1984-06-04-born-in-the-u-s-a",
+  "date": "1984-06-04",
+  "cat": "m",
+  "title": "Born in the U.S.A.",
+  "text": "Springsteen's seventh album.",
+  "image": "images/music/1984-06-04-born-in-the-u-s-a.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:BruceBorn1984.JPG"
+ },
+ {
+  "match": "1984-06-25-purple-rain",
+  "date": "1984-06-25",
+  "cat": "m",
+  "title": "Purple Rain",
+  "text": "Prince's album sells over 17 million copies.",
+  "image": "images/music/1984-06-25-purple-rain.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Princepurplerain.jpg"
+ },
+ {
+  "match": "1984-11-25-band-aid-records",
+  "date": "1984-11-25",
+  "cat": "m",
+  "title": "Band Aid records",
+  "text": "\"Do They Know It's Christmas?\" is released December 3.",
+  "image": "images/music/1984-11-25-band-aid-records.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Do_They_Know_It%27s_Christmas_single_cover_-_1984.jpg"
+ },
+ {
+  "match": "1984-12-31-rick-allen-loses-his-arm",
+  "date": "1984-12-31",
+  "cat": "m",
+  "title": "Rick Allen loses his arm",
+  "text": "Def Leppard's drummer returns on Hysteria in 1987.",
+  "image": "images/music/1984-12-31-rick-allen-loses-his-arm.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:DefLappardO2061218-51_(49913641228)_(Cropped).jpg"
+ },
+ {
+  "match": "1985-03-07-we-are-the-world",
+  "date": "1985-03-07",
+  "cat": "m",
+  "title": "We Are the World",
+  "text": "The famine-relief single spends four weeks at No. 1.",
+  "image": "images/music/1985-03-07-we-are-the-world.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:We_Are_the_World_alternative_cover.jpg"
+ },
+ {
+  "match": "1985-04-07-wham-plays-china",
+  "date": "1985-04-07",
+  "cat": "m",
+  "title": "Wham! plays China",
+  "text": "The first Western band to perform there.",
+  "image": "images/music/1985-04-07-wham-plays-china.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Wham_in_1984_2.jpg"
+ },
+ {
+  "match": "1985-06-01-axel-f-hits-no-3",
+  "date": "1985-06-01",
+  "cat": "m",
+  "title": "Axel F hits No. 3",
+  "text": "Harold Faltermeyer's Beverly Hills Cop theme.",
+  "image": "images/music/1985-06-01-axel-f-hits-no-3.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Axel_F_HF.jpg"
+ },
+ {
+  "match": "1985-09-19-dee-snider-testifies-to-the-senate",
+  "date": "1985-09-19",
+  "cat": "m",
+  "title": "Dee Snider testifies to the Senate",
+  "text": "The Twisted Sister singer argues against music censorship.",
+  "image": "images/music/1985-09-19-dee-snider-testifies-to-the-senate.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Dee_Snider_-_2023111212525_2023-04-21_Rock_Meets_Classic_-_Sven_-_1D_X_MK_II_-_1928_-_B70I2257.jpg"
+ },
+ {
+  "match": "1985-10-09-strawberry-fields-dedicated",
+  "date": "1985-10-09",
+  "cat": "m",
+  "title": "Strawberry Fields dedicated",
+  "text": "The Central Park memorial to Lennon opens on what would have been his 45th birthday.",
+  "image": "images/music/1985-10-09-strawberry-fields-dedicated.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:2960-Central_Park-Strawberry_Fields.JPG"
+ },
+ {
+  "match": "1985-12-31-rick-nelson-dies",
+  "date": "1985-12-31",
+  "cat": "m",
+  "title": "Rick Nelson dies",
+  "text": "He dies in a plane crash.",
+  "image": "images/music/1985-12-31-rick-nelson-dies.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Decca_Records_Rick_Nelson_1966.jpg"
+ },
+ {
+  "match": "1986-07-14-vince-neil-jailed",
+  "date": "1986-07-14",
+  "cat": "m",
+  "title": "Vince Neil jailed",
+  "text": "For the crash that killed Razzle.",
+  "image": "images/music/1986-07-14-vince-neil-jailed.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Vince_Neil_-_Wacken_Open_Air_2018-1642.jpg"
+ },
+ {
+  "match": "1986-07-15-jerry-garcia-wakes-from-coma",
+  "date": "1986-07-15",
+  "cat": "m",
+  "title": "Jerry Garcia wakes from coma",
+  "text": "The Dead return in December.",
+  "image": "images/music/1986-07-15-jerry-garcia-wakes-from-coma.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Jerry-Garcia-01cropped.jpg"
+ },
+ {
+  "match": "1986-10-run-dmc-calls-for-peace",
+  "date": "1986-10",
+  "cat": "m",
+  "title": "Run-DMC calls for peace",
+  "text": "A day of peace among LA gangs.",
+  "image": "images/music/1986-10-run-dmc-calls-for-peace.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Run-DMC_in_1986.jpg"
+ },
+ {
+  "match": "1986-11-15-licensed-to-ill",
+  "date": "1986-11-15",
+  "cat": "m",
+  "title": "Licensed to Ill",
+  "text": "The Beastie Boys' debut.",
+  "image": "images/music/1986-11-15-licensed-to-ill.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Beastie_Boys_-_Licensed_to_Ill.png"
+ },
+ {
+  "match": "1987-01-aretha-joins-the-rock-hall",
+  "date": "1987-01",
+  "cat": "m",
+  "title": "Aretha joins the Rock Hall",
+  "text": "She is the first woman inducted.",
+  "image": "images/music/1987-01-aretha-joins-the-rock-hall.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Aretha_Franklin_1968.jpg"
+ },
+ {
+  "match": "1987-01-walk-like-an-egyptian",
+  "date": "1987-01",
+  "cat": "m",
+  "title": "Walk Like an Egyptian",
+  "text": "The Bangles' No. 1 hit.",
+  "image": "images/music/1987-01-walk-like-an-egyptian.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:The_Bangles_Walk_Like_An_Egyptian.jpg"
+ },
+ {
+  "match": "1987-04-02-buddy-rich-dies",
+  "date": "1987-04-02",
+  "cat": "m",
+  "title": "Buddy Rich dies",
+  "text": "The drum prodigy.",
+  "image": "images/music/1987-04-02-buddy-rich-dies.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Buddy_Rich.jpg"
+ },
+ {
+  "match": "1987-05-30-beastie-boy-arrested-in-liverpool",
+  "date": "1987-05-30",
+  "cat": "m",
+  "title": "Beastie Boy arrested in Liverpool",
+  "text": "Ad-Rock takes the blame.",
+  "image": "images/music/1987-05-30-beastie-boy-arrested-in-liverpool.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Run-DMC_Beastie_Boys_1987_press_photo_(croppedJMJ).jpg"
+ },
+ {
+  "match": "1987-08-03-def-leppard-s-hysteria",
+  "date": "1987-08-03",
+  "cat": "m",
+  "title": "Def Leppard's Hysteria",
+  "text": "Rick Allen returns.",
+  "image": "images/music/1987-08-03-def-leppard-s-hysteria.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Def_Leppard_-_Hysteria_(vinyl_version).jpg"
+ },
+ {
+  "match": "1987-10-27-whitesnake-s-is-this-love",
+  "date": "1987-10-27",
+  "cat": "m",
+  "title": "Whitesnake's Is This Love",
+  "text": "Tawny Kitaen stars.",
+  "image": "images/music/1987-10-27-whitesnake-s-is-this-love.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Is_This_Love_by_Whitesnake_UK_single_sleeve.png"
+ },
+ {
+  "match": "1988-03-12-never-gonna-give-you-up-hits-no-1",
+  "date": "1988-03-12",
+  "cat": "m",
+  "title": "Never Gonna Give You Up hits No. 1",
+  "text": "Rick Astley.",
+  "image": "images/music/1988-03-12-never-gonna-give-you-up-hits-no-1.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:RickAstleyNeverGonnaGiveYouUp7InchSingleCover.jpg"
+ },
+ {
+  "match": "1988-06-milli-vanilli-s-girl-you-know-it-s-true",
+  "date": "1988-06",
+  "cat": "m",
+  "title": "Milli Vanilli's Girl You Know It's True",
+  "text": "The lip-sync is exposed in 1989.",
+  "image": "images/music/1988-06-milli-vanilli-s-girl-you-know-it-s-true.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Milli_Vanilli_1990.jpg"
+ },
+ {
+  "match": "1988-08-sweet-child-o-mine",
+  "date": "1988-08",
+  "cat": "m",
+  "title": "Sweet Child O' Mine",
+  "text": "Guns N' Roses' only US No. 1.",
+  "image": "images/music/1988-08-sweet-child-o-mine.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Guns_N%27_Roses_-_Sweet_Child_o%27_Mine.png"
+ },
+ {
+  "match": "1988-12-06-roy-orbison-dies",
+  "date": "1988-12-06",
+  "cat": "m",
+  "title": "Roy Orbison dies",
+  "text": "Months into the Traveling Wilburys.",
+  "image": "images/music/1988-12-06-roy-orbison-dies.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Roy_Orbison_in_1965.jpg"
+ },
+ {
+  "match": "1989-01-tone-loc-s-debut",
+  "date": "1989-01",
+  "cat": "m",
+  "title": "Tone Lōc's debut",
+  "text": "\"Funky Cold Medina\".",
+  "image": "images/music/1989-01-tone-loc-s-debut.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Tone-Loc_Loc-ed_After_Dark_CD_cover.JPG"
+ },
+ {
+  "match": "1989-03-like-a-prayer",
+  "date": "1989-03",
+  "cat": "m",
+  "title": "Like a Prayer",
+  "text": "Madonna loses Pepsi.",
+  "image": "images/music/1989-03-like-a-prayer.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Madonna_-_Like_a_Prayer_(single).png"
+ },
+ {
+  "match": "1989-04-24-full-moon-fever",
+  "date": "1989-04-24",
+  "cat": "m",
+  "title": "Full Moon Fever",
+  "text": "Tom Petty's solo album.",
+  "image": "images/music/1989-04-24-full-moon-fever.jpg",
+  "ref": "https://en.wikipedia.org/wiki/File:Tom_Petty_Full_Moon_Fever.jpg"
+ },
+ {
+  "match": "1989-09-06-madonna-at-the-vmas",
+  "date": "1989-09-06",
+  "cat": "m",
+  "title": "Madonna at the VMAs",
+  "text": "\"Express Yourself\".",
+  "image": "images/music/1989-09-06-madonna-at-the-vmas.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Madonna_Press_Photo_(1987).jpg"
+ },
+ {
+  "match": "1989-12-23-ice-cube-leaves-n-w-a",
+  "date": "1989-12-23",
+  "cat": "m",
+  "title": "Ice Cube leaves N.W.A",
+  "text": "Over royalties.",
+  "image": "images/music/1989-12-23-ice-cube-leaves-n-w-a.jpg",
+  "ref": "https://commons.wikimedia.org/wiki/File:Ice_Cube_September_2025.png"
+ }
+]
