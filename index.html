@@ -195,23 +195,12 @@ async function getJSON(url,label){
 /* ---------- drawing ---------- */
 function rr(x,X,Y,W,H,r){x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+W,Y,X+W,Y+H,r);x.arcTo(X+W,Y+H,X,Y+H,r);x.arcTo(X,Y+H,X,Y,r);x.arcTo(X,Y,X+W,Y,r);x.closePath()}
 function placeholder(x,e,W,H){
- const R=rng(hash(e.id)),col=COL[e.cat];
- x.fillStyle=col;x.fillRect(0,0,W,H);
- x.save();x.globalAlpha=.16;x.fillStyle="#1a1033";x.beginPath();x.moveTo(0,H*(.5+R()*.4));x.lineTo(W,H*R()*.5);x.lineTo(W,H);x.lineTo(0,H);x.fill();x.restore();
- const u=W/400;
- for(let i=0;i<9;i++){
-  const px=R()*W,py=R()*H,s=(10+R()*26)*u,k=i%4;
-  x.save();x.translate(px,py);x.rotate(R()*6.3);
-  if(k===0){x.strokeStyle="rgba(255,255,255,.75)";x.lineWidth=4*u;x.beginPath();for(let j=0;j<5;j++)x.quadraticCurveTo(s*(j+.5)/2,(j%2?1:-1)*s*.45,s*(j+1)/2,0);x.stroke()}
-  else if(k===1){x.fillStyle="rgba(26,16,51,.55)";x.beginPath();x.moveTo(0,-s);x.lineTo(s*.9,s*.6);x.lineTo(-s*.9,s*.6);x.fill()}
-  else if(k===2){x.strokeStyle="rgba(26,16,51,.5)";x.lineWidth=4*u;x.beginPath();x.arc(0,0,s*.7,0,6.3);x.stroke()}
-  else{x.fillStyle="rgba(255,255,255,.6)";for(let a=0;a<3;a++)for(let b=0;b<3;b++){x.beginPath();x.arc(a*s*.5,b*s*.5,2.6*u,0,6.3);x.fill()}}
-  x.restore();
- }
- const fw=84*u,fh=62*u,fx=W/2-fw/2,fy=H/2-fh/2;
- x.fillStyle="rgba(255,255,255,.92)";rr(x,fx,fy,fw,fh,10*u);x.fill();
- x.fillStyle=col;x.beginPath();x.moveTo(fx+10*u,fy+fh-10*u);x.lineTo(fx+34*u,fy+24*u);x.lineTo(fx+52*u,fy+42*u);x.lineTo(fx+60*u,fy+34*u);x.lineTo(fx+fw-10*u,fy+fh-10*u);x.fill();
- x.beginPath();x.arc(fx+fw-22*u,fy+18*u,7*u,0,6.3);x.fill();
+ const R=rng(hash(e.id)),u=W/400;
+ x.fillStyle="#0a0b1a";x.fillRect(0,0,W,H);
+ x.save();x.globalAlpha=.3;x.fillStyle=COL[e.cat];x.fillRect(0,0,W,H);x.restore();
+ x.fillStyle="rgba(244,244,236,.3)";
+ const n=4+Math.floor(R()*3);
+ for(let i=0;i<n;i++){const w=(60+R()*160)*u;x.fillRect(R()*(W-w),(34+R()*(H/u-46))*u,w,6*u)}
 }
 const mixHex=(a,b,t)=>{const A=parseInt(a.slice(1),16),B=parseInt(b.slice(1),16),c=s=>Math.round(((A>>s)&255)*t+((B>>s)&255)*(1-t));return`rgb(${c(16)},${c(8)},${c(0)})`};
 function freezeFrame(x,e,W,H){
@@ -237,78 +226,79 @@ function wrap(x,t,max,lines){
 function cardCanvas(e){
  const c=document.createElement("canvas");c.width=400;c.height=300;const x=c.getContext("2d");
  rr(x,0,0,400,300,20);x.save();x.clip();
- x.fillStyle="#fff";x.fillRect(0,0,400,300);
+ x.fillStyle="#0a0b1a";x.fillRect(0,0,400,300);
  placeholder(x,e,400,186);
- x.font="27px VT323, monospace";const d=fmt(e),dw=x.measureText(d).width;
- x.fillStyle="rgba(26,16,51,.88)";rr(x,14,14,dw+24,34,8);x.fill();x.fillStyle="#7dfbf5";x.fillText(d,26,39);
- x.fillStyle="#1a1033";x.font="600 27px 'Work Sans',sans-serif";
- wrap(x,e.title,364,2).forEach((l,i)=>x.fillText(l,18,226+i*33));
- x.fillStyle=COL[e.cat];x.fillRect(0,186,400,6);
- x.restore();return c;
+ x.fillStyle=COL[e.cat];x.fillRect(0,0,400,28);
+ x.font="44px VT323, monospace";const d=osd(e);
+ x.fillStyle="#000";x.fillText(d,25,87);x.fillStyle="#f4f4ec";x.fillText(d,22,84);
+ x.font="48px VT323, monospace";
+ wrap(x,e.title.toUpperCase(),356,2).forEach((l,i)=>x.fillText(l,22,236+i*44));
+ x.restore();
+ x.strokeStyle="#f4f4ec";x.lineWidth=6;rr(x,3,3,394,294,17);x.stroke();
+ return c;
 }
 function gateCanvas(t){
- const c=document.createElement("canvas");c.width=1400;c.height=440;const x=c.getContext("2d");
- let fs=300;const F=()=>x.font=`${fs}px Monoton, 'Arial Black', sans-serif`;F();
- const w=x.measureText(t).width;if(w>1300){fs*=1300/w;F()}
+ const c=document.createElement("canvas");c.width=1024;c.height=768;const x=c.getContext("2d");
+ rr(x,0,0,1024,768,58);x.save();x.clip();
+ x.fillStyle="#1d2bd6";x.fillRect(0,0,1024,768);
+ x.strokeStyle="#f4f4ec";x.lineWidth=8;rr(x,4,4,1016,760,54);x.stroke();
+ let fs=420;const F=()=>x.font=`${fs}px VT323, monospace`;F();
+ const w=x.measureText(t).width;if(w>1024*.78){fs*=1024*.78/w;F()}
  x.textAlign="center";x.textBaseline="middle";
- const g=x.createLinearGradient(0,220-fs*.45,0,220+fs*.45);g.addColorStop(0,"#ffd23f");g.addColorStop(.5,"#ff2d87");g.addColorStop(1,"#8f5bff");
- x.fillStyle=g;x.shadowColor="#ff2d87";x.shadowBlur=44;x.fillText(t,700,225);x.shadowBlur=0;x.fillText(t,700,225);return c;
-}
-function textCanvas(t,font,color,w,h,shadow){
- const c=document.createElement("canvas");c.width=w;c.height=h;const x=c.getContext("2d");
- x.font=font;x.textAlign="center";x.textBaseline="middle";
- if(shadow){x.fillStyle=shadow;x.fillText(t,w/2+h*.035,h/2+h*.035)}
- x.fillStyle=color;x.fillText(t,w/2,h/2);return c;
+ x.fillStyle="#000";x.fillText(t,512+14,384+14);x.fillStyle="#f4f4ec";x.fillText(t,512,384);
+ x.restore();return c;
 }
 
 /* ---------- 3D ---------- */
-let EV=[],SRC={},R,scene,cam,cardGeo,live=new Map(),gates=[],hoops=[],labels=[],monthDays=[],ringGeo,ray,ptr=new THREE.Vector2(9,9),hover=null,sel=null;
-let day=START,target=START,playing=!reduce,sway={x:0,y:0,tx:0,ty:0},selFrame,sun,shift={x:0,y:0};
+let EV=[],SRC={},R,scene,cam,cardGeo,live=new Map(),gates=[],frames=[],ray,ptr=new THREE.Vector2(9,9),hover=null,sel=null;
+// video-feedback frames: D0 depth of the reference window, G depth ratio between frames, FLOW travel per frame, TILT/TWIST roll in degrees
+let EDGE,frameW=new Float32Array(17);const FR={D0:39.5,G:1.25,FLOW:40,TILT:8,TWIST:2.2,STROKE:2,FRINGE:3},NEAR=new THREE.Color("#0a0b1a"),FAR=new THREE.Color("#3038b0");
+const spiralRoll=(d,d0)=>THREE.MathUtils.degToRad(FR.TILT-FR.TWIST*Math.log(d/d0)/Math.log(FR.G));
+let day=START,target=START,playing=!reduce,sway={x:0,y:0,tx:0,ty:0},selFrame,shift={x:0,y:0};
 
 function build(){
  R=new THREE.WebGLRenderer({canvas:$("gl"),antialias:true});
  R.setPixelRatio(Math.min(devicePixelRatio,2));
- scene=new THREE.Scene();const BG=new THREE.Color("#120a35");scene.background=BG;scene.fog=new THREE.Fog(BG,50,AHEAD-40);
+ scene=new THREE.Scene();scene.background=new THREE.Color("#3038b0");scene.fog=new THREE.Fog("#1b1f5a",50,AHEAD-40);
  cam=new THREE.PerspectiveCamera(70,1,.5,1400);
  ray=new THREE.Raycaster();
- const zEnd=-(BASE_L*NT+EV_L*EV.length)-400;
- // synthwave sun at the end of the tunnel
- {const c=document.createElement("canvas");c.width=c.height=1024;const x=c.getContext("2d");
-  const g=x.createLinearGradient(0,112,0,912);g.addColorStop(0,"#ffe66d");g.addColorStop(.4,"#ff9a3d");g.addColorStop(.75,"#ff2d87");g.addColorStop(1,"#b0208f");
-  x.shadowColor="#ff2d87";x.shadowBlur=90;x.fillStyle=g;x.beginPath();x.arc(512,512,400,0,6.283);x.fill();x.shadowBlur=0;
-  x.globalCompositeOperation="destination-out";for(let i=0;i<8;i++){const y=560+i*44,h=4+i*3.2;x.fillRect(0,y,1024,h)}
-  sun=new THREE.Mesh(new THREE.PlaneGeometry(300,300),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c),transparent:true,fog:false,depthWrite:false}));
-  sun.renderOrder=-1;scene.add(sun)}
- // stars
- const N=7000,sp=new Float32Array(N*3),r0=rng(7);
- for(let i=0;i<N;i++){const a=r0()*6.283,rad=70+r0()*380;sp[i*3]=Math.cos(a)*rad;sp[i*3+1]=Math.sin(a)*rad;sp[i*3+2]=120+r0()*(zEnd-120)}
- const sg=new THREE.BufferGeometry();sg.setAttribute("position",new THREE.BufferAttribute(sp,3));
- scene.add(new THREE.Points(sg,new THREE.PointsMaterial({color:"#e9e4ff",size:1.6,sizeAttenuation:true,fog:false})));
- // longitudinal rails
- const rails=[];for(let i=0;i<32;i++){const a=i/32*6.283,x=Math.cos(a)*RT,y=Math.sin(a)*RT;rails.push(x,y,120,x,y,zEnd)}
- const rg=new THREE.BufferGeometry();rg.setAttribute("position",new THREE.Float32BufferAttribute(rails,3));
- scene.add(new THREE.LineSegments(rg,new THREE.LineBasicMaterial({color:"#ff2d87",transparent:true,opacity:.55})));
- // month rings (moved by sceneZ)
- for(let y=1980;y<1990;y++)for(let m=1;m<12;m++)monthDays.push((Date.UTC(y,m,1)-D0)/864e5);
- ringGeo=new THREE.BufferGeometry();ringGeo.setAttribute("position",new THREE.BufferAttribute(new Float32Array(monthDays.length*72*6),3));
- const rl=new THREE.LineSegments(ringGeo,new THREE.LineBasicMaterial({color:"#2fd6d0",transparent:true,opacity:.45}));rl.frustumCulled=false;scene.add(rl);
- // year hoops, gates and wall labels
- const hoopGeo=new THREE.TorusGeometry(RT,.35,8,120),hoopMat=new THREE.MeshBasicMaterial({color:"#ffd23f"});
- const labTex={};ORDER.forEach(k=>{const t=new THREE.CanvasTexture(textCanvas(CATS[k],"38px Audiowide, sans-serif",COL[k],512,72));labTex[k]=t});
- const labGeo=new THREE.PlaneGeometry(12,1.7);
+ // video-feedback frames: dark walls with a rounded 4:3 window, placed relative to the camera each frame
+ {const rrPath=(p,w,h,r)=>{const x=-w/2,y=-h/2;p.moveTo(x+r,y);p.lineTo(x+w-r,y);p.quadraticCurveTo(x+w,y,x+w,y+r);p.lineTo(x+w,y+h-r);p.quadraticCurveTo(x+w,y+h,x+w-r,y+h);p.lineTo(x+r,y+h);p.quadraticCurveTo(x,y+h,x,y+h-r);p.lineTo(x,y+r);p.quadraticCurveTo(x,y,x+r,y)};
+  const wall=new THREE.Shape();wall.moveTo(-160,-120);wall.lineTo(160,-120);wall.lineTo(160,120);wall.lineTo(-160,120);wall.lineTo(-160,-120);
+  const win=new THREE.Path();rrPath(win,80,60,4.5);wall.holes.push(win);
+  const wallGeo=new THREE.ShapeGeometry(wall,10);
+  // window edge as a thin ring mesh (WebGL lines are 1px); its width is rewritten every frame so it stays ~2px on screen at any depth
+  const edge=new THREE.Shape();rrPath(edge,80,60,4.5);
+  const P=edge.getPoints(10);if(P[0].distanceTo(P[P.length-1])<1e-6)P.pop();
+  const N=P.map((p,i)=>{const a=P[(i+P.length-1)%P.length],b=P[(i+1)%P.length],t=b.clone().sub(a).normalize();return new THREE.Vector2(t.y,-t.x)});
+  if(N[0].dot(P[0])<0)N.forEach(v=>v.negate());
+  const idx=[];for(let i=0;i<P.length;i++){const j=(i+1)%P.length;idx.push(2*i,2*i+1,2*j,2*j,2*i+1,2*j+1)}
+  EDGE={P,N};
+  for(let n=-4;n<=12;n++){
+   const g=new THREE.Group();
+   g.add(new THREE.Mesh(wallGeo,new THREE.MeshBasicMaterial({color:NEAR.clone(),fog:false,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1})));
+   const eg=new THREE.BufferGeometry();eg.setAttribute("position",new THREE.BufferAttribute(new Float32Array(P.length*6),3));eg.setIndex(idx);
+   [["#3fd4d4",-1],["#ff4a8a",1],["#f4f4ec",0]].forEach(([c,dx],j)=>{
+    const l=new THREE.Mesh(eg,new THREE.MeshBasicMaterial({color:c,transparent:true,fog:false,depthWrite:false,side:THREE.DoubleSide}));
+    l.userData.dx=dx;l.position.z=.05+j*.01;l.frustumCulled=false;g.add(l)});
+   scene.add(g);frames.push([g,n,eg,-1]);
+  }}
+ // year gates: VCR blue screens
+ const gateGeo=new THREE.PlaneGeometry(80,60);
  for(let y=1980;y<=1990;y++){
   const yd=(Date.UTC(y,0,1)-D0)/864e5;
-  const h=new THREE.Mesh(hoopGeo,hoopMat);scene.add(h);hoops.push([h,yd]);
   const t=new THREE.CanvasTexture(gateCanvas(String(y)));
-  const g=new THREE.Mesh(new THREE.PlaneGeometry(60,18.86),new THREE.MeshBasicMaterial({map:t,transparent:true,fog:false,depthWrite:false}));
+  const g=new THREE.Mesh(gateGeo,new THREE.MeshBasicMaterial({map:t,transparent:true,fog:false,depthWrite:false}));
   g.userData.yd=yd;scene.add(g);gates.push(g);
-  if(y<1990)ORDER.forEach(k=>{const m=new THREE.Mesh(labGeo,new THREE.MeshBasicMaterial({map:labTex[k],transparent:true,depthWrite:false}));scene.add(m);labels.push([m,k,yd])});
  }
  cardGeo=new THREE.PlaneGeometry(9,6.75);
  {const c=document.createElement("canvas");c.width=560;c.height=440;const x=c.getContext("2d");
-  x.shadowColor="#ffd23f";x.shadowBlur=36;x.strokeStyle="#ffd23f";x.lineWidth=16;rr(x,48,48,464,344,30);x.stroke();x.shadowBlur=0;x.lineWidth=8;x.strokeStyle="#fff7cc";rr(x,48,48,464,344,30);x.stroke();
+  x.strokeStyle="#ffe94a";x.lineWidth=8;rr(x,48,48,464,344,22);x.stroke();
+  x.strokeStyle="#f4f4ec";x.lineWidth=8;x.lineCap="square";
+  const L=56,a=18,b=18,A=542,B=422,h=4;
+  [[a,b,1,1],[A,b,-1,1],[A,B,-1,-1],[a,B,1,-1]].forEach(([X,Y,sx,sy])=>{x.beginPath();x.moveTo(X+h*sx,Y+L*sy);x.lineTo(X+h*sx,Y+h*sy);x.lineTo(X+L*sx,Y+h*sy);x.stroke()});
   selFrame=new THREE.Mesh(new THREE.PlaneGeometry(10.86,8.53),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c),transparent:true,fog:false,depthWrite:false}));
-  selFrame.visible=false;selFrame.renderOrder=2;scene.add(selFrame)}
+  selFrame.visible=false;selFrame.renderOrder=4;scene.add(selFrame)}
  resize();addEventListener("resize",resize);
 }
 function trackPos(){$("track").style.bottom=document.querySelector(".foot").offsetHeight+18+"px"}
@@ -361,13 +351,7 @@ function relayout(instant){
 function lerpPos(e,t){const f=e.from,o=e.to;if(!f||t>=1)return e.cur={...o};return e.cur={a:f.a+(o.a-f.a)*t,r:f.r+(o.r-f.r)*t,z:f.z+(o.z-f.z)*t}}
 const xyz=p=>[Math.cos(p.a)*p.r,Math.sin(p.a)*p.r,p.z];
 function sceneZ(){
- const t=ease(Math.min(1,blend)),arr=ringGeo.attributes.position.array;let n=0;
- for(const d of monthDays){const z=zOf(d);for(let i=0;i<72;i++){const a=i/72*6.283,b=(i+1)/72*6.283;arr[n++]=Math.cos(a)*RT;arr[n++]=Math.sin(a)*RT;arr[n++]=z;arr[n++]=Math.cos(b)*RT;arr[n++]=Math.sin(b)*RT;arr[n++]=z}}
- ringGeo.attributes.position.needsUpdate=true;
- hoops.forEach(([h,d])=>h.position.z=zOf(d));
  gates.forEach(g=>g.position.set(0,0,zOf(g.userData.yd)-6));
- labels.forEach(([m,k,d])=>{const v=!off.has(k);m.visible=v;if(!v)return;const a=catA[k]+(catB[k]-catA[k])*(off.has(k)?1:t),z=zOf(d)-1;
-  m.position.set(Math.cos(a)*(RT-1.2),Math.sin(a)*(RT-1.2)-(Math.sin(a)>.5?2:0),z);m.lookAt(0,0,z+60)});
 }
 function shown(e){return !off.has(e.cat)}
 function makeCard(e){
@@ -446,9 +430,24 @@ function frame(now){
  if(blend<1){blend=Math.min(1,blend+dt/.9);const t=ease(blend);EV.forEach(e=>{if(e.to)lerpPos(e,t)});live.forEach((m,e)=>{const p=xyz(e.cur);m.position.set(...p);m.lookAt(0,0,p[2]+50)});sceneZ()}
  EV.forEach(e=>{const a=shown(e)?1:0;if(e.alpha!==a)e.alpha=Math.abs(a-e.alpha)<.02?a:e.alpha+(a-e.alpha)*Math.min(1,dt*(reduce?99:4))});
  const cz=zOf(day);
- cam.position.set(sway.x*2.5,sway.y*2,cz);sun.position.set(0,-20,cz-1150);{const k=Math.max(0,Math.min(1,(day-(DAYS-75))/75));sun.material.opacity=.07+.93*k;sun.scale.setScalar(.7+.3*k)}cam.lookAt(sway.x*7,sway.y*5,cz-70);
+ cam.position.set(sway.x*2.5,sway.y*2,cz);cam.lookAt(sway.x*7,sway.y*5,cz-70);
+ const phi=((-cz/FR.FLOW)%1+1)%1,fr2=frameW;
+ frames.forEach(([g,n])=>{
+  const i=n-phi,d=FR.D0*Math.pow(FR.G,i);
+  g.position.set(0,0,cz-d);
+  g.rotation.z=THREE.MathUtils.degToRad(FR.TILT-FR.TWIST*i);
+  g.children[0].material.color.copy(NEAR).lerp(FAR,Math.max(0,Math.min(1,(d-30)/220)));
+  const op=Math.max(.3,Math.min(.75,.3+.06*i))*Math.max(0,Math.min(1,12-i)); // deepest frame fades in, so the wrap never pops
+  for(let j=1;j<4;j++)g.children[j].material.opacity=op;
+  // keep the edge ~STROKE px wide and the colour fringe ~FRINGE px out, like the reference (px measured on a 1200x900 frame)
+  const wpp=2*d*Math.tan(THREE.MathUtils.degToRad(cam.fov/2))/innerHeight*Math.max(innerWidth/1200,innerHeight/900);
+  const fr=wpp*FR.FRINGE;for(let j=1;j<4;j++)g.children[j].position.x=g.children[j].userData.dx*fr;
+  const w=wpp*FR.STROKE/2;if(Math.abs(w-fr2[n+4])>w*.01){fr2[n+4]=w;const a=g.children[1].geometry.attributes.position,A=a.array,{P,N}=EDGE;
+   for(let k=0;k<P.length;k++){A[6*k]=P[k].x-N[k].x*w;A[6*k+1]=P[k].y-N[k].y*w;A[6*k+2]=0;A[6*k+3]=P[k].x+N[k].x*w;A[6*k+4]=P[k].y+N[k].y*w;A[6*k+5]=0}
+   a.needsUpdate=true}
+ });
  stream();
- gates.forEach((g,i)=>{const d=cz-g.position.z,pd=i?cz-gates[i-1].position.z:-99;g.material.opacity=Math.max(0,Math.min(1,(d-26)/30,(26-pd)/40));g.visible=g.material.opacity>.01});
+ gates.forEach((g,i)=>{const d=cz-g.position.z,pd=i?cz-gates[i-1].position.z:-99;g.material.opacity=Math.max(0,Math.min(1,(d-26)/30,(26-pd)/40));g.visible=g.material.opacity>.01;if(d>1)g.rotation.z=spiralRoll(d,FR.D0)});
  ray.setFromCamera(ptr,cam);
  const hit=ray.intersectObjects([...live.values()])[0],h=hit?hit.object.userData.e:null;
  if(h!==hover){hover=h;$("gl").style.cursor=h?"pointer":""}
@@ -456,9 +455,10 @@ function frame(now){
  const tx=po&&wide?$("panel").offsetWidth:0,ty=po&&!wide?$("panel").offsetHeight:0;
  if(Math.abs(tx-shift.x)>.5||Math.abs(ty-shift.y)>.5||shift.x||shift.y){shift.x+=(tx-shift.x)*k;shift.y+=(ty-shift.y)*k;if(Math.abs(shift.x)<.5&&Math.abs(shift.y)<.5&&!tx&&!ty)shift.x=shift.y=0;view()}
  live.forEach((m,e)=>{const s=e===sel?1.18:e===hover?1.1:1;m.scale.setScalar(m.scale.x+(s-m.scale.x)*Math.min(1,dt*10));
-  e.dim=(e.dim??1)+((sel&&e!==sel?.28:1)-(e.dim??1))*Math.min(1,dt*6);m.material.opacity=e.dim*e.alpha;m.renderOrder=e===sel?3:0});
+  m.lookAt(0,0,m.position.z+50);{const d=cz-m.position.z;if(d>1)m.rotateZ(Math.max(-12*Math.PI/180,Math.min(8*Math.PI/180,spiralRoll(d,22.2))))}
+  e.dim=(e.dim??1)+((sel&&e!==sel?.6:1)-(e.dim??1))*Math.min(1,dt*6);m.material.opacity=e.dim*e.alpha;m.renderOrder=e===sel?3:0});
  const sm=sel&&live.get(sel);selFrame.visible=!!sm;
- if(sm){selFrame.position.copy(sm.position);selFrame.quaternion.copy(sm.quaternion);selFrame.translateZ(-.02);selFrame.scale.setScalar(sm.scale.x*(reduce?1:1+.035*Math.sin(now/180)));selFrame.material.opacity=reduce?1:.75+.25*Math.sin(now/180)}
+ if(sm){selFrame.position.copy(sm.position);selFrame.quaternion.copy(sm.quaternion);selFrame.translateZ(.02);selFrame.scale.setScalar(sm.scale.x*(reduce?1:1+.035*Math.sin(now/180)));selFrame.material.opacity=reduce?1:.75+.25*Math.sin(now/180)}
  hud();
  if(tipT<8){tipT+=dt;if(tipT>=8)$("tip").style.opacity=0}
  R.render(scene,cam);requestAnimationFrame(frame);
