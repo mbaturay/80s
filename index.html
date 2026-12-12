@@ -281,7 +281,7 @@ function build(){
    [["#3fd4d4",-1],["#ff4a8a",1],["#f4f4ec",0]].forEach(([c,dx],j)=>{
     const l=new THREE.Mesh(eg,new THREE.MeshBasicMaterial({color:c,transparent:true,fog:false,depthWrite:false,side:THREE.DoubleSide}));
     l.userData.dx=dx;l.position.z=.05+j*.01;l.frustumCulled=false;g.add(l)});
-   scene.add(g);frames.push([g,n,eg,-1]);
+   scene.add(g);frames.push([g,n]);
   }}
  // year gates: VCR blue screens
  const gateGeo=new THREE.PlaneGeometry(80,60);
