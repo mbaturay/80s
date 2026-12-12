@@ -6,7 +6,7 @@ Restyle the existing tunnel (`index.html`, three.js r128, no build step) to the 
 
 **Written against:** the `index.html` snapshot of 12 Dec 2026 (v0.1, 463 lines). Function and selector names below are from that file. If the code has moved on, keep the intent and say what differed.
 
-**Not verified:** the 2D parts were drawn and checked as a mock. The three.js code in section 4 is a sketch that has not been run. Test it in the browser and adjust the constants if the picture does not match the reference.
+**Status (12 Dec 2026):** built and checked in the browser on branch `rewind-tuning` (tag `rewind-v1` is the first pass). The three.js code in section 4 now matches the running code; the earlier sketch did not run as written (`frames` was undeclared and 1px `LineLoop` edges hid the colour fringe).
 
 ## 1. Ground rules
 
@@ -62,6 +62,15 @@ Remove Audiowide, Bungee, Monoton, Mr Dafoe and Work Sans. In `start()`, change 
 - On-screen dates use VCR style: `JUL. 17 1984` for day precision, `JUL. 1984` for month, `1984` for year. Add a helper `osd(e)` beside `fmt(e)`. The tape label keeps `fmt(e)` as it is (`17 Jul 1984`).
 - OSD text over the tunnel carries `text-shadow: 3px 3px 0 #000`.
 
+### Design pixel (`--px`)
+
+Every px value in this spec is a **design px**. The UI scales with the window above 1440 × 900 and is unchanged at or below it:
+
+- `:root{--px: clamp(1px, min(100vw / 1440, 100vh / 900), 1.8px)}`
+- Write every Rewind UI size (fonts, padding, gaps, borders, outline widths and offsets, text-shadow offsets, bar, chip and scrubber heights, panel width, the tracking band and its jitter) as `calc(N * var(--px))`, N being the design value. Inside `clamp()`/`min()`/`max()` scale only the px terms (for example `#when` is `clamp(calc(56*var(--px)), 7.4vw, calc(100*var(--px)))`).
+- Not scaled: the `#crt` scanlines (a screen texture) and the 700px breakpoint.
+- JavaScript uses the same factor, `pxScale() = clamp(1, min(innerWidth/1440, innerHeight/900), 1.8)`, for the tracking band's offset and the frame edges (section 4.3).
+
 ## 3. Screen furniture (HTML and CSS)
 
 ### 3.1 Page layers, back to front
@@ -69,11 +78,13 @@ Remove Audiowide, Bungee, Monoton, Mr Dafoe and Work Sans. In `start()`, change 
 1. `#gl` canvas (unchanged).
 2. New `<div id="crt" aria-hidden="true">`: fixed, `inset:0`, `pointer-events:none`. Scanlines plus vignette:
    `background: repeating-linear-gradient(0deg, rgba(0,0,0,.22) 0 1px, transparent 1px 3px), radial-gradient(ellipse at center, transparent 55%, rgba(0,0,0,.55) 100%)`
-3. New `<div id="track" aria-hidden="true">`: the tracking-noise band. Fixed, full width, 24px tall, `pointer-events:none`, sitting 18px above the footer. Copy its three-row dashed `background` from the reference. Jitter the three rows' `background-position-x` by a few dozen pixels in a 6-step, 2.4s loop; no animation under reduced motion.
+3. New `<div id="track" aria-hidden="true">`: the tracking-noise band. Fixed, full width, 24px tall, `pointer-events:none`, sitting 18px above the footer. The footer's height varies (two rows of bars on phones, wrapping labels), so set `bottom` from JS: `foot.offsetHeight + 18 * pxScale()`, rerun by a `ResizeObserver` on `.foot`. Copy its three-row dashed `background` from the reference, but with `repeat-x` instead of `no-repeat` so the jitter never leaves a gap. Jitter the three rows' `background-position-x` by a few dozen pixels in a 6-step, 2.4s loop; no animation under reduced motion.
 4. `.hud`, `.top`, `#tip`, `.foot`.
 5. `.side` panel.
 
-Global: `:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}`.
+Global: `:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}`. On the colour bars the ring sits inside the bar (`outline-offset:-6px`) with a 3px `#0a0b1a` inset ring at the edge, so it shows on the yellow bar too. Inside the tape label it is `--ink` with a 6px yellow halo.
+
+**Panel open on wide screens (over 700px):** `.top` and `.foot` end at the panel's left edge instead of running under it. Toggle `body.po` in `open()`/`closeP()`; `--pw: min(calc(420*var(--px)), 100%)` is the panel width; `body.po .top{right: calc(var(--pw) + max(2.5vw, calc(16*var(--px))))}`, `body.po .foot{right: var(--pw)}`, with `transition: right .3s` (none under reduced motion) so they move with the panel.
 
 ### 3.2 HUD (top left)
 
@@ -122,12 +133,12 @@ Stack gap 8px.
 
 ### 3.6 Details panel (`.side`): the tape label
 
-Panel shell: background `--label`, colour `--ink`, font Courier Prime, no left border, no pink shadow, padding 0. Keep the width, the slide transition, and the bottom-sheet behaviour under 700px.
+Panel shell: background `--label`, colour `--ink`, font Courier Prime, no left border, no pink shadow, padding 0. Width `var(--pw)` (420 design px). Keep the slide transition and the bottom-sheet behaviour under 700px.
 
 New inner markup, top to bottom (keep `#close`, `#pic`, `#ttl`, `#prev`, `#next`; replace `#meta`, `.ph` and both `.cap` lines):
 
 1. **Colour strip**: 12px tall, eight equal blocks in `BARS` order (a hard-stop gradient on `.side::before` is fine).
-2. **Row**: `<span id="idx">` reading `TAPE 203 OF 475` (Courier Prime 700 13px, letter-spacing .12em) and `#close` on the right (min-height 44px, padding 0 16px, `border:2px solid var(--ink)`, radius 6px, transparent, Courier Prime 700 14px, letter-spacing .08em, uppercase). The numbers are the event's position among visible events and the visible total.
+2. **Row**: `<span id="idx">` reading `TAPE 203 OF 475` (Courier Prime 700 13px, letter-spacing .12em) and `#close` on the right (min-height 44px, padding 0 16px, `border:2px solid var(--ink)`, radius 6px, transparent, Courier Prime 700 14px, letter-spacing .08em, uppercase). The numbers are the event's position among visible events and the visible total; refresh them when filters change (the build does it from `hud()`).
 3. **`#pic`**: `width:100%; aspect-ratio:332/196; border-radius:14px`. Its image comes from `freezeFrame()` (section 4.5).
 4. **Title field**: caption `TITLE`, then `<h2 id="ttl">` in Permanent Marker 30px/1.15. Underline the field: `border-bottom:2px solid rgba(26,26,36,.3)`, 8px padding below.
 5. **Two fields side by side** (wrap when narrow), each underlined the same way with 6px padding: `DATE` with `fmt(e)` in Permanent Marker 20px/1.2 (keep the "(exact day unknown)" note, in Courier Prime 13px), and `CATEGORY` with a 14px square swatch (category colour, 2px `--ink` border) and the name in Permanent Marker 20px.
@@ -168,23 +179,35 @@ Constants:
 | `TILT`, `TWIST` | 8°, 2.2° | nearest visible frame leans 8° anticlockwise; each deeper one turns 2.2° clockwise |
 | `n` | -4 … 12 | 17 frames; the negative ones cover very wide windows |
 
-Sketch (r128, non-module):
+Two more constants: `STROKE` 2 and `FRINGE` 3, in design px. WebGL draws lines 1px wide whatever you ask, so the window edge is a thin ring **mesh**, rebuilt each frame so it stays `STROKE` design px wide on screen; the cyan and pink copies sit `±FRINGE` design px left and right, also constant on screen at every depth. World units per design px at depth `d`: `pxScale() * 2 * d * tan(fov/2) / innerHeight`.
+
+Code (r128, non-module), as built:
 
 ```js
+// top level
+let frames=[],EDGE,frameW=new Float32Array(17);
+const FR={D0:39.5,G:1.25,FLOW:40,TILT:8,TWIST:2.2,STROKE:2,FRINGE:3,GATE_MAX:235},NEAR=new THREE.Color("#0a0b1a"),FAR=new THREE.Color("#3038b0");
+const spiralRoll=(d,d0)=>THREE.MathUtils.degToRad(FR.TILT-FR.TWIST*Math.log(d/d0)/Math.log(FR.G));
+
 // build()
-const FR={D0:39.5,G:1.25,FLOW:40,TILT:8,TWIST:2.2},NEAR=new THREE.Color("#0a0b1a"),FAR=new THREE.Color("#3038b0");
-function rrPath(p,w,h,r){const x=-w/2,y=-h/2;p.moveTo(x+r,y);p.lineTo(x+w-r,y);p.quadraticCurveTo(x+w,y,x+w,y+r);p.lineTo(x+w,y+h-r);p.quadraticCurveTo(x+w,y+h,x+w-r,y+h);p.lineTo(x+r,y+h);p.quadraticCurveTo(x,y+h,x,y+h-r);p.lineTo(x,y+r);p.quadraticCurveTo(x,y,x+r,y)}
+const rrPath=(p,w,h,r)=>{const x=-w/2,y=-h/2;p.moveTo(x+r,y);p.lineTo(x+w-r,y);p.quadraticCurveTo(x+w,y,x+w,y+r);p.lineTo(x+w,y+h-r);p.quadraticCurveTo(x+w,y+h,x+w-r,y+h);p.lineTo(x+r,y+h);p.quadraticCurveTo(x,y+h,x,y+h-r);p.lineTo(x,y+r);p.quadraticCurveTo(x,y,x+r,y)};
 const wall=new THREE.Shape();wall.moveTo(-160,-120);wall.lineTo(160,-120);wall.lineTo(160,120);wall.lineTo(-160,120);wall.lineTo(-160,-120);
 const win=new THREE.Path();rrPath(win,80,60,4.5);wall.holes.push(win);
 const wallGeo=new THREE.ShapeGeometry(wall,10);
 const edge=new THREE.Shape();rrPath(edge,80,60,4.5);
-const edgeGeo=new THREE.BufferGeometry().setFromPoints(edge.getPoints(10));
+const P=edge.getPoints(10);if(P[0].distanceTo(P[P.length-1])<1e-6)P.pop();
+const N=P.map((p,i)=>{const a=P[(i+P.length-1)%P.length],b=P[(i+1)%P.length],t=b.clone().sub(a).normalize();return new THREE.Vector2(t.y,-t.x)});
+if(N[0].dot(P[0])<0)N.forEach(v=>v.negate());           // outward normals
+const idx=[];for(let i=0;i<P.length;i++){const j=(i+1)%P.length;idx.push(2*i,2*i+1,2*j,2*j,2*i+1,2*j+1)}
+EDGE={P,N};
 for(let n=-4;n<=12;n++){
   const g=new THREE.Group();
-  g.add(new THREE.Mesh(wallGeo,new THREE.MeshBasicMaterial({color:NEAR,fog:false})));
-  [["#3fd4d4",-.24],["#ff4a8a",.24],["#f4f4ec",0]].forEach(([c,dx],j)=>{
-    const l=new THREE.LineLoop(edgeGeo,new THREE.LineBasicMaterial({color:c,transparent:true,fog:false}));
-    l.position.set(dx,0,.05+j*.01);g.add(l)});
+  // polygonOffset keeps deep walls from fighting with their edges
+  g.add(new THREE.Mesh(wallGeo,new THREE.MeshBasicMaterial({color:NEAR.clone(),fog:false,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1})));
+  const eg=new THREE.BufferGeometry();eg.setAttribute("position",new THREE.BufferAttribute(new Float32Array(P.length*6),3));eg.setIndex(idx);
+  [["#3fd4d4",-1],["#ff4a8a",1],["#f4f4ec",0]].forEach(([c,dx],j)=>{
+    const l=new THREE.Mesh(eg,new THREE.MeshBasicMaterial({color:c,transparent:true,fog:false,depthWrite:false,side:THREE.DoubleSide}));
+    l.userData.dx=dx;l.position.z=.05+j*.01;l.frustumCulled=false;g.add(l)});
   scene.add(g);frames.push([g,n]);
 }
 
@@ -197,6 +220,12 @@ frames.forEach(([g,n])=>{
   g.children[0].material.color.copy(NEAR).lerp(FAR,Math.max(0,Math.min(1,(d-30)/220)));
   const op=Math.max(.3,Math.min(.75,.3+.06*i))*Math.max(0,Math.min(1,12-i)); // deepest frame fades in, so the wrap never pops
   for(let j=1;j<4;j++)g.children[j].material.opacity=op;
+  const wpp=pxScale()*2*d*Math.tan(THREE.MathUtils.degToRad(cam.fov/2))/innerHeight; // world units per design px here
+  for(let j=1;j<4;j++)g.children[j].position.x=g.children[j].userData.dx*FR.FRINGE*wpp;
+  const w=wpp*FR.STROKE/2;
+  if(Math.abs(w-frameW[n+4])>w*.01){frameW[n+4]=w;const a=g.children[1].geometry.attributes.position,A=a.array,{P,N}=EDGE;
+    for(let k=0;k<P.length;k++){A[6*k]=P[k].x-N[k].x*w;A[6*k+1]=P[k].y-N[k].y*w;A[6*k+2]=0;A[6*k+3]=P[k].x+N[k].x*w;A[6*k+4]=P[k].y+N[k].y*w;A[6*k+5]=0}
+    a.needsUpdate=true}
 });
 ```
 
@@ -210,8 +239,9 @@ Each gate becomes a VCR blue screen that sits in the spiral as the innermost scr
 
 - `gateCanvas(t)`: 1024 × 768 canvas, clipped to a rounded rect (radius 58). Fill `#1d2bd6`, then an 8px `#f4f4ec` outline just inside the edge. Draw the year centred in VT323, starting at 420px and shrinking to fit 78% of the width (as the current fit code does): first in black offset by (14, 14), then in `#f4f4ec`.
 - Mesh: `PlaneGeometry(80,60)`, material `{map, transparent:true, fog:false, depthWrite:false}`.
-- Position (`zOf(yd)-6`) and the distance-based opacity rule in `frame()` stay as they are.
-- Roll it to match the spiral each frame: `const d=cz-g.position.z; if(d>1) g.rotation.z=THREE.MathUtils.degToRad(FR.TILT-FR.TWIST*Math.log(d/FR.D0)/Math.log(FR.G))`.
+- The real position is still `zOf(yd)-6`: `sceneZ()` stores it in `g.userData.z`. The distance-based opacity rule in `frame()` stays as it is and uses the **real** distance `d = cz - g.userData.z` (and the previous gate's real distance).
+- Keep the next year's blue screen as the innermost screen: draw each gate at `dd = min(d, FR.GATE_MAX)` (235 units) from the camera, `g.position.z = cz - dd`. Cards deeper than that are hidden behind it, as in the reference.
+- Roll it by the drawn distance: `if(dd>1) g.rotation.z=spiralRoll(dd,FR.D0)`.
 
 ### 4.5 Cards and pictures
 
@@ -229,12 +259,12 @@ New `freezeFrame(x,e,W,H)` for the panel picture (`open()` calls it at 800 × 47
 Card behaviour:
 
 - Roll each live card with the spiral, every frame, after its `lookAt`: `const d=cz-m.position.z; if(d>1) m.rotateZ(THREE.MathUtils.degToRad(Math.max(-12,Math.min(8,FR.TILT-FR.TWIST*Math.log(d/22.2)/Math.log(FR.G)))))`. The selected card ends up about 3° off level at its resting distance, as in the reference. That means calling `lookAt` per frame for live cards; there are few enough.
-- Dimming of unselected cards while one is open: 0.6 instead of 0.28.
-- `selFrame` texture (560 × 440, same plane): no glow. A 8px `#ffe94a` rounded-rect stroke on the card outline (`rr(x,48,48,464,344,22)`), plus four white viewfinder corner brackets outside it: L shapes with 56px arms, 8px thick, `#f4f4ec`, on the corners of the rect (18, 18, 524, 404). Keep the gentle pulse.
+- Dimming of unselected cards while one is open: darken, don't fade, so walls never show through a card. Opacity stays `e.alpha`; ease `e.dim` toward 0.55 and set `material.color.setScalar(e.dim)`.
+- `selFrame` texture (560 × 440, same plane): no glow. A 8px `#ffe94a` rounded-rect stroke on the card outline (`rr(x,48,48,464,344,22)`), plus four white viewfinder corner brackets outside it: L shapes with 56px arms, 8px thick, `#f4f4ec`, on the corners of the rect (18, 18, 524, 404). Keep the gentle pulse. Draw it just **in front of** the card (`translateZ(+.02)`, renderOrder above the card) so the yellow stroke covers the card's white border.
 
 ## 5. Small screens and accessibility
 
-- Under 700px: the panel stays a bottom sheet; bars go to two rows of four; the controls row wraps as it does now.
+- Under 700px: the panel stays a bottom sheet; bars go to two rows of four (48px tall, 19px text, so long names fit); the controls row wraps as it does now.
 - Hit targets stay at 44px or more. Focus rings are yellow and visible on blue, black and the label.
 - Colours in the tables above meet 4.5:1 for their text. Do not put white text on the red or magenta bars, or dark text on the blue one.
 - Under reduced motion: no tracking-band jitter, no selection pulse. The spiral only moves when the user travels, so it stays.
