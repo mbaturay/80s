@@ -306,6 +306,7 @@ function build(){
   [[a,b,1,1],[A,b,-1,1],[A,B,-1,-1],[a,B,1,-1]].forEach(([X,Y,sx,sy])=>{x.beginPath();x.moveTo(X+h*sx,Y+L*sy);x.lineTo(X+h*sx,Y+h*sy);x.lineTo(X+L*sx,Y+h*sy);x.stroke()});
   selFrame=new THREE.Mesh(new THREE.PlaneGeometry(10.86,8.53),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c),transparent:true,fog:false,depthWrite:false}));
   selFrame.visible=false;selFrame.renderOrder=4;scene.add(selFrame)}
+ buildProps();
  resize();addEventListener("resize",resize);
 }
 const pxScale=()=>Math.max(1,Math.min(1.8,innerWidth/1440,innerHeight/900)); // same factor as CSS --px
@@ -315,6 +316,58 @@ function view(){const w=innerWidth,h=innerHeight,X=Math.round(shift.x),Y=Math.ro
  if(X||Y){cam.aspect=(w+X)/(h+Y);cam.setViewOffset(w+X,h+Y,X,Y,w,h)}else{cam.clearViewOffset();cam.aspect=w/h}
  cam.updateProjectionMatrix()}
 
+/* ---------- 80s objects drifting through the tunnel (off switch: PROPS.on, or ?props=0 in the URL) ---------- */
+const PROPS={on:!/[?&]props=0\b/.test(location.search),N:8,RMIN:9.5,RMAX:12.5,BEHIND:60,FAR:540};
+let props=[];
+function buildProps(){
+ if(!PROPS.on)return;
+ scene.add(new THREE.HemisphereLight("#f4f4ec","#1b1f5a",.9));
+ const sun=new THREE.DirectionalLight("#ffffff",.8);sun.position.set(.4,.8,1);scene.add(sun);scene.add(sun.target);
+ const L=c=>new THREE.MeshLambertMaterial({color:c}),B=(w,h,d,m,x=0,y=0,z=0)=>{const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);o.position.set(x,y,z);return o},
+  C=(r,h,m,x=0,y=0,z=0,seg=24)=>{const o=new THREE.Mesh(new THREE.CylinderGeometry(r,r,h,seg),m);o.rotation.x=Math.PI/2;o.position.set(x,y,z);return o};
+ const black=L("#16161c"),dark=L("#2a2a33"),silver=L("#b8bcc6"),white=L("#f4f4ec"),red=L("#e04a3e");
+ const make={
+  cube(){const g=new THREE.Group(),F=["#e04a3e","#f09a30","#f4f4ec","#e6de3a","#4a63f0","#46cf52"].map(L);
+   for(let x=-1;x<=1;x++)for(let y=-1;y<=1;y++)for(let z=-1;z<=1;z++){const m=[x>0?F[0]:black,x<0?F[1]:black,y>0?F[2]:black,y<0?F[3]:black,z>0?F[4]:black,z<0?F[5]:black];
+    const o=new THREE.Mesh(new THREE.BoxGeometry(.92,.92,.92),m);o.position.set(x,y,z);g.add(o)}
+   g.scale.setScalar(.9);return g},
+  boombox(){const g=new THREE.Group();g.add(B(6,3,1.4,silver));
+   [-1.8,1.8].forEach(x=>{g.add(C(1.05,.2,dark,x,-.25,.72));g.add(C(.45,.24,black,x,-.25,.74))});
+   g.add(B(1.6,1,.2,black,0,-.3,.72));g.add(B(1.2,.6,.24,L("#3fd4d4"),0,-.3,.73));
+   for(let i=0;i<5;i++)g.add(B(.28,.18,.3,black,-.7+i*.35,1.05,.7));
+   const h=new THREE.Mesh(new THREE.TorusGeometry(2.2,.14,8,24,Math.PI),dark);h.position.y=1.5;g.add(h);return g},
+  walkman(){const g=new THREE.Group();g.add(B(2.4,3.4,.8,L("#4a63f0")));g.add(B(1.9,1.3,.1,black,0,.5,.42));
+   [-.45,.45].forEach(x=>g.add(C(.3,.12,white,x,.5,.46)));g.add(B(2,.25,.3,silver,0,1.55,.1));
+   const band=new THREE.Mesh(new THREE.TorusGeometry(1.6,.09,8,24,Math.PI),silver);band.position.set(0,2.3,0);g.add(band);
+   [-1.6,1.6].forEach(x=>{const p=C(.5,.35,L("#f09a30"),x,2.3,0);p.rotation.set(0,0,Math.PI/2);g.add(p)});return g},
+  cassette(){const g=new THREE.Group();g.add(B(4,2.5,.4,black));g.add(B(3.4,1.2,.05,L("#e6de3a"),0,.35,.22));
+   g.add(B(1.8,.55,.06,dark,0,.25,.25));[-.55,.55].forEach(x=>g.add(C(.24,.08,white,x,.25,.27)));return g},
+  floppy(){const g=new THREE.Group();g.add(B(3,3,.12,L("#1d2bd6")));g.add(B(1.5,.95,.16,silver,.1,1.02,0));
+   g.add(B(2.3,1.6,.14,white,0,-.55,0));return g},
+  phone(){const g=new THREE.Group();g.add(B(1.1,3.8,.7,dark));g.add(C(.08,1.4,black,.35,2.5,0));g.children[1].rotation.x=0;
+   g.add(B(.8,.5,.1,L("#46cf52"),0,1.2,.36));for(let r=0;r<4;r++)for(let c=0;c<3;c++)g.add(B(.2,.16,.08,silver,-.25+c*.25,.4-r*.35,.37));return g},
+  joystick(){const g=new THREE.Group();g.add(B(2.2,.8,2.2,black));const s=C(.14,1.8,black,0,1.2,0);s.rotation.x=0;g.add(s);
+   const b=new THREE.Mesh(new THREE.SphereGeometry(.38,16,12),red);b.position.y=2.15;g.add(b);g.add(C(.25,.2,red,-.7,.45,.7));g.rotation.x=.5;return g},
+  vhs(){const g=new THREE.Group();g.add(B(4.1,2.3,.55,black));g.add(B(2.6,.8,.05,white,-.3,.5,.3));
+   g.add(B(1.2,.7,.06,dark,1.1,-.45,.3));return g}};
+ const kinds=Object.keys(make),r0=rng(1985);
+ for(let i=0;i<PROPS.N;i++){const k=kinds[i%kinds.length],g=make[k]();g.userData={k,r:r0};scene.add(g);props.push(g)}
+}
+function placeProp(g,cz,ahead){
+ const R=g.userData.r,a=R()*6.283,r=PROPS.RMIN+R()*(PROPS.RMAX-PROPS.RMIN);
+ g.position.set(Math.cos(a)*r,Math.sin(a)*r,ahead?cz-PROPS.FAR*(.55+.45*R()):cz+15+R()*(PROPS.BEHIND-25));
+ g.rotation.set(R()*6.3,R()*6.3,R()*6.3);
+ g.userData.v=reduce?0:2+R()*3;g.userData.s=reduce?[0,0,0]:[R()-.5,R()-.5,R()-.5].map(v=>v*1.2);
+}
+function moveProps(dt,cz){
+ if(!props.length)return;
+ props.forEach((g,i)=>{
+  if(g.userData.v==null){placeProp(g,cz,true);g.position.z=cz-40-i*(PROPS.FAR-40)/PROPS.N;return}
+  g.position.z+=g.userData.v*dt;const s=g.userData.s;g.rotation.x+=s[0]*dt;g.rotation.y+=s[1]*dt;g.rotation.z+=s[2]*dt;
+  if(g.position.z>cz+PROPS.BEHIND)placeProp(g,cz,true);           // passed the viewer: send it far ahead
+  else if(g.position.z<cz-PROPS.FAR-60)placeProp(g,cz,false);   // travelling backwards: recycle it behind the viewer
+ });
+}
 /* ---------- layout: elastic time, fair-share slices, no overlaps ---------- */
 function table(){
  const L=new Float32Array(NT).fill(BASE_L),W=[1,2,3,2,1];
@@ -455,7 +508,7 @@ function frame(now){
    for(let k=0;k<P.length;k++){A[6*k]=P[k].x-N[k].x*w;A[6*k+1]=P[k].y-N[k].y*w;A[6*k+2]=0;A[6*k+3]=P[k].x+N[k].x*w;A[6*k+4]=P[k].y+N[k].y*w;A[6*k+5]=0}
    a.needsUpdate=true}
  });
- stream();
+ stream();moveProps(dt,cz);
  // gates: opacity from the real distance; the upcoming one is drawn no deeper than GATE_MAX so it stays the innermost screen
  gates.forEach((g,i)=>{const d=cz-g.userData.z,pd=i?cz-gates[i-1].userData.z:-99,dd=Math.min(d,FR.GATE_MAX);g.position.z=cz-dd;
   g.material.opacity=Math.max(0,Math.min(1,(d-26)/30,(26-pd)/40));g.visible=g.material.opacity>.01;if(dd>1)g.rotation.z=spiralRoll(dd,FR.D0)});
