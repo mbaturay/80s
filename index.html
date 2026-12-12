@@ -259,7 +259,7 @@ function gateCanvas(t){
 /* ---------- 3D ---------- */
 let EV=[],SRC={},R,scene,cam,cardGeo,live=new Map(),gates=[],frames=[],ray,ptr=new THREE.Vector2(9,9),hover=null,sel=null;
 // video-feedback frames: D0 depth of the reference window, G depth ratio between frames, FLOW travel per frame, TILT/TWIST roll in degrees
-let EDGE,frameW=new Float32Array(17);const FR={D0:39.5,G:1.25,FLOW:40,TILT:8,TWIST:2.2,STROKE:2,FRINGE:3},NEAR=new THREE.Color("#0a0b1a"),FAR=new THREE.Color("#3038b0");
+let EDGE,frameW=new Float32Array(17);const FR={D0:39.5,G:1.25,FLOW:40,TILT:8,TWIST:2.2,STROKE:2,FRINGE:3,GATE_MAX:235},NEAR=new THREE.Color("#0a0b1a"),FAR=new THREE.Color("#3038b0");
 const spiralRoll=(d,d0)=>THREE.MathUtils.degToRad(FR.TILT-FR.TWIST*Math.log(d/d0)/Math.log(FR.G));
 let day=START,target=START,playing=!reduce,sway={x:0,y:0,tx:0,ty:0},selFrame,shift={x:0,y:0};
 
@@ -359,7 +359,7 @@ function relayout(instant){
 function lerpPos(e,t){const f=e.from,o=e.to;if(!f||t>=1)return e.cur={...o};return e.cur={a:f.a+(o.a-f.a)*t,r:f.r+(o.r-f.r)*t,z:f.z+(o.z-f.z)*t}}
 const xyz=p=>[Math.cos(p.a)*p.r,Math.sin(p.a)*p.r,p.z];
 function sceneZ(){
- gates.forEach(g=>g.position.set(0,0,zOf(g.userData.yd)-6));
+ gates.forEach(g=>{g.userData.z=zOf(g.userData.yd)-6;g.position.set(0,0,g.userData.z)});
 }
 function shown(e){return !off.has(e.cat)}
 function makeCard(e){
@@ -456,7 +456,9 @@ function frame(now){
    a.needsUpdate=true}
  });
  stream();
- gates.forEach((g,i)=>{const d=cz-g.position.z,pd=i?cz-gates[i-1].position.z:-99;g.material.opacity=Math.max(0,Math.min(1,(d-26)/30,(26-pd)/40));g.visible=g.material.opacity>.01;if(d>1)g.rotation.z=spiralRoll(d,FR.D0)});
+ // gates: opacity from the real distance; the upcoming one is drawn no deeper than GATE_MAX so it stays the innermost screen
+ gates.forEach((g,i)=>{const d=cz-g.userData.z,pd=i?cz-gates[i-1].userData.z:-99,dd=Math.min(d,FR.GATE_MAX);g.position.z=cz-dd;
+  g.material.opacity=Math.max(0,Math.min(1,(d-26)/30,(26-pd)/40));g.visible=g.material.opacity>.01;if(dd>1)g.rotation.z=spiralRoll(dd,FR.D0)});
  ray.setFromCamera(ptr,cam);
  const hit=ray.intersectObjects([...live.values()])[0],h=hit?hit.object.userData.e:null;
  if(h!==hover){hover=h;$("gl").style.cursor=h?"pointer":""}
