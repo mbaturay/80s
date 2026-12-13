@@ -126,7 +126,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 <div id="load">Loading the decade…</div>
 <div class="hud">
  <div id="mode"></div>
- <div class="ttl"><h1>1980s time tunnel</h1> <span class="ver">rewind v4</span></div>
+ <div class="ttl"><h1>1980s time tunnel</h1> <span class="ver">rewind v4.1</span></div>
  <div id="when">1980</div>
  <p id="count"></p>
 </div>
@@ -450,46 +450,68 @@ function stream(){
 }
 
 /* ---------- tape noise ----------
- Worn-tape tracking noise: a band of white streaks appears at a random height, drifts up or down
- the screen, shears the picture under it sideways, then fades; after a pause another turns up
- somewhere else, with its own height and speed. Now and then a tall band rolls across the whole
- picture. Drawn on a 2D canvas over the tunnel, sampling the WebGL canvas right after it renders. */
-const TAPE={GAP:[.5,2.6],LIFE:[.35,1.6],H:[8,46],SPEED:[-50,170],ROLL:.14,ROLL_H:[90,190],ROLL_SPEED:[260,520],SHEAR:22,SCALE:.5};
-let tapeX,tapeBands=[],tapeWait=.8;
+ Worn VHS look, drawn on a 2D canvas over the tunnel (#track, half resolution):
+ - a faint layer of speckle and short horizontal streaks over the whole picture, re-dealt every couple
+   of frames so it shimmers;
+ - every few seconds a tracking fault: a thick band of bright, smeared grain, usually near the top,
+   with a trail of short white streaks under it; the picture under the trail slips sideways; it creeps,
+   flickers and fades after a second or two;
+ - once in a while a single bright dash.
+ Textures are baked once at start, so a frame only copies them. */
+const TAPE={SCALE:.5,FILM:.55,GAP:[3,8],LIFE:[.7,2.2],H:[.08,.18],TOP:.7,DRIFT:24,SHEAR:10,DASH:.012};
+let tapeX,tapeTex,tapeFault=null,tapeWait=2,tapeDeal=0,tapeDash=null;
 const rnd=(a,b)=>a+Math.random()*(b-a);
-function tapeSize(){const c=$("track");c.width=Math.ceil(innerWidth*TAPE.SCALE);c.height=Math.ceil(innerHeight*TAPE.SCALE);tapeX=c.getContext("2d")}
-function tapeBand(){
- const H=innerHeight,u=pxScale(),roll=Math.random()<TAPE.ROLL,h=(roll?rnd(...TAPE.ROLL_H):rnd(...TAPE.H))*u;
- const v=(roll?rnd(...TAPE.ROLL_SPEED)*(Math.random()<.8?1:-1):rnd(...TAPE.SPEED))*u;
- return{y:roll?(v>0?-h:H):rnd(.06,.72)*H,h,v,age:0,life:roll?(H+h)/Math.abs(v):rnd(...TAPE.LIFE),roll,seed:Math.random()*1e3,
-  streaks:Array.from({length:roll?18:6+Math.random()*7|0},()=>({y:Math.random(),x:Math.random(),w:rnd(.04,.4),t:rnd(1,3)*u,a:rnd(.35,.9),v:rnd(-260,260)*u}))};
+function tapeBake(){
+ const mk=(w,h,f)=>{const c=document.createElement("canvas");c.width=w;c.height=h;f(c.getContext("2d"),w,h);return c};
+ const ink=(x,a)=>x.fillStyle=`rgba(226,240,234,${a})`;
+ // film: sparse specks and short streaks, tiled over the screen
+ const film=[0,1,2,3].map(()=>mk(512,512,(x,w,h)=>{
+  for(let i=0;i<700;i++){ink(x,rnd(.15,.7));x.fillRect(Math.random()*w|0,Math.random()*h|0,1,1)}
+  for(let i=0;i<90;i++){ink(x,rnd(.08,.35));x.fillRect(Math.random()*w|0,Math.random()*h|0,rnd(3,26)|0,1)}
+  for(let y=0;y<h;y+=rnd(5,16)|0){ink(x,rnd(.015,.05));x.fillRect(0,y,w,1)}
+ }));
+ // band: dense smeared grain; soft top, harder bottom edge
+ const band=[0,1,2].map(()=>mk(512,128,(x,w,h)=>{
+  for(let y=0;y<h;y++){const t=y/h,env=Math.min(1,t/.35)*Math.min(1,(1-t)/.08);if(env<=0)continue;
+   for(let i=0;i<60;i++){ink(x,env*rnd(.15,.85));x.fillRect(Math.random()*w|0,y,rnd(1,14)|0,1)}}
+ }));
+ // trail: short streaks under the band, thinning out downwards
+ const trail=[0,1,2].map(()=>mk(512,256,(x,w,h)=>{
+  for(let y=0;y<h;y++){const n=Math.round(14*Math.pow(1-y/h,1.6));for(let i=0;i<n;i++){ink(x,rnd(.2,.75));x.fillRect(Math.random()*w|0,y,rnd(2,20)|0,1)}}
+ }));
+ return{film,band,trail,pat:film.map(c=>tapeX.createPattern(c,"repeat"))};
 }
+function tapeSize(){const c=$("track");c.width=Math.ceil(innerWidth*TAPE.SCALE);c.height=Math.ceil(innerHeight*TAPE.SCALE);tapeX=c.getContext("2d");tapeTex=tapeTex||tapeBake()}
 function tape(now,dt){
- const x=tapeX,c=$("track"),k=TAPE.SCALE;if(!x)return;
- x.clearRect(0,0,c.width,c.height);
+ const x=tapeX,c=$("track");if(!x)return;
+ const W=c.width,H=c.height,k=TAPE.SCALE;
+ x.clearRect(0,0,W,H);
  if(reduce)return;
+ // 1. film grain, re-dealt every other frame at a random offset
+ if(!(tapeDeal++&1))tapeTex.i=Math.random()*4|0,tapeTex.ox=Math.random()*512,tapeTex.oy=Math.random()*512;
+ x.save();x.globalAlpha=TAPE.FILM*(tapeFault?1.4:1);x.translate(tapeTex.ox,tapeTex.oy);x.fillStyle=tapeTex.pat[tapeTex.i];x.fillRect(-tapeTex.ox,-tapeTex.oy,W,H);x.restore();
+ // 2. tracking fault
  tapeWait-=dt;
- if(tapeWait<=0&&tapeBands.length<2){tapeBands.push(tapeBand());tapeWait=rnd(...TAPE.GAP)}
- const W=innerWidth,G=R.domElement,gx=G.width/W,gy=G.height/innerHeight;
- tapeBands=tapeBands.filter(b=>{
-  b.age+=dt;b.y+=b.v*dt;if(b.age>=b.life)return false;
-  const f=b.roll?1:Math.min(1,b.age/.12,(b.life-b.age)/.25),flick=.6+.4*Math.sin(now/37+b.seed);
-  // shear the picture under the band: slices shifted sideways, most at the band's centre
-  for(let y=Math.max(0,b.y);y<Math.min(innerHeight,b.y+b.h);y+=3*k*2){
-   const m=Math.sin(Math.PI*(y-b.y)/b.h),dx=(Math.sin(y*.21+now/53+b.seed)+.6*Math.sin(y*.07-now/91))*TAPE.SHEAR*pxScale()*m*f;
-   x.drawImage(G,0,y*gy,G.width,6*gy,dx*k,y*k,W*k,6*k);
+ if(!tapeFault&&tapeWait<=0){const h=rnd(...TAPE.H)*H;tapeFault={y:Math.random()<TAPE.TOP?rnd(-.3,.15)*H:rnd(.15,.6)*H,h,v:rnd(-1,1)*TAPE.DRIFT*k,age:0,life:rnd(...TAPE.LIFE),j:0}}
+ const f=tapeFault;
+ if(f){
+  f.age+=dt;f.y+=f.v*dt;
+  if(f.age>=f.life){tapeFault=null;tapeWait=rnd(...TAPE.GAP)}
+  else{
+   const a=Math.min(1,f.age/.15,(f.life-f.age)/.4)*(.75+.25*Math.random()),y=f.y+(Math.random()-.5)*2*k,th=f.h*1.6;
+   // the picture under the trail slips sideways, a few slices at a time
+   const G=R.domElement,gs=G.height/H;
+   for(let s=0;s<4;s++){const sy=y+f.h+s*th/4,dx=(Math.random()-.3)*TAPE.SHEAR*pxScale()*k*a;if(sy>H)break;x.drawImage(G,0,sy*gs,G.width,th/4*gs,dx,sy,W,th/4)}
+   const i=Math.random()*3|0,ox=Math.random()*W;
+   x.globalAlpha=a;
+   x.drawImage(tapeTex.trail[i],ox,0,512,256,0,y+f.h*.9,W,th);x.drawImage(tapeTex.trail[(i+1)%3],0,0,512,256,0,y+f.h*.9,W,th);
+   x.drawImage(tapeTex.band[i],-ox*.3,y,W*1.3,f.h);
+   x.globalAlpha=1;
   }
-  // grey wash and white tracking streaks that slide along the band
-  x.fillStyle=`rgba(244,244,236,${.1*f})`;x.fillRect(0,b.y*k,W*k,b.h*k);
-  for(const s of b.streaks){
-   s.x=(s.x+s.v*dt/W+1)%1;const sy=b.y+s.y*b.h,sw=s.w*W;
-   x.fillStyle=`rgba(244,244,236,${s.a*f*flick})`;
-   x.fillRect(s.x*W*k,sy*k,sw*k,s.t*k);if(s.x*W+sw>W)x.fillRect((s.x*W-W)*k,sy*k,sw*k,s.t*k);
-  }
-  // a bright hairline along the band's leading edge
-  x.fillStyle=`rgba(244,244,236,${.5*f})`;x.fillRect(0,(b.v>0?b.y+b.h:b.y)*k,W*k,Math.max(1,1.5*pxScale()*k));
-  return true;
- });
+ }
+ // 3. an odd bright dash
+ if(!tapeDash&&Math.random()<TAPE.DASH)tapeDash={x:Math.random()*W,y:Math.random()*H*.8,w:rnd(8,30)*k*pxScale(),n:3+Math.random()*4|0};
+ if(tapeDash){const d=tapeDash;x.fillStyle="rgba(244,250,246,.9)";x.fillRect(d.x,d.y,d.w,Math.max(1,1.5*k));x.fillStyle="rgba(244,250,246,.35)";x.fillRect(d.x+d.w,d.y,d.w*.8,Math.max(1,1.5*k));if(--d.n<=0)tapeDash=null}
 }
 
 /* ---------- HUD ---------- */
