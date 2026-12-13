@@ -48,5 +48,15 @@
   "added": "2026-12-13",
   "notes": "One embeddable video per event where a fitting one exists: official music videos, trailers, news footage.",
   "events": 352
+ },
+ {
+  "id": "historic-newspapers-1980",
+  "name": "Historic Newspapers: What Happened in 1980? (timeline article)",
+  "kind": "web",
+  "url": "https://www.historic-newspapers.com/en-ca/blogs/article/1980-timeline",
+  "quality": 2,
+  "added": "2026-12-13",
+  "notes": "Month-by-month list of the year's events. New events were written up in our own words and enriched with Wikipedia and YouTube.",
+  "events": 165
  }
 ]
