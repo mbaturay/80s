@@ -75,3 +75,32 @@ Older versions stay playable on the site under versions/<n>/ (they share data/ a
 https://mbaturay.github.io/80s/versions/v5.4/
 Murat (Dec 13) went back to v5.4 (video inside the article, full-screen button) as the line to continue from. v6.0 is
 kept on branch rewind-v6 / tag rewind-v6.0 and on the site at https://mbaturay.github.io/80s/versions/v6.0/
+
+## Timeline pipeline (data/timeline.json)
+A re-runnable build that merges three outside sources into one file for 1980-1990:
+
+    npm run timeline                 # fetches only what is missing from data/raw/
+    npm run timeline -- --refresh    # fetch everything again
+    npm run timeline -- --offline    # never fetch
+
+Optional: `TIMELINE_CONTACT=you@example.com npm run timeline` adds a contact to the User-Agent sent to Wikimedia.
+
+Sources (raw downloads cached in `data/raw/`, which git ignores):
+1. slashyear bulk dump (`/dump/datapackage.json`, then `/dump/events.ndjson.gz`): sentences quoted from Wikipedia year
+   articles. Its `section` sets the category; Births and Deaths become `b` and `x`.
+2. Wikimedia On This Day (`/api/rest_v1/feed/onthisday/all/MM/DD`, all 366 days, about 1 request a second): events,
+   births and deaths. Gives Wikidata ids, Wikipedia articles and pictures. Event categories come from keywords in the text.
+3. Billboard Hot 100 (`data-out/hot-100-current.csv` from utdata/rwd-billboard-data), turned into #1 runs: consecutive
+   chart weeks at #1 by the same song. A song that returns to #1 later gets a second entry.
+
+Output entry: `{id, date ("YYYY" | "YYYY-MM" | "YYYY-MM-DD"), precision, year, category, title, summary, image?, wikidata?,
+wikipedia?, sources: [{name, url}]}`. `category` uses the tunnel's codes (w m s p t c d o) plus `b` births and `x` deaths.
+`data/timeline.sources.json` lists the sources, licenses and category names. `reports/timeline-build.txt` has the counts per
+source, duplicates merged (with every merged pair), and the entries with only month or year precision.
+
+Duplicates: first the same Wikidata id or Wikipedia article within the same kind (event, birth, death, song; events also need
+the same date), then the same date plus a fuzzy title match. A merged entry keeps the sources of both.
+
+Attribution: text, links and pictures from Wikipedia and Wikimedia (On This Day, and slashyear's quotes of Wikipedia) are
+CC BY-SA 4.0. Credit Wikipedia contributors, link the article (each entry's `sources` url points at it), and share changes
+under the same license. Pictures keep the license shown on their Wikimedia Commons file page.

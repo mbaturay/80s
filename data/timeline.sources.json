@@ -1,0 +1,40 @@
+{
+ "file": "data/timeline.json",
+ "years": [
+  1980,
+  1990
+ ],
+ "categories": {
+  "w": "World & politics",
+  "m": "Music",
+  "s": "Film & TV",
+  "p": "Sports",
+  "t": "Science & tech",
+  "c": "Crime",
+  "d": "Disasters",
+  "o": "Business & oddities",
+  "b": "Births",
+  "x": "Deaths"
+ },
+ "sources": [
+  {
+   "name": "slashyear (Wikipedia year articles)",
+   "url": "https://slashyear.com",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "name": "Wikipedia On This Day",
+   "url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/all/",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "name": "Billboard Hot 100 (utdata/rwd-billboard-data)",
+   "url": "https://github.com/utdata/rwd-billboard-data",
+   "license": "Chart data from Billboard, compiled by the UT Data project",
+   "licenseUrl": "https://github.com/utdata/rwd-billboard-data"
+  }
+ ],
+ "attribution": "Text, pictures and links from Wikipedia and Wikimedia (On This Day, and slashyear's quotes of Wikipedia year articles) are licensed CC BY-SA 4.0: credit Wikipedia contributors, link the article (the entry's sources url), and share changes under the same license. Pictures keep the license on their Wikimedia Commons file page."
+}

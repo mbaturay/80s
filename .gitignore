@@ -5,3 +5,5 @@ tools/enrich/parts/
 dist/
 dist.tar
 __pycache__/
+data/raw/
+node_modules/

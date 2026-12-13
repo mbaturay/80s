@@ -1,0 +1,982 @@
+Timeline build, years 1980-1990 (offline)
+
+Read per source:
+  slashyear        2801  {"event":2515,"birth":86,"death":200}
+  On This Day      13252  {"event":1207,"birth":9642,"death":2403}
+  Billboard #1s    261 runs
+
+Duplicates merged: 659  {"wikidata":5,"date+title":654}
+  entries backed by more than one source: 602
+  otd + otd: 5
+  otd + slashyear: 654
+
+Output: 15655 entries
+  precision: day 15355, month 91, year 209
+  categories: w 1184, m 307, s 55, p 114, t 711, c 319, d 505, o 283, b 9684, x 2493
+  per year: 1980 1407, 1981 1506, 1982 1438, 1983 1418, 1984 1417, 1985 1398, 1986 1480, 1987 1405, 1988 1352, 1989 1407, 1990 1427
+  with Wikidata 13242, with picture 11451
+
+Entries with only month precision:
+  1980-02  Johore Safari World, Malaysia's first safari park was opened to public
+  1980-03  19: King Juan Carlos of Spain arrives in the Netherlands for a state visit lasting 3…
+  1980-03  3: The army removes barricades after the mayor of Amsterdam assigns them to reconquer the…
+  1980-04  21: The first angioplasty treatment takes place at the Saint Antonius Hospital in Utrecht
+  1980-04  April Unknown date – Fancl Cosmetics, as predecessor of FANCL was founded
+  1980-05  8: In urban and regional public transportation strip tickets are implemented as part of…
+  1980-05  the Federal Shariat Court was established
+  1980-05  The village level administrative bodies were formed for the first time under the title of…
+  1980-06  25: Prime minister Dries van Agt hands the 37 first inhabitants of Almere their house keys
+  1980-07  25: Winsum train disaster: Two trains collide between the villages Winsum and Sauwerd,…
+  1980-08  A tribal uprising in eastern Libya triggers five days of fighting
+  1980-10  Letter of 40 intellectuals
+  1980-10  The religious show Ang Dating Daan starts its radio broadcast through DWWA
+  1980-12  28: Scapegoat Marinus van der Lubbe, is posthumously acquitted for setting fire to the…
+  1981-01  Until late January – Constant heavy rains that began on December 19, 1980, batter eastern…
+  1981-05  Aer Lingus flight 164 is hijacked just before landing at London Heathrow airport. The…
+  1981-05  Daniel K. Ludwig abandons the Jari project in the Amazon basin
+  1981-07  Passports reintroduced for New Zealanders travelling to Australia. The Australian Royal…
+  1981-09  Little Miss Bossy, the first book in the Little Miss series (the female counterpart to…
+  1981-10  Launch of the second Five-Year Economic and Social Transformation Plan (1982-1987)
+  1981-11  Cambodia by Kim Wilde was released
+  1981-11  The Unified Socialist Party of Mexico is founded by a merger of four parties
+  1981-12  Palestinian terrorist Ziad Abu Ein is extradited from the United States to Israel
+  1982-02  First reported cases of AIDS in Canada
+  1982-03  Libya hosted the 1982 African Cup of Nations
+  1982-04  Syria closes its oil pipeline with Iraq causing significant decrease in Iraqi oil exports
+  1982-04  The 1982 Malaysian General Elections. The State Assemblyman for Tampin, Negeri Sembilan,…
+  1982-05  14–15 May: Raid on Pebble Island
+  1983-02  Malaysia officially occupied the Layang-Layang Islands or "Swallow Reefs" atolls, one of…
+  1983-06  November – 1983 Italian regional elections
+  1983-11  The first Ekatmata Yatras held by Vishva Hindu Parishad
+  1983-12  The new Volkswagen Golf manages third place in the European Car of the Year award, which…
+  1984-01  The federal government planned to build a transit system between Sentul and Petaling Jaya
+  1984-04  A 915g jar of Vegemite is the first product in Australia to be electronically scanned at…
+  1984-06  June to July - A food poisoning occurs because mustard lotus root is infected with…
+  1984-08  first edition of the annual Festival de Baía das Gatas, on the island of São Vicenteo
+  1985-01  Funan Centre opens to the public. It evolved to Funan The IT Mall, and finally Funan…
+  1985-03  The GNU Manifesto, written by Richard Stallman, is first published
+  1985-04  Afghan War: The Soviet Union begins to transfer the burden of fighting the mujahideen to…
+  1985-04  The Soviet Union begins to transfer the burden of fighting the mujahideen to the armed…
+  1985-09  the Salvadoran government arrests four men, including Américo Mauro Araujo, a…
+  1985-11  Died: 6–7 November – Palace of Justice siege: 98 people
+  1985-12  President Saddam Hussain visits Moscow to meet Mikhail Gorbachev in an attempt to improve…
+  1986-01  Belfast City Hospital tower-block is opened
+  1986-01  President Barre and the Ethiopian president Mengistu Haile Mariam meet in Djibouti to…
+  1986-02  Ousted Marcos and his family are transported through airlift by four United States…
+  1986-03  Halley's Comet reaches the closest point to the Earth during its second visit to the…
+  1986-03  Johor Circuit (Pasir Gudang), the second Malaysian race track circuit after Batu Tiga…
+  1986-04  Gaddafi announces plans for a unified African gold dinar currency, to challenge the…
+  1986-04  The Japanese Equal Employment Opportunity Law went into effect. This law prohibits gender…
+  1986-06  Construction of the Oosterscheldekering, the world's largest openable storm surge flood…
+  1986-07  Launch of the second generation BMW 7 Series
+  1986-11  18–20 November – Chaim Herzog visits Singapore
+  1986-11  Giant's Causeway and the Causeway Coast is included in the first tranche of UNESCO World…
+  1986-11  Launch of the second generation Vauxhall Carlton, largest model in the Vauxhall range. It…
+  1987-03  5-6 March – 1987 Ecuador earthquakes: 6.0-7.2 Mw
+  1987-05  25-27 May – Mikhail Gorbachev visits Romania
+  1987-06  10-22 June – The 37th Vuelta a Colombia is held, Pablo Wilches wins
+  1987-06  Minister of External Affairs N. D. Tiwari visits North Korea as part of ministerial…
+  1987-07  Air travel and telephone links are re-established between Tunisia and Libya after being…
+  1987-07  Opening of the Petronas petroleum and gas refinery in Kerteh, Terengganu
+  1987-10  Pediatrician Guus de Jonge publishes groundbreaking article about Sudden Infant Death…
+  1987-12  The Thai–Laotian Border War begins
+  1988-01  The cargo ship Khian Sea deposits 4,000 tons of toxic waste in Haiti after wandering…
+  1988-07  Intermovement was established
+  1988-07  Opening of the Sultan Ismail Power Station in Paka, Terengganu, the largest power station…
+  1988-08  General Zia, the U.S. ambassador and top Pakistan army officials die in mysterious air…
+  1988-09  17-18 September – The Concert of Concerts is held in the Estadio El Campín in Bogotá
+  1988-09  1988 Non-Aligned Foreign Ministers Conference was held in Nicosia
+  1988-11  An explosion at Lenasia civic centre causes no injuries
+  1988-11  TAT-8, the first transatlantic telephone cable to use optical fibers, is completed. This…
+  1989-02  March - Beginning of the 1989–1990 Dutch farmers' protests
+  1989-03  Poland begins to liberalise its currency exchange in a move towards capitalism
+  1989-03  Six retired senior figures in the Romanian Communist Party, including Gheorghe Apostol…
+  1989-05  Genetic modification of adult human beings is tried for the first time, a gene tagging…
+  1989-05  The Soviet Union issues its first Visa card in a step to digitalise its banking system
+  1989-07  The Kabul regime successfully pushes back rebel forces from the strategic city of…
+  1989-08  Gazprom, an energy production and sales organization in Russia, becomes state-run…
+  1989-10  A group of 15 former top officials and military officers, having formed what they call a…
+  1989-10  Cold War: Perestroika – Nathan's Famous opens a hot dog stand in Moscow
+  1989-11  The first commercial dial-up Internet connection in North America is made, by The World…
+  1990-01  Sukkur rail disaster
+  1990-02  1–16 February: Her Majesty Elizabeth II of New Zealand visits
+  1990-02  March - Culmination of the 1989–1990 Dutch farmers' protests
+  1990-02  Smoking is banned on all cross-country flights in the United States
+  1990-06  On June 7 Universal Studios Florida opens to the public along with Nickelodeon Studios
+  1990-08  Benazir Bhutto's first government is dismissed as Prime Minister of Pakistan on charges…
+  1990-10  The Messeturm skyscraper in Frankfurt is completed, making it the tallest building in…
+  1990-10  Tim Berners-Lee begins his work on the World Wide Web, 19 months after his seminal 1989…
+  1990-11  The earliest known portable digital camera sold in the United States ships
+  1990-12  December Unknown date – A first convenience store retail GS25 (then LG25) open in…
+
+Entries with only year precision:
+  1980  1979–80 Mexican Primera División season
+  1980  20-30 July – 1980 Summer Olympics sailing events take place at the new Olympic Yachting…
+  1980  Best Speciality: 1979 SPT International Track Series
+  1980  Botafogo of Fogo won the Cape Verdean Football Championship
+  1980  Estimated population as of 31 December: 3,176,400
+  1980  Fazle Hasan Abed, the founder of BRAC, was awarded Ramon Magsaysay Award
+  1980  List of Mexican films of 1980
+  1980  Matilda Newport Day is abolished
+  1980  Mexico at the 1980 Summer Paralympics
+  1980  Mohammedan SC won 1980 Dhaka First Division League title, while Team BJMC came out…
+  1980  New Zealand was unplaced in the Oceania Cup tournament held in New Caledonia
+  1980  Pakistani cricket team visited Bangladesh but matches were abandoned due to unwarranted…
+  1980  Robert Dunlop makes first appearance at the Cookstown 100
+  1980  Sultan of Kelantan: Sultan Ismail Petra
+  1980  Sultan of Selangor: Sultan Salahuddin Abdul Aziz Shah
+  1980  The Centro de Investigación en Matemáticas is established
+  1980  The Pakistan Export Processing Zone Authority (EPZA) was established
+  1980  Work begins on the building of the Foyle Bridge in Derry
+  1980  Yang di-Pertuan Agong: Sultan Ahmad Shah
+  1980  Youth riots in the capital of the Soviet Republic of Estonia were quickly forced down
+  1981  A national census was conducted in 1981
+  1981  Abahani KC won 1981 Dhaka First Division League title
+  1981  Abu Dhabi Cultural Foundation
+  1981  Ali Duba is promoted to Syrian military general
+  1981  Around the end of 1981, China becomes the first country ever to reach a population of 1…
+  1981  CS Mindelense won the Cape Verdean Football Championship
+  1981  Cuba suffers a major outbreak of dengue fever, with 344,203 cases
+  1981  Liberia's first ambassador to the People's Republic of China, John Daniel Cox, retires
+  1981  Luxor AB presents the ABC 800 computer
+  1981  Marylebone Cricket Club cricket team visited Bangladesh and played a number of friendly…
+  1981  Mohammedan SC won the title of Bangladesh Federation Cup
+  1981  Pétur Sigurgeirsson became the eleventh Bishop of Iceland, succeeding Sigurbjörn…
+  1981  Polybius, an urban legend game, is said to have been released in Portland, Oregon
+  1981  Scots songwriter and singer, Dick Gaughan recorded Scottish poet, Robert Burns 1783 poem…
+  1981  Sri Lanka obtains Full Member status of the International Cricket Council (ICC) in 1981,…
+  1981  Srimulat, comedian group from Central Java performed on TVRI Jakarta for the first time.…
+  1981  Sultan of Kelantan: Sultan Ismail Petra
+  1981  The England cricket team tours Sri Lanka in February 1982. The tour included two One Day…
+  1981  The Netherlands men's national field hockey team are victorious at the 1981 Men's Hockey…
+  1981  The State Council of the People's Republic of China lists the cities of Beijing,…
+  1981  Use of crack cocaine, a smokeable form of the drug, first reported in the United States…
+  1981  Yang di-Pertuan Agong: Sultan Ahmad Shah
+  1982  Born: Mwaura Isaac Maigua
+  1982  16–21 March – The 1982 World Women's Curling Championship takes place in Geneva
+  1982  A global surplus of crude oil causes gasoline prices to collapse
+  1982  Bangladesh enacted the National Drug Policy which helped develop the drug manufacturing…
+  1982  Ciabatta bread is invented by a baker in Verona, Italy
+  1982  Construction of Muuga Harbour was started
+  1982  Estimated population as of 31 December: 3,226,800
+  1982  Germano Almeida's book O dia das calças roladas published
+  1982  Lucía represents Spain at the Eurovision Song Contest, with the song "Él". She finishes…
+  1982  Mayor of Christchurch – Hamish Hay
+  1982  Mohammedan SC and Abahani KC jointly won the title of Bangladesh Federation Cup
+  1982  Northern Ireland 0-0 Yugoslavia
+  1982  Pakistan builds its first workable nuclear device
+  1982  See List of Spanish films of 1982
+  1982  Souk Al-Manakh stock market crash, late 1982
+  1982  Sultan of Kelantan: Sultan Ismail Petra
+  1982  Sultan of Pahang: Tengku Abdullah (Regent)
+  1982  Tartu University celebrated its 350th anniversary
+  1982  The founding of the moshav Ein Tamar
+  1982  The population of the People's Republic of China alone exceeds 1 billion, making China…
+  1982  The Warehouse opens its first store, in Takapuna
+  1982  tropical storm Beryl hit Sal and Brava
+  1983  1982–83 Mexican Primera División season
+  1983  36 anniversary of The Islamic Republic of Pakistan's independence from the United Kingdom
+  1983  8 and 14 December - 1983 Supertaça Cândido de Oliveira
+  1983  Abahani KC won 1983 Dhaka First Division League title while Mohammedan SC became runner-up
+  1983  Académica Operária won the Cape Verdean Football Championship
+  1983  Bangladeshi author Abdullah-Al-Muti won the UNESCO Kalinga Prize
+  1983  Benedetti's Pizza is founded by Felipe Baeza
+  1983  Eric Museum was opened
+  1983  Estimated population as of 31 December: 3,264,800
+  1983  In late February an incident of mass hysteria occurred at Hawke's Bay Beach leading to 18…
+  1983  Leopold Kohr, the people of Belau, Amory and Hunter Lovins/Rocky Mountain Institute and…
+  1983  Nigel Jenkins - Practical Dreams
+  1983  Pat Jennings becomes the first footballer to play in 1,000 Football League matches
+  1983  Raja Permaisuri Agong: Tengku Ampuan Afzan
+  1983  Sultan of Kelantan: Sultan Ismail Petra
+  1983  Sultan of Selangor: Sultan Salahuddin Abdul Aziz Shah
+  1983  The first F-16 is inducted into the Pakistan Air Force (PAF)
+  1983  The founding of the kibbutz Neve Harif
+  1983  The Indian Army captures Siachen in a military raid
+  1983  The meteorological 1982–83 El Niño event causes severe weather worldwide
+  1983  The UCI Track Cycling World Championships take place in Zürich
+  1983  unknown date – The Vienna Vikings American football club is established
+  1983  Yang di-Pertuan Besar of Negeri Sembilan: Tuanku Jaafar (Deputy Yang di-Pertuan Agong)
+  1984  Born: Ahmad Balshe
+  1984  12–17 June – Pope John Paul II tours Switzerland
+  1984  1983–85 famine in Ethiopia intensifies with renewed drought by mid-year, killing a…
+  1984  8–15 July – IV Global Estonian Cultural Days were taken place in Toronto, Canada
+  1984  A referendum on the Islamisation policy of President Muhammad Zia-ul-Haq was held in…
+  1984  Abahani KC won 1984 Dhaka First Division League title while Mohammedan SC came out…
+  1984  Ahmadi activities grew stronger and General Zia's government also took part in it.…
+  1984  Bangladesh participated in the first ever South Asian Games held in Kathmandu 17–23…
+  1984  Crack cocaine, a smokeable form of the drug, is first introduced into Los Angeles and…
+  1984  Dance Exponents – I'll Say Goodbye (Even Though I'm Blue)
+  1984  Deposit Insurance was first introduced in August 1984 as a scheme in terms of The Bank…
+  1984  Market Oriented Sector Selective talks
+  1984  Mexico at the 1984 Summer Paralympics
+  1984  Sultan of Kelantan: Sultan Ismail Petra
+  1984  Sultan of Pahang: Tengku Abdullah (Regent until 25 April)
+  1984  Tengku Ampuan Afzan (until 25 April)
+  1984  The Ángeles de Puebla are founded
+  1984  The Chrysler Corporation introduces the first vehicles to be officially labeled as…
+  1984  The First South-East Asian Cricket Tournament was held in Dhaka in January. Two teams…
+  1984  The Indios de Ciudad Juárez cease to exist
+  1984  Widespread heavy rains, during two weeks of 6–19 May, caused severe flooding in eastern…
+  1984  Yang di-Pertuan Besar of Negeri Sembilan: Tuanku Jaafar
+  1985  10–14 December – The 1985 European Curling Championships take place in Grindelwald
+  1985  1985 — Iceland experienced high inflation, averaging approximately 31.8%, amid ongoing…
+  1985  Africa has a population growth of 3.2 percent per year
+  1985  Belisario Domínguez Medal of Honor – María Lavalle Urbina
+  1985  Derry City F.C. joins the League of Ireland, having been out of senior football since 1972
+  1985  DNA is first used in a criminal case
+  1985  Estonian Song Festival in Tallinn
+  1985  Muhammad Ataul Gani Osmani was awarded posthumously for his contribution to social welfare
+  1985  Sporting Praia won the Cape Verdean Football Championship
+  1985  Sultan of Kelantan: Sultan Ismail Petra
+  1985  Sultan of Pahang: Sultan Ahmad Shah
+  1985  Texas Instruments, a multinational corporation, starts its India operations in Bangalore…
+  1985  The Cameroon National Union changes its name to the Cameroon People's Democratic Movement
+  1985  The fullerene Buckminsterfullerene (C 60 ) is first intentionally prepared by Harold…
+  1985  The LIII Legislature Congress of Mexico begins its inauguration
+  1985  The Union for Aromanian Language and Culture, an Aromanian cultural organization, is…
+  1985  Zafrullah Chowdhury, the founder of Gonoshasthaya Kendra, was awarded the Ramon Magsaysay…
+  1986  Average per capita income in Japan exceeds that in the United States
+  1986  c. August – the millionth council house to be sold under the right to buy scheme is sold…
+  1986  Cadbury Dairy Milk range adopts separate wrappers for different countries until 1992
+  1986  Diet sessions: 104th (regular session opened in December 1985, to May 22), 105th…
+  1986  Jardim Botânico Nacional Grandvaux Barbosa, Cape Verde's only botanical garden was created
+  1986  Kazma SC win the Kuwait Premier League
+  1986  List of Dutch Top 40 number-one singles of 1986
+  1986  Mohammedan SC won 1986 Dhaka First Division League title while Abahani KC became runner-up
+  1986  Opus Pro, a Latvian hard rock group, is established
+  1986  Sultan of Kelantan: Sultan Ismail Petra
+  1986  Sultan of Pahang: Sultan Ahmad Shah
+  1986  The band Sweet Children (now known as Green Day) was formed by the lead singer, Billie…
+  1986  The Cape Verdean Football Championship was postponed
+  1986  The Central Union of Workers is founded
+  1986  The Colegio Cristiano El-Shaddai is founded in Barranquilla
+  1986  The first commercially available 3D printer is sold
+  1986  Yang di-Pertuan Besar of Negeri Sembilan: Tuanku Jaafar
+  1986  Zulfiqar Ali Bhutto's daughter Benazir returns from exile to lead the Pakistan Peoples…
+  1987  Anim ancient synagogue discovered in the Yatir Forest
+  1987  At midnight on 5 June, a powerful tropical depression, previously formed in the Bay of…
+  1987  Boavista Praia won the Cape Verdean Football Championship
+  1987  Construction begun on the Ryugyong Hotel. The hotel was an intention to be the world's…
+  1987  Huawei was founded in Shenzhen
+  1987  Mohammedan SC also won the Bangladesh Federation Cup title
+  1987  Mohammedan SC won the 1987 Dhaka First Division League title while Abahani KC became…
+  1987  Richard William Timm was awarded the Ramon Magsaysay Award for his work in Bangladesh
+  1987  Singing demonstrations against Soviet occupation was begun
+  1987  Sultan of Kelantan: Sultan Ismail Petra
+  1987  The Cyprus International, an international open in badminton, held its first game
+  1987  The founding of the community settlement Avtalion
+  1987  The overall flood situation seriously deteriorated following heavy rains on 30 and 31…
+  1987  Yang di-Pertuan Besar of Negeri Sembilan: Tuanku Jaafar
+  1988  Abahani KC won the Bangladesh Federation Cup
+  1988  Bangladesh sent a delegation to compete in the 1988 Summer Olympics in Seoul, South…
+  1988  Increase since 31 December 1987: 3,100 (0.09%)
+  1988  Jugoplastika Split became champion of Yugoslavia in basketball
+  1988  Mexico at the 1988 Summer Paralympics
+  1988  Mohammad Yeasin, the promoter of Deedar Comprehensive Village Development Cooperative…
+  1988  Near the end of the year, the first proper and official intercontinental Internet…
+  1988  Sultan of Kelantan: Sultan Ismail Petra
+  1988  The 1988 Singapore Lunar Year of the Dragon 1oz Gold Coin was struck by the Singapore…
+  1988  The National Consumer Disputes Redressal Commission is set up under the Consumer…
+  1988  Zebra mussels, a species originally native to the lakes of southern Russia and Ukraine,…
+  1989  1–8 July 1989: 13th World Festival of Youth and Students in Pyongyang
+  1989  1989 Tournament of the Americas in Mexico City
+  1989  2–3 February: 1989 Paraguayan coup d'état
+  1989  Académica do Mindelo won the Cape Verdean Football Championship
+  1989  Agenda Diplomática magazine is first published
+  1989  Davor Šuker was the highest scoring player in Yugoslavia's First Federal League, with 18…
+  1989  Dražen Petrović Joins the National basketball association for the Portland Trail Blazers
+  1989  Dražen Petrović, Toni Kukoč, Dino Rađa, Stojko Vranković, Zoran Čutura, Zdravko Radulović…
+  1989  HAVK Mladost became champion of Yugoslavia in water polo
+  1989  Indian intervention in the Sri Lankan Civil War
+  1989  Kormakitis FC, a Cypriot association football club based in Kormakitis, was founded
+  1989  Mohammedan SC won Bangladesh Federation Cup title
+  1989  Music group Café Tacuba is founded
+  1989  Ólafur Skúlason became the twelfth Bishop of Iceland, succeeding Pétur Sigurgeirsson in…
+  1989  Sultan of Kelantan: Sultan Ismail Petra
+  1989  Sultan of Pahang: Sultan Ahmad Shah
+  1989  The Atlantis Primal Therapy Commune moves to Colombia from Ireland
+  1989  The founding of the kibbutz Neot Smadar
+  1989  The Iraqi University is established
+  1989  The last known use of the Capital punishment in Laos
+  1989  The science-fiction film Shaani is released
+  1989  VeniceArrhythmias, a biannual international workshop on cardiac arrhythmias, is founded
+  1990  1990 Central American and Caribbean Games held in Mexico City
+  1990  1990 Pan American Race Walking Cup in Xalapa, Veracruz
+  1990  22–29 June – 1990 Mongolian parliamentary election: The MPRP won 357 seats in the Great…
+  1990  Bangladesh passes the Narcotics Control Act of 1990
+  1990  Chile national football team 1990
+  1990  date unknown - The Lao Premier League is established
+  1990  Jordanian Democratic Popular Unity Party
+  1990  Koko Flanel, directed by Stijn Coninx
+  1990  List of South Korean films of 1990
+  1990  National Commission for Democracy, is asked by the PNDC to organise forums in all the 10…
+  1990  Opposition parties are made legal
+  1990  President Blaise Compaoré presents minor democratic reforms in response to an alleged…
+  1990  South Korea lose all their matches at the FIFA World Cup
+  1990  Sultan of Kelantan: Sultan Ismail Petra
+  1990  Sultan of Pahang: Sultan Ahmad Shah
+  1990  The Cyprus Institute of Neurology and Genetics began operating
+  1990  The first Cypriot National Badminton Championships were held
+  1990  Yang di-Pertuan Agong: Sultan Azlan Shah
+
+Merged pairs (kept entry  <=  merged-in entry):
+  [wikidata] 1985-01-21 Died: James Beard  <=  1985-01-23 Died: James Beard (otd)
+  [wikidata] 1986-02-25 Born: James and Oliver Phelps  <=  1986-02-25 Born: James and Oliver Phelps (otd)
+  [wikidata] 1988-06-24 Born: Nichkhun  <=  1988-07-24 Born: Nichkhun (otd)
+  [wikidata] 1983-09-04 Died: Jon Brower Minnoch  <=  1983-09-10 Died: Jon Brower Minnoch (otd)
+  [wikidata] 1981-04-09 Born: Eric Harris and Dylan Klebold  <=  1981-09-11 Born: Eric Harris and Dylan Klebold (otd)
+  [date+title] 1980-02-23 Iran hostage crisis: Supreme Leader Ayatollah Ruhollah Khomeini states that Iran's…  <=  1980-02-23 Ayatollah Ruhollah Khomeini states that Iran's parliament will decide the fate of the… (slashyear)
+  [date+title] 1980-03-04 Nationalist leader Robert Mugabe wins a sweeping election victory to become Zimbabwe's…  <=  1980-03-04 Robert Mugabe is elected Prime Minister of Zimbabwe (slashyear)
+  [date+title] 1980-04-30 Beatrix is inaugurated as Queen of the Netherlands following the abdication of Juliana  <=  1980-04-30 Queen Juliana of the Netherlands abdicates and her daughter Beatrix accedes to the throne (slashyear)
+  [date+title] 1980-04-30 Beatrix is inaugurated as Queen of the Netherlands following the abdication of Juliana  <=  1980-04 30: The abdication of Queen Juliana in favor of her oldest daughter Beatrix. The… (slashyear)
+  [date+title] 1980-05-20 In a referendum in Quebec, the population rejects, with 60% of the vote, a government…  <=  1980-05-20 1980 Quebec referendum: Voters in Quebec reject, by a vote of 60%, a proposal to seek… (slashyear)
+  [date+title] 1980-07-30 Vanuatu gains independence  <=  1980-07-30 Vanuatu gains independence (slashyear)
+  [date+title] 1980-07-30 Israel's Knesset passes the Jerusalem Law  <=  1980-07-30 Israel's Knesset passes the Jerusalem Law (slashyear)
+  [date+title] 1980-10-14 The 6th Congress of the Workers' Party ended, having anointed North Korean President Kim…  <=  1980-10-14 The 6th Congress of the Workers' Party ends, having anointed North Korean President Kim… (slashyear)
+  [date+title] 1980-10-30 El Salvador and Honduras agree to put the border dispute fought over in 1969's Football…  <=  1980-10-30 El Salvador and Honduras sign a peace treaty to put the border dispute fought over in… (slashyear)
+  [date+title] 1980-11-04 Ronald Reagan is elected as the 40th President of the United States, defeating incumbent…  <=  1980-11-04 1980 United States presidential election: Republican challenger and former Governor… (slashyear)
+  [date+title] 1980-02-25 The government of Suriname is overthrown by a military coup led by Dési Bouterse  <=  1980-02-25 A coup in Suriname ousts the government of Henck Arron (slashyear)
+  [date+title] 1980-03-21 Cold War: American President Jimmy Carter announces a United States boycott of the 1980…  <=  1980-03-21 U.S. President Jimmy Carter announces that the United States will boycott the 1980 Summer… (slashyear)
+  [date+title] 1980-04-12 The Americo-Liberian government of Liberia is violently deposed  <=  1980-04-12 1980 Liberian coup d'état: Samuel K. Doe overthrows the government of Liberia in a… (slashyear)
+  [date+title] 1980-04-30 The Iranian Embassy siege begins in London  <=  1980-04-30 Iranian Embassy siege: Six Iranian-born terrorists take over the Iranian embassy in… (slashyear)
+  [date+title] 1980-05-14 Salvadoran Civil War: The Sumpul River massacre occurs in Chalatenango, El Salvador  <=  1980-05-14 The Sumpul River massacre occurs in Chalatenango, El Salvador (slashyear)
+  [date+title] 1980-05-17 On the eve of presidential elections, Maoist guerrilla group Shining Path attacks a…  <=  1980-05-17 Internal conflict in Peru: On the eve of presidential elections, Maoist guerrilla group… (slashyear)
+  [date+title] 1980-05-18 Students in Gwangju, South Korea begin demonstrations calling for democratic reforms  <=  1980-05-18 27 – Gwangju Uprising: Students in Gwangju, South Korea, begin demonstrations, calling… (slashyear)
+  [date+title] 1980-06-10 The African National Congress in South Africa publishes a call to fight from their…  <=  1980-06-10 Apartheid: The African National Congress in South Africa publishes a statement by their… (slashyear)
+  [date+title] 1980-09-17 After weeks of strikes at the Lenin Shipyard in Gdańsk, Poland, the nationwide…  <=  1980-09-17 After weeks of strikes at the Lenin Shipyard in Gdańsk, Poland, the nationwide… (slashyear)
+  [date+title] 1980-10-14 The 6th Congress of the Workers' Party ended, having anointed North Korean President Kim…  <=  1980 6th Congress of the Workers' Party of Korea (slashyear)
+  [date+title] 1980-06-01 Cable News Network (CNN) begins broadcasting  <=  1980-06-01 The first 24-hour news channel, Cable News Network (CNN), is launched (slashyear)
+  [date+title] 1980-08-02 A bomb explodes at the railway station in Bologna, Italy, killing 85 people and wounding…  <=  1980-08-02 Strage di Bologna: A terrorist bombing at the Bologna Centrale railway station in Italy… (slashyear)
+  [date+title] 1980-09-05 The Gotthard Road Tunnel opens in Switzerland as the world's longest highway tunnel at…  <=  1980-09-05 The Gotthard Road Tunnel opens in Switzerland as the world's longest highway tunnel, at… (slashyear)
+  [date+title] 1980-09-30 Ethernet specifications are published by Xerox working with Intel and Digital Equipment…  <=  1980-09-30 Digital Equipment Corporation, Intel and Xerox introduce the DIX standard for Ethernet,… (slashyear)
+  [date+title] 1980-04-12 Canadian runner and athlete Terry Fox begins his Marathon of Hope Run in St. John's, NF  <=  1980-04-12 Terry Fox begins his Marathon of Hope, a plan to run across Canada to raise money for… (slashyear)
+  [date+title] 1980-05-08 The World Health Organization confirms the eradication of smallpox  <=  1980-05-08 Global eradication of smallpox certified by the World Health Organization (slashyear)
+  [date+title] 1980-10-25 Proceedings on the Hague Convention on the Civil Aspects of International Child Abduction…  <=  1980-10-25 Proceedings on the Hague Convention on the Civil Aspects of International Child Abduction… (slashyear)
+  [date+title] 1980-10-27 The Chun Doo-hwan government forcibly arrests and investigates monks and personnel of the…  <=  1980-10-27 The Chun Doo-hwan government forcibly arrests and investigates monks and personnel of the… (slashyear)
+  [date+title] 1980-12-08 John Lennon is murdered by Mark David Chapman in front of The Dakota in New York City  <=  1980-12-08 Murder of John Lennon: Mark David Chapman is arrested following the murder of English… (slashyear)
+  [date+title] 1980-12-08 John Lennon is murdered by Mark David Chapman in front of The Dakota in New York City  <=  1980-12-08 John Lennon is shot and killed by Mark David Chapman in front of The Dakota apartment… (slashyear)
+  [date+title] 1980-03-14 LOT Polish Airlines Flight 007 crashes during final approach near Warsaw, Poland, killing…  <=  1980-03-14 LOT Polish Airlines Flight 007 crashes during an emergency landing near Warsaw, Poland,… (slashyear)
+  [date+title] 1980-03-27 The Norwegian oil platform Alexander L. Kielland collapses in the North Sea, killing 123…  <=  1980-03-27 The Norwegian oil platform Alexander L. Kielland collapses in the North Sea, killing 123… (slashyear)
+  [date+title] 1980-04-12 Transbrasil Flight 303, a Boeing 727, crashes on approach to Hercílio Luz International…  <=  1980-04-12 A Transbrasil Boeing 727 crashes in Florianópolis, Santa Catarina, killing 54 people (slashyear)
+  [date+title] 1980-04-24 Eight U.S. servicemen die in Operation Eagle Claw as they attempt to end the Iran hostage…  <=  1980-04-24 25 – Operation Eagle Claw, a commando mission in Iran to rescue American embassy… (slashyear)
+  [date+title] 1980-05-09 In Florida, United States, Liberian freighter MV Summit Venture collides with the…  <=  1980-05-09 In Florida, United States, the Liberian freighter Summit Venture hits the Sunshine Skyway… (slashyear)
+  [date+title] 1980-06-27 The 'Ustica massacre': Itavia Flight 870 crashes in the sea while en route from Bologna…  <=  1980-06-27 Itavia Flight 870 crashes into the sea near Ustica island, Italy, killing all 81 people… (slashyear)
+  [date+title] 1980-06-27 The 'Ustica massacre': Itavia Flight 870 crashes in the sea while en route from Bologna…  <=  1980-06-27 Ustica Massacre: Itavia Flight 870 crashes into the Tyrrhenian Sea mid-flight from… (slashyear)
+  [date+title] 1980-11-21 A deadly fire breaks out at the MGM Grand Hotel in Paradise, Nevada (now Bally's Las…  <=  1980-11-21 A fire at the MGM Grand Hotel and Casino on the Las Vegas Strip kills 85 people (slashyear)
+  [date+title] 1980-05-18 Mount St. Helens erupts in Washington, United States, killing 57 people and causing $3…  <=  1980-05-18 The 1980 eruption of Mount St. Helens volcano in Washington (state) kills 57 and causes… (slashyear)
+  [date+title] 1980-05-18 Mount St. Helens erupts in Washington, United States, killing 57 people and causing $3…  <=  1980-05-18 Mount St. Helens erupts in Washington, killing 57 and causing US$3 billion in damage (slashyear)
+  [date+title] 1980-06-03 The 1980 Grand Island tornado outbreak hits Nebraska, United States, causing five deaths…  <=  1980-06-03 1980 Grand Island tornado outbreak: A series of deadly tornadoes strikes Grand Island,… (slashyear)
+  [date+title] 1980-10-10 The 7.1 Mw El Asnam earthquake shakes northern Algeria, killing 2,633 and injuring 8,369  <=  1980-10-10 The 7.1 Mw El Asnam earthquake shakes northern Algeria with a maximum Mercalli intensity… (slashyear)
+  [date+title] 1980-11-23 The 6.9 Mw Irpinia earthquake shakes southern Italy with a maximum Mercalli intensity of…  <=  1980-11-23 The 6.9 Mw Irpinia earthquake shakes southern Italy with a maximum Mercalli intensity of… (slashyear)
+  [date+title] 1980-07-19 Opening of the Summer Olympics in Moscow  <=  1980-07-19 August 3 – The 1980 Summer Olympics are held in Moscow, Soviet Union. As 82 countries… (slashyear)
+  [date+title] 1980-07-19 Opening of the Summer Olympics in Moscow  <=  1980 Sri Lanka competed at the 1980 Summer Olympics in Moscow, USSR. From 1948 to 1972, the… (slashyear)
+  [date+title] 1980-03-31 Died: Jesse Owens  <=  1980-03-31 Died: Jesse Owens (slashyear)
+  [date+title] 1980-04-12 Died: William Tolbert  <=  1980-04-12 Died: William Tolbert (slashyear)
+  [date+title] 1980-04-29 Died: Alfred Hitchcock  <=  1980-04-29 Died: Sir Alfred Hitchcock (slashyear)
+  [date+title] 1980-05-04 Died: Josip Broz Tito  <=  1980-05-04 Died: Josip Broz Tito (slashyear)
+  [date+title] 1980-07-19 Died: Nihat Erim  <=  1980-07-19 Died: Former Turkish Prime Minister Nihat Erim is killed by two gunmen in Istanbul (slashyear)
+  [date+title] 1980-07-24 Died: Peter Sellers  <=  1980-07-24 Died: Peter Sellers (slashyear)
+  [date+title] 1980-07-27 Died: Mohammad Reza Pahlavi  <=  1980-07-27 Died: Mohammad Reza Pahlavi (slashyear)
+  [date+title] 1980-09-25 Died: Lewis Milestone  <=  1980-09-25 Died: Lewis Milestone (slashyear)
+  [date+title] 1980-12-08 Died: John Lennon  <=  1980-12-08 Died: John Lennon (slashyear)
+  [date+title] 1980-12-24 Died: Karl Dönitz  <=  1980-12-24 Died: Karl Dönitz (slashyear)
+  [date+title] 1981-01-20 Twenty minutes after Ronald Reagan is inaugurated as the 40th President of the United…  <=  1981-01-20 Iran releases the 52 Americans held for 444 days, minutes after Ronald Reagan is sworn in… (slashyear)
+  [date+title] 1981-05-25 In Riyadh, the Gulf Cooperation Council is created between Bahrain, Kuwait, Oman, Qatar,…  <=  1981-05-25 In Riyadh, the Gulf Cooperation Council is created among Bahrain, Kuwait, Oman, Qatar,… (slashyear)
+  [date+title] 1981-07-07 US President Ronald Reagan nominates Sandra Day O'Connor to become the first female…  <=  1981-07-07 United States President Ronald Reagan nominates the first woman, Sandra Day O'Connor, to… (slashyear)
+  [date+title] 1981-09-21 Belize is granted full independence from the United Kingdom  <=  1981-09-21 Belize, formerly British Honduras, gains its independence from the United Kingdom (slashyear)
+  [date+title] 1981-10-21 Andreas Papandreou becomes Prime Minister of Greece, ending an almost 50-year-long system…  <=  1981-10-21 Andreas Papandreou becomes Prime Minister of Greece (slashyear)
+  [date+title] 1981-11-01 Antigua and Barbuda gains independence from the United Kingdom  <=  1981-11-01 Antigua and Barbuda gains independence from the United Kingdom (slashyear)
+  [date+title] 1981-12-04 South Africa grants independence to the Ciskei "homeland" (not recognized by any…  <=  1981-12-04 South Africa grants Ciskei independence, not recognized outside South Africa (slashyear)
+  [date+title] 1981-01-10 Salvadoran Civil War: The FMLN launches its first major offensive, gaining control of…  <=  1981-01-10 Salvadoran Civil War: The FMLN launches its first major offensive, gaining control of… (slashyear)
+  [date+title] 1981-02-23 In Spain, Antonio Tejero attempts a coup d'état by capturing the Spanish Congress of…  <=  1981-02-23 1981 Spanish coup d'état attempt ("23-F"): Antonio Tejero, with members of the Guardia… (slashyear)
+  [date+title] 1981-03-01 Provisional Irish Republican Army member Bobby Sands begins his hunger strike in HM…  <=  1981-03-01 1981 Irish hunger strike: Bobby Sands, a Provisional Irish Republican Army member, begins… (slashyear)
+  [date+title] 1981-03-30 U.S. President Ronald Reagan is shot in the chest outside a Washington, D.C., hotel by…  <=  1981-03-30 Attempted assassination of Ronald Reagan: U.S. President Ronald Reagan is shot in the… (slashyear)
+  [date+title] 1981-05-13 Mehmet Ali Ağca attempts to assassinate Pope John Paul II in St. Peter's Square in Rome.…  <=  1981-05-13 Pope John Paul II assassination attempt: Pope John Paul II is shot by Mehmet Ali Ağca, a… (slashyear)
+  [date+title] 1981-06-12 The first of the Indiana Jones film franchise, Raiders of the Lost Ark, is released in…  <=  1981-06-12 Raiders of the Lost Ark, the first film of the Indiana Jones franchise is released in… (slashyear)
+  [date+title] 1981-08-19 Gulf of Sidra Incident: United States F-14A Tomcat fighters intercept and shoot down two…  <=  1981-08-19 Gulf of Sidra incident: Libyan president Muammar Gaddafi sends two Sukhoi Su-22 fighter… (slashyear)
+  [date+title] 1981-10-14 Vice President Hosni Mubarak is elected as the President of Egypt, one week after the…  <=  1981-10-14 Vice President Hosni Mubarak is elected President of Egypt, one week after the… (slashyear)
+  [date+title] 1981-11-23 Iran–Contra affair: Ronald Reagan signs the top secret National Security Decision…  <=  1981-11-23 Iran–Contra affair: U.S. President Ronald Reagan signs the top secret National Security… (slashyear)
+  [date+title] 1981-12-11 Muhammad Ali fights his last professional boxing match  <=  1981-12-11 Boxing: Muhammad Ali loses to Trevor Berbick; this proves to be Ali's last-ever fight (slashyear)
+  [date+title] 1981-12-11 El Mozote massacre: Armed forces in El Salvador kill an estimated 900 civilians in an…  <=  1981-12-11 El Mozote massacre: In El Salvador, army units kill 900 civilians (slashyear)
+  [date+title] 1981-12-13 General Wojciech Jaruzelski declares martial law in Poland, largely due to the actions by…  <=  1981-12-13 Wojciech Jaruzelski declares martial law in Poland, to prevent the dismantling of the… (slashyear)
+  [date+title] 1981-12-31 A coup d'état in Ghana removes President Hilla Limann's PNP government and replaces it…  <=  1981-12-31 A coup d'état in Ghana removes President Hilla Limann's PNP government and replaces it… (slashyear)
+  [date+title] 1981-01-15 Pope John Paul II receives a delegation from the Polish trade union Solidarity at the…  <=  1981-01-15 Pope John Paul II receives a delegation led by Polish Solidarity leader Lech Wałęsa at… (slashyear)
+  [date+title] 1981-07-29 A worldwide television audience of around 750 million people watch the wedding of…  <=  1981-07-29 A worldwide television audience of over 750 million people watch the Wedding of Prince… (slashyear)
+  [date+title] 1981-01-01 Greece is admitted into the European Community  <=  1981-01-01 Greece enters the European Economic Community, predecessor of the European Union (slashyear)
+  [date+title] 1981-03-01 Provisional Irish Republican Army member Bobby Sands begins his hunger strike in HM…  <=  1981-03-01 Bobby Sands begins the 1981 Irish hunger strike in the Maze Prison (Long Kesh) near… (slashyear)
+  [date+title] 1981-01-21 Production of the DeLorean sports car begins in Dunmurry, Northern Ireland, United Kingdom  <=  1981-01-21 The first DeLorean automobile, a stainless steel sports car with gull-wing doors, rolls… (slashyear)
+  [date+title] 1981-06-18 The Lockheed F-117 Nighthawk, the first operational aircraft initially designed around…  <=  1981-06-18 The Lockheed F-117 Nighthawk Stealth Fighter makes its first flight at Groom Lake (Area… (slashyear)
+  [date+title] 1981-09-15 The John Bull becomes the oldest operable steam locomotive in the world when the…  <=  1981-09-15 The John Bull becomes the oldest operable steam locomotive in the world, at 150 years… (slashyear)
+  [date+title] 1981-04-12 The first launch of a Space Shuttle (Columbia) takes place: The STS-1 mission  <=  1981-04-12 The Space Shuttle program: Space Shuttle Columbia, with NASA astronauts John Young and… (slashyear)
+  [date+title] 1981-06-12 The first of the Indiana Jones film franchise, Raiders of the Lost Ark, is released in…  <=  1981-06-12 Raiders of the Lost Ark, directed by Steven Spielberg is released as the first film of… (slashyear)
+  [date+title] 1981-06-05 The Morbidity and Mortality Weekly Report of the Centers for Disease Control and…  <=  1981-06-05 The Centers for Disease Control and Prevention in the United States report that five… (slashyear)
+  [date+title] 1981-08-24 Mark David Chapman is sentenced to 20 years to life in prison for murdering John Lennon  <=  1981-08-24 Mark David Chapman is sentenced to 20 years to life in prison after pleading guilty to… (slashyear)
+  [date+title] 1981-12-17 American Brigadier General James L. Dozier is abducted by the Red Brigades in Verona,…  <=  1981-12-17 American Brigadier General James L. Dozier is kidnapped in Verona by the Italian Red… (slashyear)
+  [date+title] 1981-01-20 Twenty minutes after Ronald Reagan is inaugurated as the 40th President of the United…  <=  1981-01-20 On Jimmy Carter's last day as 39th President of the United States, he had hoped that the… (slashyear)
+  [date+title] 1981-07-17 A structural failure leads to the collapse of a walkway at the Hyatt Regency in Kansas…  <=  1981-07-17 Hyatt Regency walkway collapse: Two skywalks filled with people at the Hyatt Regency… (slashyear)
+  [date+title] 1981-08-22 Far Eastern Air Transport Flight 103 disintegrates in mid-air and crashes in Sanyi…  <=  1981-08-22 The crash of Far Eastern Air Transport Flight 103 over Taipei (slashyear)
+  [date+title] 1981-09-22 During a military exercise, a Turkish Air Force Northrop F-5 crashes in Babaeski as a…  <=  1981-09-22 A Northrop F-5 crashes during a military exercise, in Babaeski, Turkey, killing 1 crew… (slashyear)
+  [date+title] 1981-10-27 Cold War: The Soviet submarine S-363 runs aground on the east coast of Sweden  <=  1981-10-27 Soviet submarine S-363 runs aground outside the Karlskrona, Sweden, military base,… (slashyear)
+  [date+title] 1981-12-01 Inex-Adria Aviopromet Flight 1308, a McDonnell Douglas MD-80, crashes in Corsica, killing…  <=  1981-12-01 An Inex-Adria Aviopromet McDonnell Douglas MD-80 strikes a mountain peak and crashes… (slashyear)
+  [date+title] 1981-12-15 A suicide car bombing targeting the Iraqi embassy in Beirut, Lebanon, levels the embassy…  <=  1981-12-15 1981 Iraqi embassy bombing in Beirut: An Islamic Dawa Party car bomb destroys the Iraqi… (slashyear)
+  [date+title] 1981-02-24 The 6.7 Ms Gulf of Corinth earthquake affects Central Greece with a maximum Mercalli…  <=  1981-02-24 The 6.7 Ms Gulf of Corinth earthquake shook the area with a maximum Mercalli intensity of… (slashyear)
+  [date+title] 1981-05-26 Italian Prime Minister Arnaldo Forlani and his coalition cabinet resign following a…  <=  1981-05-26 The Italian Forlani government resigns over its links to the fascist Masonic cell… (slashyear)
+  [date+title] 1981-07-30 As many as 50,000 demonstrators, mostly women and children, take to the streets in Łódź…  <=  1981-07-30 1981 Polish hunger demonstrations: As many as 50,000 demonstrators, mostly women and… (slashyear)
+  [date+title] 1981-06-07 The Israeli Air Force destroys Iraq's Osiraq nuclear reactor during Operation Opera  <=  1981-06-07 Operation Opera: The Israeli Air Force destroys Iraq's Osirak nuclear reactor, killing… (slashyear)
+  [date+title] 1981-06-13 At the Trooping the Colour ceremony in London, a teenager, Marcus Sarjeant, fires six…  <=  1981-06-13 At the Trooping the Colour ceremony in London, teenager Marcus Sarjeant fires 6 blank… (slashyear)
+  [date+title] 1981-03-23 Died: Mike Hailwood  <=  1981-03-23 Died: Mike Hailwood (slashyear)
+  [date+title] 1981-04-08 Died: Omar Bradley  <=  1981-04-08 Died: Omar Bradley (slashyear)
+  [date+title] 1981-04-12 Died: Joe Louis  <=  1981-04-12 Died: Joe Louis (slashyear)
+  [date+title] 1981-05-11 Died: Bob Marley  <=  1981-05-11 Died: The Jamaican reggae singer Bob Marley dies at age 36 from cancer. (slashyear)
+  [date+title] 1981-05-11 Died: Bob Marley  <=  1981-05-11 Died: Bob Marley (slashyear)
+  [date+title] 1981-05-30 Died: Ziaur Rahman  <=  1981-05-30 Died: Bangladeshi President Ziaur Rahman is assassinated in Chittagong. (slashyear)
+  [date+title] 1981-05-30 Died: Ziaur Rahman  <=  1981-05-30 Died: Ziaur Rahman (slashyear)
+  [date+title] 1981-06-16 Died: Thomas Playford IV  <=  1981-06-16 Died: Thomas Playford IV (slashyear)
+  [date+title] 1981-09-01 Died: Albert Speer  <=  1981-09-01 Died: Albert Speer (slashyear)
+  [date+title] 1981-09-09 Died: Jacques Lacan  <=  1981-09-09 Died: Jacques Lacan (slashyear)
+  [date+title] 1981-09-29 Died: Bill Shankly  <=  1981-09-29 Died: Bill Shankly (slashyear)
+  [date+title] 1981-10-06 Died: Anwar Sadat  <=  1981-10-06 Died: Egyptian President Anwar Sadat is assassinated during a military parade. (slashyear)
+  [date+title] 1981-10-06 Died: Anwar Sadat  <=  1981-10-06 Died: Anwar Sadat (slashyear)
+  [date+title] 1981-12-29 Died: Miroslav Krleža  <=  1981-12-29 Died: Miroslav Krleža (slashyear)
+  [date+title] 1982-03-29 The Canada Act 1982 receives the Royal Assent from Queen Elizabeth II, setting the stage…  <=  1982-03-29 Royal Assent is given to the Canada Act 1982, setting the stage for the repatriation of… (slashyear)
+  [date+title] 1982-04-25 Israel completes its withdrawal from the Sinai Peninsula per the Camp David Accords  <=  1982-04-25 Israel completes its withdrawal from the Sinai Peninsula in accordance with the… (slashyear)
+  [date+title] 1982-10-01 Helmut Kohl replaces Helmut Schmidt as Chancellor of Germany through a constructive vote…  <=  1982-10-01 Helmut Kohl replaces Helmut Schmidt as Chancellor of Germany through a constructive vote… (slashyear)
+  [date+title] 1982-12-04 China adopts its current constitution  <=  1982-12-04 The People's Republic of China adopts its current constitution (slashyear)
+  [date+title] 1982-02-02 Hama massacre: The government of Syria attacks the town of Hama  <=  1982-02-02 The Hama massacre begins in Syria (slashyear)
+  [date+title] 1982-03-24 Bangladeshi President Abdus Sattar is deposed in a bloodless coup led by Army Chief…  <=  1982-03-24 Lt. Gen. Hussain Muhammad Ershad assumes power through a bloodless coup overthrowing… (slashyear)
+  [date+title] 1982-04-02 Falklands War: Argentina invades the Falkland Islands  <=  1982-04-02 The Falklands War began with the 1982 invasion of the Falkland Islands (slashyear)
+  [date+title] 1982-04-30 The Bijon Setu massacre occurs in Calcutta, India  <=  1982-04-30 The Bijon Setu massacre takes place in broad daylight at a railway crossing in India (slashyear)
+  [date+title] 1982-05-24 Liberation of Khorramshahr: Iranians recapture the port city of Khorramshahr from the…  <=  1982-05-24 Iran-Iraq War: Iranian troops retake Khorramshahr (slashyear)
+  [date+title] 1982-05-24 Liberation of Khorramshahr: Iranians recapture the port city of Khorramshahr from the…  <=  1982-05-24 Battle of Khorramshahr ends with Iranian forces retaking the city of Khorramshahr which… (slashyear)
+  [date+title] 1982-06-06 1982 Lebanon War: The war begins as forces under Israeli Defense Minister Ariel Sharon…  <=  1982-06-06 The 1982 Lebanon War begins: Israeli forces under Defense Minister Ariel Sharon invade… (slashyear)
+  [date+title] 1982-06-08 Bluff Cove Air Attacks during the Falklands War: Fifty-six British servicemen are killed…  <=  1982-06-08 Falklands War: British supply ship RFA Sir Galahad is destroyed during the Bluff Cove Air… (slashyear)
+  [date+title] 1982-06-13 Fahd becomes King of Saudi Arabia upon the death of his brother, Khalid  <=  1982-06-13 Fahd becomes King of Saudi Arabia upon the death of his brother, Khalid (slashyear)
+  [date+title] 1982-06-14 Falklands War: Argentine forces in the capital Stanley conditionally surrender to British…  <=  1982-06-14 Argentine surrender in the Falklands War: Argentine forces in the island capital,… (slashyear)
+  [date+title] 1982-10-20 During the UEFA Cup match between FC Spartak Moscow and HFC Haarlem, 66 people are…  <=  1982-10-20 Luzhniki disaster: During the UEFA Cup match between FC Spartak Moscow and HFC Haarlem,… (slashyear)
+  [date+title] 1982-05-12 During a procession outside the shrine of the Virgin Mary in Fátima, Portugal, security…  <=  1982-05-12 Spanish priest Juan María Fernández y Krohn tries to stab Pope John Paul II with a… (slashyear)
+  [date+title] 1982-05-12 During a procession outside the shrine of the Virgin Mary in Fátima, Portugal, security…  <=  1982-05-12 Spanish priest Juan María Fernández y Krohn tries to stab Pope John Paul II with a… (slashyear)
+  [date+title] 1982-06-12 A nuclear disarmament rally and concert is held in New York City  <=  1982-06-12 The Nuclear Disarmament Rally, an event against nuclear weapon proliferation, draws… (slashyear)
+  [date+title] 1982-06-12 A nuclear disarmament rally and concert is held in New York City  <=  1982-06-12 A rally against nuclear weapons draws 750,000 to New York City's Central Park. Jackson… (slashyear)
+  [date+title] 1982-08-02 The Helsinki Metro, the first rapid transit system of Finland, is opened to the general…  <=  1982-08-02 The Helsinki Metro, the first rapid transit system in Finland, opens to the general public (slashyear)
+  [date+title] 1982-10-01 Sony and Phillips launch the compact disc in Japan  <=  1982-10-01 Sony launches the first consumer compact disc (CD) player (model CDP-101) (slashyear)
+  [date+title] 1982-11-03 The Salang Tunnel fire in Afghanistan kills 150–2,000 people  <=  1982-11-03 A gasoline (petrol) tanker explodes in the Salang Tunnel in Afghanistan, killing at least… (slashyear)
+  [date+title] 1982-03-10 Syzygy: All nine planets recognized at this time — Mercury to Pluto — align on the same…  <=  1982-03-10 Syzygy: All 9 planets recognized at this time align on the same side of the Sun (slashyear)
+  [date+title] 1982-09-19 Scott Fahlman posts the first documented emoticons:-) and:-( on the Carnegie Mellon…  <=  1982-09-19 The first emoticons are posted by Scott Fahlman (slashyear)
+  [date+title] 1982-10-08 Poland bans Solidarity and all other trade unions  <=  1982-10-08 Poland bans the Solidarity trade union after having suspended it on December 13, 1981 (slashyear)
+  [date+title] 1982-12-02 At the University of Utah, Barney Clark becomes the first person to receive a permanent…  <=  1982-12-02 At the University of Utah, 61-year-old retired dentist Barney Clark becomes the first… (slashyear)
+  [date+title] 1982-12-07 In Texas, Charles Brooks Jr., becomes the first person to be executed by lethal injection…  <=  1982-12-07 The first U.S. execution by lethal injection is carried out in Texas (slashyear)
+  [date+title] 1982-01-13 Shortly after takeoff, Air Florida Flight 90, a Boeing 737 jet, crashes into Washington,…  <=  1982-01-13 Air Florida Flight 90 crashes shortly after takeoff into the 14th Street Bridge in… (slashyear)
+  [date+title] 1982-02-09 Japan Air Lines Flight 350 crashes near Haneda Airport in an attempted pilot mass…  <=  1982-02-09 Japan Airlines Flight 350 crashes in Tokyo Bay due to thrust reversal on approach to… (slashyear)
+  [date+title] 1982-02-15 The drilling rig Ocean Ranger sinks during a storm off the coast of Newfoundland, killing…  <=  1982-02-15 The oil platform Ocean Ranger sinks during a storm off the coast of Newfoundland, killing… (slashyear)
+  [date+title] 1982-05-02 Falklands War: The British nuclear submarine HMS Conqueror sinks the Argentine cruiser…  <=  1982-05-02 Falklands War: The British nuclear submarine HMS Conqueror sinks the Argentine cruiser… (slashyear)
+  [date+title] 1982-05-25 Falklands War: HMS Coventry is sunk by Argentine Air Force A-4 Skyhawks  <=  1982-05-25 British ships HMS Coventry and SS Atlantic Conveyor are sunk during the Falklands War (slashyear)
+  [date+title] 1982-06-08 VASP Flight 168 crashes in Pacatuba, Ceará, Brazil, killing 128 people  <=  1982-06-08 VASP Flight 168, a Boeing 727 passenger jet, crashes into a forest hillside in Fortaleza… (slashyear)
+  [date+title] 1982-06-08 VASP Flight 168 crashes in Pacatuba, Ceará, Brazil, killing 128 people  <=  1982-06-08 A Boeing 727 plane, flying VASP 168, crashes in the Serra da Aratanha, near Pacatuba,… (slashyear)
+  [date+title] 1982-07-09 Pan Am Flight 759 crashes in Kenner, Louisiana, killing all 145 people on board and eight…  <=  1982-07-09 Pan Am Flight 759 (Boeing 727) crashes in Kenner, Louisiana, killing all 146 on board and… (slashyear)
+  [date+title] 1982-07-23 Outside Santa Clarita, California, actor Vic Morrow and two children are killed when a…  <=  1982-07-23 Twilight Zone accident: During filming of Twilight Zone: The Movie, actor Vic Morrow and… (slashyear)
+  [date+title] 1982-03-30 Space Shuttle program: STS-3 mission is completed with the landing of Columbia at White…  <=  1982-03-30 Space Shuttle Columbia ends an eight-day mission, STS-3, by landing at White Sands Space… (slashyear)
+  [date+title] 1982-12-13 The 6.0 Ms North Yemen earthquake shakes southwestern Yemen with a maximum Mercalli…  <=  1982-12-13 The 6.2 Mw North Yemen earthquake shakes southwestern Yemen with a maximum Mercalli… (slashyear)
+  [date+title] 1982-07-11 Italy defeats West Germany 3–1 to win the FIFA World Cup  <=  1982-07-11 Italy beats West Germany 3–1 to win the 1982 FIFA World Cup in Spain (slashyear)
+  [date+title] 1982-11-29 Michael Jackson releases Thriller, the best-selling music album of all time  <=  1982-11-29 Michael Jackson releases his sixth studio album, Thriller, in the United States, which… (slashyear)
+  [date+title] 1982-01-27 Born: Eva Asderaki  <=  1982-01-27 Born: Eva Asderaki (slashyear)
+  [date+title] 1982-01-24 Died: Alfredo Ovando  <=  1982-01-24 Died: Alfredo Ovando Candía (slashyear)
+  [date+title] 1982-03-02 Died: Philip K. Dick  <=  1982-03-02 Died: Philip K. Dick (slashyear)
+  [date+title] 1982-03-27 Died: Fazlur Rahman Khan  <=  1982-03-27 Died: Fazlur Rahman Khan (slashyear)
+  [date+title] 1982-03-29 Died: Carl Orff  <=  1982-03-29 Died: Carl Orff (slashyear)
+  [date+title] 1982-05-08 Died: Gilles Villeneuve  <=  1982-05-08 Died: French-Canadian racing driver Gilles Villeneuve is killed during qualifying for the 1982 Belgian Grand Prix. (slashyear)
+  [date+title] 1982-06-08 Died: Satchel Paige  <=  1982-06-08 Died: Satchel Paige (slashyear)
+  [date+title] 1982-06-10 Died: Rainer Werner Fassbinder  <=  1982-06-10 Died: Rainer Werner Fassbinder (slashyear)
+  [date+title] 1982-08-29 Died: Ingrid Bergman  <=  1982-08-29 Died: Ingrid Bergman (slashyear)
+  [date+title] 1982-09-14 Died: Bachir Gemayel  <=  1982-09-14 Died: Lebanese President-elect Bachir Gemayel is assassinated in Beirut. (slashyear)
+  [date+title] 1982-09-14 Died: Grace Kelly  <=  1982-09-14 Died: Grace Kelly (slashyear)
+  [date+title] 1982-10-04 Died: Glenn Gould  <=  1982-10-04 Died: Glenn Gould (slashyear)
+  [date+title] 1982-11-01 Died: King Vidor  <=  1982-11-01 Died: King Vidor (slashyear)
+  [date+title] 1982-11-10 Died: Leonid Brezhnev  <=  1982-11-10 Died: Leonid Brezhnev (slashyear)
+  [date+title] 1982-12-06 Died: Jean-Marie Seroney  <=  1982-12-06 Died: Jean-Marie Seroney (slashyear)
+  [date+title] 1983-05-17 Lebanon, Israel, and the United States sign an agreement on Israeli withdrawal from…  <=  1983-05-17 Lebanon, Israel, and the United States sign an agreement on Israeli withdrawal from… (slashyear)
+  [date+title] 1983-08-04 Jean-Baptiste Ouédraogo, president of the military government of Upper Volta, is ousted…  <=  1983-08-04 Thomas Sankara becomes President of Upper Volta (slashyear)
+  [date+title] 1983-09-19 Saint Kitts and Nevis gains its independence  <=  1983-09-19 Saint Kitts and Nevis becomes an independent state (slashyear)
+  [date+title] 1983-10-30 The first democratic elections in Argentina, after seven years of military rule, are held  <=  1983-10-30 Argentine general election: The first democratic elections in Argentina after seven years… (slashyear)
+  [date+title] 1983-11-15 Turkish Republic of Northern Cyprus declares independence; it is only recognized by Turkey  <=  1983-11-15 The Turkish part of Cyprus declares independence (slashyear)
+  [date+title] 1983-11-17 The Zapatista Army of National Liberation is founded in Mexico  <=  1983-11-17 The Zapatista Army of National Liberation is founded in Mexico (slashyear)
+  [date+title] 1983-12-10 Democracy is restored in Argentina with the inauguration of President Raúl Alfonsín  <=  1983-12-10 Military rule ends and democracy is restored in Argentina, with the beginning of Raúl… (slashyear)
+  [date+title] 1983-02-12 One hundred women protest in Lahore, Pakistan against military dictator Zia-ul-Haq's…  <=  1983-02-12 100 women protest in Lahore, Pakistan, against military dictator Zia-ul-Haq's proposed… (slashyear)
+  [date+title] 1983-05-20 Church Street bombing: A car bomb planted by UMkhonto we Sizwe explodes on Church Street…  <=  1983-05-20 Church Street bombing: A car bombing in Pretoria, South Africa, kills 19 people. The bomb… (slashyear)
+  [date+title] 1983-06-18 Mona Mahmudnizhad, together with nine other women of the Baháʼí Faith, is sentenced to…  <=  1983-06-18 Iranian teenager Mona Mahmudnizhad and nine other women are hanged because they are… (slashyear)
+  [date+title] 1983-07-15 An attack at Orly Airport in Paris is launched by Armenian militant organisation ASALA,…  <=  1983-07-15 The Orly Airport attack in Paris leaves eight dead and 55 injured (slashyear)
+  [date+title] 1983-07-24 The Black July anti-Tamil riots begin in Sri Lanka, killing between 400 and 3,000. Black…  <=  1983-07-24 The Black July anti-Tamil riots begin in Sri Lanka, killing between 400 and 3,000 Sri… (slashyear)
+  [date+title] 1983-10-23 Lebanese Civil War: The U.S. Marines Corps barracks in Beirut is hit by a truck bomb,…  <=  1983-10-23 Beirut barracks bombing: Simultaneous suicide truck-bombings destroy both the French Army… (slashyear)
+  [date+title] 1983-11-07 Cold War: The command post exercise Able Archer 83 begins, eventually leading to the…  <=  1983-11-07 Able Archer 83: Many Soviet officials misinterpret this NATO exercise as a nuclear first… (slashyear)
+  [date+title] 1983-11-07 United States Senate bombing: A bomb explodes inside the United States Capitol. No one is…  <=  1983-11-07 1983 U.S. Senate bombing: A bomb explodes in the United States Senate with the intent to… (slashyear)
+  [date+title] 1983-12-27 Pope John Paul II visits Mehmet Ali Ağca in Rebibbia's prison and personally forgives him…  <=  1983-12-27 Pope John Paul II visits Rebibbia prison to forgive his would-be assassin Mehmet Ali Ağca (slashyear)
+  [date+title] 1983-01-01 The ARPANET officially changes to using TCP/IP, the Internet Protocol, effectively…  <=  1983-01-01 The migration of the ARPANET to TCP/IP is officially completed (this is considered to be… (slashyear)
+  [date+title] 1983-01-27 The pilot shaft of the Seikan Tunnel, the world's longest sub-aqueous tunnel (53.85 km)…  <=  1983-01-27 The pilot shaft of the Seikan Tunnel, the world's longest sub-aqueous tunnel (53.85 km)… (slashyear)
+  [date+title] 1983-02-28 The final episode of M*A*S*H airs, with almost 110 million viewers  <=  1983-02-28 The final episode of the TV series M*A*S*H, entitled Goodbye, Farewell and Amen, airs on… (slashyear)
+  [date+title] 1983-04-04 Space Shuttle program: Space Shuttle Challenger makes its maiden voyage into space on…  <=  1983-04-04 The Space Shuttle Challenger is launched on its maiden voyage: STS-6 (slashyear)
+  [date+title] 1983-04-25 Cold War: American schoolgirl Samantha Smith is invited to visit the Soviet Union by its…  <=  1983-04-25 Manchester, Maine schoolgirl Samantha Smith is invited to visit the Soviet Union by its… (slashyear)
+  [date+title] 1983-06-13 Pioneer 10 becomes the first man-made object to leave the central Solar System when it…  <=  1983-06-13 Pioneer 10 passes the orbit of Neptune, becoming the first human-made object to leave the… (slashyear)
+  [date+title] 1983-06-18 Space Shuttle program: STS-7, astronaut Sally Ride becomes the first American woman in…  <=  1983-06-18 Sally Ride becomes the first female American astronaut in space when she launches on… (slashyear)
+  [date+title] 1983-06-18 Space Shuttle program: STS-7, astronaut Sally Ride becomes the first American woman in…  <=  1983-06-18 STS-7: Sally Ride becomes the first American woman in space, on the Space Shuttle… (slashyear)
+  [date+title] 1983-10-04 Richard Noble sets a new land speed record of 633.468 miles per hour (1,019.468 km/h) at…  <=  1983-10-04 British entrepreneur Richard Noble sets a new land speed record of 633.468 mph (1,019.468… (slashyear)
+  [date+title] 1983-10-21 The metre is defined as the distance light travels in a vacuum in 1/299,792,458 of a…  <=  1983-10-21 At the 17th General Conference on Weights and Measures, the metre is defined in terms of… (slashyear)
+  [date+title] 1983-03-23 Strategic Defense Initiative: President Ronald Reagan makes his initial proposal to…  <=  1983-03-23 Strategic Defense Initiative: U.S. President Ronald Reagan makes his initial proposal to… (slashyear)
+  [date+title] 1983-10-12 Japan's former Prime Minister Tanaka Kakuei is found guilty of taking a $2 million bribe…  <=  1983-10-12 Japan's former Prime Minister Kakuei Tanaka is found guilty of taking a $2 million bribe… (slashyear)
+  [date+title] 1983-12-19 The original FIFA World Cup trophy, the Jules Rimet Trophy, is stolen from the…  <=  1983-12-19 The Jules Rimet Trophy is stolen from the Brazilian Soccer Confederation building in Rio… (slashyear)
+  [date+title] 1983-02-16 The Ash Wednesday bushfires in Victoria and South Australia kill 75  <=  1983-02-16 The Ash Wednesday bushfires in Victoria and South Australia claim the lives of 75 people,… (slashyear)
+  [date+title] 1983-07-01 A North Korean Ilyushin Il-62M jet en route to Conakry Airport in Guinea crashes into the…  <=  1983-07-01 A North Korean Ilyushin Il-62M jet, en route to Conakry Airport in Guinea, crashes into… (slashyear)
+  [date+title] 1983-07-16 Sikorsky S-61 disaster: A helicopter crashes off the Isles of Scilly, causing 20…  <=  1983-07-16 Sikorsky S-61 disaster: A helicopter crashes off the Isles of Scilly, causing 20… (slashyear)
+  [date+title] 1983-09-01 Cold War: Korean Air Lines Flight 007 is shot down by a Soviet jet fighter after the…  <=  1983-09-01 Cold War: Korean Air Lines Flight 007 is shot down by Soviet Union Air Force Su-15 Flagon… (slashyear)
+  [date+title] 1983-09-01 Cold War: Korean Air Lines Flight 007 is shot down by a Soviet jet fighter after the…  <=  1983-09-01 A Malaysian named Siow Woon Kwang was among the victims in Korean Air Lines Flight 007… (slashyear)
+  [date+title] 1983-09-01 Cold War: Korean Air Lines Flight 007 is shot down by a Soviet jet fighter after the…  <=  1983-09-01 Korean Air Flight 007 was shot down by a Soviet SU-15 Interceptor (slashyear)
+  [date+title] 1983-09-01 Cold War: Korean Air Lines Flight 007 is shot down by a Soviet jet fighter after the…  <=  1983-09-01 23 Taiwanese citizens were among the victims in Korean Air Lines Flight 007 that was shot… (slashyear)
+  [date+title] 1983-09-06 The Soviet Union admits to shooting down Korean Air Lines Flight 007, stating that its…  <=  1983-09-06 The Soviet Union admits to shooting down Korean Air Lines Flight 007, stating that the… (slashyear)
+  [date+title] 1983-09-23 Gulf Air Flight 771 is destroyed by a bomb, killing all 112 people on board  <=  1983-09-23 Gulf Air Flight 771 crashes in the United Arab Emirates after a bomb explodes in the… (slashyear)
+  [date+title] 1983-09-23 Gulf Air Flight 771 is destroyed by a bomb, killing all 112 people on board  <=  1983-09-23 A bomb explodes on Gulf Air Flight 771, killing all 112 people on board (slashyear)
+  [date+title] 1983-11-27 Avianca Flight 011: A Boeing 747 crashes near Madrid's Barajas Airport, killing 181  <=  1983-11-27 Colombian Avianca Flight 011 crashes near Barajas Airport in Madrid, Spain, killing 181… (slashyear)
+  [date+title] 1983-12-07 An Iberia Airlines Boeing 727 collides with an Aviaco DC-9 in dense fog while the two…  <=  1983-12-07 Two Spanish passenger planes collide on the foggy runway at a Madrid airport, killing 93… (slashyear)
+  [date+title] 1983-12-17 Provisional IRA members detonate a car bomb at Harrods Department Store in London. Three…  <=  1983-12-17 Harrods bombings: a Provisional IRA car bomb kills 6 people and injures 90 outside… (slashyear)
+  [date+title] 1983-05-26 The 7.8 Mw Sea of Japan earthquake shakes northern Honshu with a maximum Mercalli…  <=  1983-05-26 The 7.8 Mw Sea of Japan earthquake shakes northern Honshu with a maximum Mercalli… (slashyear)
+  [date+title] 1983-07-21 The world's lowest temperature in an inhabited location is recorded at Vostok Station,…  <=  1983-07-21 The lowest temperature on Earth is recorded in Vostok Station, Antarctica with −89.2 °C… (slashyear)
+  [date+title] 1983-08-18 Hurricane Alicia hits the Texas coast, killing 21 people and causing over US$1 billion in…  <=  1983-08-18 Hurricane Alicia hits the Texas coast, killing 22 and causing over US$3.8 billion (2005… (slashyear)
+  [date+title] 1983-01-26 Died: Bear Bryant  <=  1983-01-26 Died: Bear Bryant (slashyear)
+  [date+title] 1983-03-03 Died: Hergé  <=  1983-03-03 Died: Hergé (slashyear)
+  [date+title] 1983-03-18 Died: Umberto II of Italy  <=  1983-03-18 Died: Umberto II of Italy (slashyear)
+  [date+title] 1983-04-11 Died: Dolores del Río  <=  1983-04-11 Died: Dolores del Río (slashyear)
+  [date+title] 1983-05-31 Died: Jack Dempsey  <=  1983-05-31 Died: Jack Dempsey (slashyear)
+  [date+title] 1983-07-29 Died: Luis Buñuel  <=  1983-07-29 Died: Luis Buñuel (slashyear)
+  [date+title] 1983-10-19 Died: Maurice Bishop  <=  1983-10-19 Died: Maurice Bishop (slashyear)
+  [date+title] 1984-01-01 Brunei becomes independent of the United Kingdom  <=  1984-01-01 The Bornean Sultanate of Brunei gains full independence from the United Kingdom, having… (slashyear)
+  [date+title] 1984-01-07 Brunei becomes the sixth member of the Association of Southeast Asian Nations (ASEAN)  <=  1984-01-07 Brunei becomes the sixth member of the Association of Southeast Asian Nations (ASEAN) (slashyear)
+  [date+title] 1984-01-07 Brunei becomes the sixth member of the Association of Southeast Asian Nations (ASEAN)  <=  1984-01-07 Brunei becomes the sixth member of the Association of Southeast Asian Nations (slashyear)
+  [date+title] 1984-01-10 Holy See–United States relations: The United States and Holy See (Vatican City)…  <=  1984-01-10 The United States and the Vatican (Holy See) restore full diplomatic relations (slashyear)
+  [date+title] 1984-02-13 Konstantin Chernenko succeeds the late Yuri Andropov as general secretary of the…  <=  1984-02-13 Konstantin Chernenko succeeds the late Yuri Andropov as General Secretary of the… (slashyear)
+  [date+title] 1984-02-29 Pierre Trudeau announces his retirement as Liberal Party leader and Prime Minister of…  <=  1984-02-29 Canadian prime minister Pierre Trudeau announces his retirement (slashyear)
+  [date+title] 1984-08-04 The Republic of Upper Volta changes its name to Burkina Faso  <=  1984-08-04 The African republic Upper Volta changes its name to Burkina Faso (slashyear)
+  [date+title] 1984-09-05 Western Australia becomes the last Australian state to abolish capital punishment  <=  1984-09-05 Western Australia becomes the last Australian state to abolish capital punishment (slashyear)
+  [date+title] 1984-09-26 The United Kingdom and China agree to a transfer of sovereignty over Hong Kong, to take…  <=  1984-09-26 The United Kingdom and the People's Republic of China sign the initial agreement to… (slashyear)
+  [date+title] 1984-12-19 The Sino-British Joint Declaration, stating that China would resume the exercise of…  <=  1984-12-19 The People's Republic of China and the United Kingdom sign the Sino-British Joint… (slashyear)
+  [date+title] 1984-06-05 Operation Blue Star: Under orders from India's prime minister, Indira Gandhi, the Indian…  <=  1984-06-05 The Indian government begins Operation Blue Star, the planned attack on the Golden Temple… (slashyear)
+  [date+title] 1984-09-02 Seven people are shot and killed and 12 wounded in the Milperra massacre, a shootout…  <=  1984-09-02 Seven people are shot and killed and 12 wounded in the Milperra massacre, a shootout… (slashyear)
+  [date+title] 1984-09-07 An explosion on board a Maltese patrol boat disposing of illegal fireworks at sea off…  <=  1984-09-07 An explosion on board a Maltese patrol boat disposing illegal fireworks at sea off Gozo… (slashyear)
+  [date+title] 1984-09-20 A suicide bomber in a car attacks the U.S. embassy in Beirut, Lebanon, killing twenty-two…  <=  1984-09-20 Hezbollah car-bombs the U.S. Embassy annex in Beirut, killing 24 people (slashyear)
+  [date+title] 1984-10-12 The Provisional Irish Republican Army fail to assassinate Prime Minister Margaret…  <=  1984-10-12 The Provisional Irish Republican Army (PIRA) attempts to assassinate Prime Minister… (slashyear)
+  [date+title] 1984-10-12 The Provisional Irish Republican Army fail to assassinate Prime Minister Margaret…  <=  1984-10-12 Brighton hotel bombing – The Irish Republican Army killed five people in a bomb attack at… (slashyear)
+  [date+title] 1984-11-01 After the assassination of Indira Gandhi, Prime Minister of India on 31 October 1984, by…  <=  1984-11-01 4 – Anti-Sikh mass murder takes place in Delhi and various parts of India following the… (slashyear)
+  [date+title] 1984-12-04 Sri Lankan Civil War: Sri Lankan Army soldiers kill 107–150 civilians in Mannar  <=  1984-12-04 Sri Lankan Civil War, 1984 Mannar massacre: Sri Lankan Army soldiers kill over 200… (slashyear)
+  [date+title] 1984-12-04 Sri Lankan Civil War: Sri Lankan Army soldiers kill 107–150 civilians in Mannar  <=  1984-12-04 1984 Mannar massacre: The Sri Lanka Army perpetuates a brutal massacre of Sri Lankan… (slashyear)
+  [date+title] 1984-06-22 Virgin Atlantic launches with its first flight from London to Newark  <=  1984-06-22 Virgin Atlantic makes its inaugural flight (slashyear)
+  [date+title] 1984-02-03 Space Shuttle program: STS-41-B is launched using Space Shuttle Challenger  <=  1984-02-03 STS-41-B: Space Shuttle Challenger is launched on the 10th Space Shuttle mission (slashyear)
+  [date+title] 1984-02-07 Space Shuttle program: STS-41-B Mission: astronauts Bruce McCandless II and Robert L.…  <=  1984-02-07 Astronauts Bruce McCandless II and Robert L. Stewart make the first untethered space walk (slashyear)
+  [date+title] 1984-07-25 Salyut 7 cosmonaut Svetlana Savitskaya becomes the first woman to perform a space walk  <=  1984-07-25 Salyut 7: cosmonaut Svetlana Savitskaya becomes the first woman to perform a space walk (slashyear)
+  [date+title] 1984-08-30 STS-41-D: The Space Shuttle Discovery takes off on its maiden voyage  <=  1984-08-30 STS-41-D: the Space Shuttle Discovery takes off on its maiden voyage (slashyear)
+  [date+title] 1984-09-05 STS-41-D: The Space Shuttle Discovery lands after its maiden voyage  <=  1984-09-05 STS-41-D: the Space Shuttle Discovery lands after its maiden voyage at Edwards Air Force… (slashyear)
+  [date+title] 1984-09-14 Joe Kittinger becomes the first person to fly a gas balloon alone across the Atlantic…  <=  1984-09-14 Joe Kittinger begins his attempt to become the first person to fly a gas balloon solo… (slashyear)
+  [date+title] 1984-10-05 Marc Garneau becomes the first Canadian in space  <=  1984-10-05 STS-41-G: Marc Garneau becomes the first Canadian in space, aboard the Space Shuttle… (slashyear)
+  [date+title] 1984-10-11 Aboard the Space Shuttle Challenger, astronaut Kathryn D. Sullivan becomes the first…  <=  1984-10-11 Aboard the Space Shuttle Challenger, astronaut Kathryn D. Sullivan becomes the first… (slashyear)
+  [date+title] 1984-02-03 Doctor John Buster and a research team at Harbor-UCLA Medical Center in the United States…  <=  1984-02-03 John Buster and the research team at Harbor–UCLA Medical Center announce history's first… (slashyear)
+  [date+title] 1984-12-20 Disappearance of Jonelle Matthews from Greeley, Colorado. Her remains were discovered on…  <=  1984-12-20 Disappearance of Jonelle Matthews from Greeley, Colorado. Her remains were discovered on… (slashyear)
+  [date+title] 1984-12-22 "Subway vigilante" Bernhard Goetz shoots four would-be muggers on a 2 express train in…  <=  1984-12-22 Four African-American youths (Barry Allen, Troy Canty, James Ramseur, and Darrell Cabey)… (slashyear)
+  [date+title] 1984-10-11 Aeroflot Flight 3352 crashes into maintenance vehicles upon landing in Omsk, Russia,…  <=  1984-10-11 Aeroflot Flight 3352 crashes at Omsk Airport into maintenance vehicles on the runway,… (slashyear)
+  [date+title] 1984-11-19 San Juanico disaster: A series of explosions at the Pemex petroleum storage facility at…  <=  1984-11-19 A series of explosions at the Pemex Petroleum Storage Facility at San Juan Ixhuatepec, in… (slashyear)
+  [date+title] 1984-11-19 San Juanico disaster: A series of explosions at the Pemex petroleum storage facility at…  <=  1984-11-19 San Juanico disaster (slashyear)
+  [date+title] 1984-12-03 Bhopal disaster: A methyl isocyanate leak from a Union Carbide pesticide plant in Bhopal,…  <=  1984-12-03 Bhopal disaster: A methyl isocyanate leak from a Union Carbide pesticide plant in Bhopal,… (slashyear)
+  [date+title] 1984-11-25 Thirty-six top musicians gather in a Notting Hill studio and record Band Aid's "Do They…  <=  1984-11-25 Band Aid (assembled by Bob Geldof) records the charity single "Do They Know It's… (slashyear)
+  [date+title] 1984-05-08 The Soviet Union announces a boycott upon the Summer Olympics at Los Angeles, later…  <=  1984-05-08 The Soviet Union announces that it will boycott the 1984 Summer Olympics in Los Angeles (slashyear)
+  [date+title] 1984-07-28 Olympic Games: Games of the XXIII Olympiad: The summer Olympics were opened in Los Angeles  <=  1984-07-28 August 12 – The 1984 Summer Olympics are held in Los Angeles, California (slashyear)
+  [date+title] 1984-07-28 Olympic Games: Games of the XXIII Olympiad: The summer Olympics were opened in Los Angeles  <=  1984 Bangladesh sent a delegation to compete in the Olympic Games for the first time at the… (slashyear)
+  [date+title] 1984-07-28 Olympic Games: Games of the XXIII Olympiad: The summer Olympics were opened in Los Angeles  <=  1984 Pakistan won the gold medal in the 1984 Los Angeles Olympic Games in the men's hockey… (slashyear)
+  [date+title] 1984-01-10 Died: Souvanna Phouma  <=  1984-01-10 Died: Souvanna Phouma (slashyear)
+  [date+title] 1984-02-09 Died: Yuri Andropov  <=  1984-02-09 Died: Yuri Andropov (slashyear)
+  [date+title] 1984-04-01 Died: Marvin Gaye  <=  1984-04-01 Died: Marvin Gaye (slashyear)
+  [date+title] 1984-04-22 Died: Ansel Adams  <=  1984-04-22 Died: Ansel Adams (slashyear)
+  [date+title] 1984-05-04 Died: Diana Dors  <=  1984-05-04 Died: Diana Dors (slashyear)
+  [date+title] 1984-05-16 Died: Andy Kaufman  <=  1984-05-16 Died: Andy Kaufman (slashyear)
+  [date+title] 1984-06-25 Died: Michel Foucault  <=  1984-06-25 Died: Michel Foucault (slashyear)
+  [date+title] 1984-08-05 Died: Richard Burton  <=  1984-08-05 Died: Richard Burton (slashyear)
+  [date+title] 1984-08-25 Died: Truman Capote  <=  1984-08-25 Died: Truman Capote (slashyear)
+  [date+title] 1984-11-14 Died: Cesar Climaco  <=  1984-11-14 Died: Zamboanga City mayor Cesar Climaco (slashyear)
+  [date+title] 1985-03-11 Mikhail Gorbachev is elected to the position of General Secretary of the Communist Party…  <=  1985-03-11 Mikhail Gorbachev becomes General Secretary of the Soviet Communist Party and de facto… (slashyear)
+  [date+title] 1985-06-14 Five member nations of the European Economic Community sign the Schengen Agreement…  <=  1985-06-14 The Schengen Agreement is signed between certain member states of the European Economic… (slashyear)
+  [date+title] 1985-11-19 Cold War: In Geneva, U.S. President Ronald Reagan and Soviet Union General Secretary…  <=  1985-11-19 Cold War: In Geneva, U.S. President Ronald Reagan and Soviet Union leader Mikhail… (slashyear)
+  [date+title] 1985-12-08 The South Asian Association for Regional Cooperation, the regional intergovernmental…  <=  1985-12-08 The South Asian Association for Regional Cooperation (SAARC) is established (slashyear)
+  [date+title] 1985-01-28 Supergroup USA for Africa (United Support of Artists for Africa) records the hit single…  <=  1985-01-28 The charity single record "We Are the World" is recorded by USA for Africa (slashyear)
+  [date+title] 1985-02-28 The Provisional Irish Republican Army carries out a mortar attack on the Royal Ulster…  <=  1985-02-28 The Provisional Irish Republican Army carries out a mortar attack on the Royal Ulster… (slashyear)
+  [date+title] 1985-03-08 A supposed failed assassination attempt on Islamic cleric Sayyed Mohammad Hussein…  <=  1985-03-08 A Beirut car bomb, planted in an attempt to assassinate Islamic cleric Sayyed Mohammad… (slashyear)
+  [date+title] 1985-05-13 Police bomb MOVE headquarters in Philadelphia, killing six adults and five children, and…  <=  1985-05-13 Philadelphia police drop bombs on a row home occupied MOVE during a gun battle between… (slashyear)
+  [date+title] 1985-06-19 Members of the Revolutionary Party of Central American Workers, dressed as Salvadoran…  <=  1985-06-19 1985 Zona Rosa attacks (slashyear)
+  [date+title] 1985-10-01 Israel-Palestinian conflict: Israel attacks the Palestine Liberation Organization's…  <=  1985-10-01 Operation Wooden Leg: The Israeli air force bombs Palestine Liberation Organization… (slashyear)
+  [date+title] 1985-10-01 Israel-Palestinian conflict: Israel attacks the Palestine Liberation Organization's…  <=  1985-10-01 Israel carries out Operation Wooden Leg bombing the PLO headquarters in Hammam Chott,… (slashyear)
+  [date+title] 1985-11-06 Colombian conflict: leftist guerrillas of the 19th of April Movement seize control of the…  <=  1985-11-06 Palace of Justice siege: Members of the 19th of April Movement (M-19) Marxist guerrilla… (slashyear)
+  [date+title] 1985-03-21 Canadian paraplegic athlete and humanitarian Rick Hansen begins his circumnavigation of…  <=  1985-03-21 Canadian paraplegic athlete and activist Rick Hansen sets out on his 26-month, 40,000 km… (slashyear)
+  [date+title] 1985-09-01 The wreck of the Titanic is discovered by an American-French expedition led by Robert…  <=  1985-09-01 The wreck of the RMS Titanic is located by a joint American-French expedition led by… (slashyear)
+  [date+title] 1985-12-20 Pope John Paul II announces the creation of World Youth Day  <=  1985-12-20 Pope John Paul II announces the institution of World Youth Day for Catholic youths (slashyear)
+  [date+title] 1985-09-13 Super Mario Bros. is released in Japan for the Family Computer, which starts the Super…  <=  1985-09-13 Super Mario Bros by Nintendo, the start of the Mario series, officially comes out (slashyear)
+  [date+title] 1985-01-07 Japan Aerospace Exploration Agency launches Sakigake, Japan's first interplanetary…  <=  1985-01-07 Japan Aerospace Exploration Agency launches Sakigake, Japan's first interplanetary… (slashyear)
+  [date+title] 1985-08-07 Takao Doi, Mamoru Mohri and Chiaki Mukai are chosen to be Japan's first astronauts  <=  1985-08-07 Takao Doi, Mamoru Mohri and Chiaki Mukai are chosen to be Japan's first astronauts (slashyear)
+  [date+title] 1985-10-03 The Space Shuttle Atlantis makes its maiden flight, carrying two DSCS-III Satellites on…  <=  1985-10-03 The Space Shuttle Atlantis makes its maiden flight (slashyear)
+  [date+title] 1985-02-19 William J. Schroeder becomes the first recipient of an artificial heart to leave the…  <=  1985-02-19 William J. Schroeder becomes the first patient with an artificial heart to leave the… (slashyear)
+  [date+title] 1985-04-23 Coca-Cola changes its formula and releases New Coke. The response is overwhelmingly…  <=  1985-04-23 Coca-Cola changes its formula and releases New Coke. The response is overwhelmingly… (slashyear)
+  [date+title] 1985-03-16 Associated Press newsman Terry Anderson is taken hostage in Beirut  <=  1985-03-16 Lebanon hostage crisis: US journalist Terry Anderson is taken hostage in Beirut (slashyear)
+  [date+title] 1985-02-19 A Boeing 727 operating as Iberia Flight 610 crashes Mount Oiz in Spain, killing 148  <=  1985-02-19 Iberia Airlines Flight 610 crashes, killing all 148 on board (slashyear)
+  [date+title] 1985-05-29 Heysel Stadium disaster: Thirty-nine association football fans die and hundreds are…  <=  1985-05-29 Heysel Stadium disaster (slashyear)
+  [date+title] 1985-06-23 A terrorist bomb explodes at Narita International Airport near Tokyo, killing two and…  <=  1985-06-23 Air India Flight 182, a Boeing 747, is blown up by a terrorist bomb 31,000 feet (9,500 m)… (slashyear)
+  [date+title] 1985-07-10 The Greenpeace vessel Rainbow Warrior is bombed and sunk in Auckland harbour by French…  <=  1985-07-10 The Greenpeace vessel Rainbow Warrior is bombed and sunk in Auckland Harbour by French… (slashyear)
+  [date+title] 1985-07-10 An Aeroflot Tupolev Tu-154 stalls and crashes near Uchkuduk, Uzbekistan (then part of the…  <=  1985-07-10 Aeroflot Flight 5143 crashes near Uchquduq, Uzbek SSR, Soviet Union, killing all 200… (slashyear)
+  [date+title] 1985-07-19 The Val di Stava dam collapses, killing 268 people in Val di Stava, Italy  <=  1985-07-19 The Val di Stava dam collapses in Italy, killing 268 people, destroying 63 buildings, and… (slashyear)
+  [date+title] 1985-07-19 The Val di Stava dam collapses, killing 268 people in Val di Stava, Italy  <=  1985-07-19 Val di Stava dam collapse kills 268 people (slashyear)
+  [date+title] 1985-08-02 Delta Air Lines Flight 191, a Lockheed L-1011 TriStar, crashes at Dallas/Fort Worth…  <=  1985-08-02 Delta Air Lines Flight 191 crashes near Dallas, Texas, United States, killing 137 people (slashyear)
+  [date+title] 1985-08-12 Japan Air Lines Flight 123, a Boeing 747, crashes into Osutaka ridge in Gunma Prefecture,…  <=  1985-08-12 Japan Air Lines Flight 123 crashes in Japan, killing 520 people, including Japanese… (slashyear)
+  [date+title] 1985-08-25 Bar Harbor Airlines Flight 1808 crashes near Auburn/Lewiston Municipal Airport in Auburn,…  <=  1985-08-25 Bar Harbor Airlines Flight 1808 crashes in the United States, killing all 8 on board,… (slashyear)
+  [date+title] 1985-09-06 Midwest Express Airlines Flight 105 crashes near Milwaukee Mitchell International Airport…  <=  1985-09-06 Midwest Express Airlines Flight 105, a McDonnell Douglas DC-9, crashes just after takeoff… (slashyear)
+  [date+title] 1985-09-11 Moimenta-Alcafache train crash, the worst railway accident to occur in Portugal  <=  1985-09-11 Moimenta-Alcafache train crash (slashyear)
+  [date+title] 1985-11-25 A Soviet Air Force Antonov An-12 is shot down near Menongue in Angola's Cuando Cubango…  <=  1985-11-25 1985 Aeroflot Antonov An-12 shoot-down: A Soviet Aeroflot Antonov An-12 cargo airplane,… (slashyear)
+  [date+title] 1985-12-12 Arrow Air Flight 1285R, a McDonnell Douglas DC-8, crashes after takeoff in Gander,…  <=  1985-12-12 Arrow Air Flight 1285R, a Douglas DC-8, crashes after takeoff from Gander, Newfoundland,… (slashyear)
+  [date+title] 1985-03-03 A magnitude 8.3 earthquake strikes the Valparaíso Region of Chile, killing 177 and…  <=  1985-03-03 The 8.0 Mw Algarrobo earthquake hits Santiago and Valparaíso, Chile, leaving 177 dead,… (slashyear)
+  [date+title] 1985-07-13 The Live Aid benefit concert takes place in London and Philadelphia, as well as other…  <=  1985-07-13 Live Aid benefit concerts in London and Philadelphia raise over £50 million for famine… (slashyear)
+  [date+title] 1985-11-13 The volcano Nevado del Ruiz erupts and melts a glacier, causing a lahar (volcanic…  <=  1985-11-13 Armero tragedy: The Nevado del Ruiz volcano erupts, killing an estimated 23,000 people,… (slashyear)
+  [date+title] 1985-11-13 The volcano Nevado del Ruiz erupts and melts a glacier, causing a lahar (volcanic…  <=  1985-11-13 Armero tragedy: The Nevado del Ruiz volcano erupts in the Tolima Department, causing… (slashyear)
+  [date+title] 1985-01-28 Supergroup USA for Africa (United Support of Artists for Africa) records the hit single…  <=  1985 85 famine in Ethiopia continues (slashyear)
+  [date+title] 1985-11-09 Garry Kasparov, 22, of the Soviet Union, becomes the youngest World Chess Champion by…  <=  1985-11-09 In an all-Soviet match, 22-year-old Garry Kasparov defeats Anatoly Karpov to become the… (slashyear)
+  [date+title] 1985-03-28 Died: Marc Chagall  <=  1985-03-28 Died: Marc Chagall (slashyear)
+  [date+title] 1985-04-11 Died: Enver Hoxha  <=  1985-04-11 Died: Enver Hoxha (slashyear)
+  [date+title] 1985-06-21 Died: Tage Erlander  <=  1985-06-21 Died: Tage Erlander (slashyear)
+  [date+title] 1985-10-10 Died: Orson Welles  <=  1985-10-10 Died: Orson Welles (slashyear)
+  [date+title] 1985-12-02 Died: Philip Larkin  <=  1985-12-02 Died: Philip Larkin (slashyear)
+  [date+title] 1986-02-25 People Power Revolution: President of the Philippines Ferdinand Marcos flees the nation…  <=  1986-02-25 People Power Revolution: President Ferdinand Marcos of the Philippines is ousted from… (slashyear)
+  [date+title] 1986-03-03 The Australia Act 1986 commences, causing Australia to become fully independent from the…  <=  1986-03-03 Full independence of Australia - Australia Act 1986: This law formally severed all legal… (slashyear)
+  [date+title] 1986-04-17 An alleged state of war lasting 335 years between the Netherlands and the Isles of Scilly…  <=  1986-04-17 An alleged state of war lasting 335 years between the Netherlands and the Isles of Scilly… (slashyear)
+  [date+title] 1986-09-28 The Democratic Progressive Party becomes the first opposition party in Taiwan  <=  1986-09-28 The Democratic Progressive Party is founded. It was part of the Tangwai movement in the… (slashyear)
+  [date+title] 1986-10-11 Ronald Reagan and Mikhail Gorbachev meet in Iceland to continue discussions about scaling…  <=  1986-10-11 12 – Cold War: Ronald Reagan and Soviet leader Mikhail Gorbachev meet in Reykjavík,… (slashyear)
+  [date+title] 1986-02-19 Akkaraipattu massacre: the Sri Lankan Army massacres 80 Tamil farm workers in eastern Sri…  <=  1986-02-19 Akkaraipattu massacre: Approximately 80 Sri Lankan Tamil farm workers were allegedly… (slashyear)
+  [date+title] 1986-02-22 Start of the People Power Revolution in the Philippines  <=  1986-02-22 The People Power Revolution begins in the Philippines to remove President Ferdinand… (slashyear)
+  [date+title] 1986-04-01 Communist Party of Nepal (Mashal) cadres attack a number of police stations in Kathmandu,…  <=  1986-04-01 Sector Kanda: Communist Party of Nepal (Mashal) cadres attack a number of police stations… (slashyear)
+  [date+title] 1986-04-11 FBI Miami Shootout: A gun battle in broad daylight in Dade County, Florida, between two…  <=  1986-04-11 The infamous FBI shootout in Miami results in the death of two FBI agents and the… (slashyear)
+  [date+title] 1986-06-04 Jonathan Pollard pleads guilty to espionage for selling top secret United States military…  <=  1986-06-04 Jonathan Pollard pleads guilty to espionage for selling top secret United States military… (slashyear)
+  [date+title] 1986-09-06 In Istanbul, two terrorists from Abu Nidal's organization kill 22 and wound six…  <=  1986-09-06 In Istanbul, two Abu Nidal terrorists kill 22 and wound 6 inside the Neve Shalom… (slashyear)
+  [date+title] 1986-11-03 Iran–Contra affair: The Lebanese magazine Ash-Shiraa reports that the United States has…  <=  1986-11-03 Iran–Contra affair: The Lebanese magazine Ash-Shiraa reports that the United States has… (slashyear)
+  [date+title] 1986-11-21 National Security Council member Oliver North and his secretary start to shred documents…  <=  1986-11-21 Iran-Contra Affair: National Security Council member Oliver North and his secretary, Fawn… (slashyear)
+  [date+title] 1986-10-29 British Prime Minister Margaret Thatcher opens the last stretch of the M25 motorway  <=  1986-10-29 British Prime Minister Margaret Thatcher officially opens the M25 Motorway, which… (slashyear)
+  [date+title] 1986-09-07 Desmond Tutu becomes the first black man to lead the Anglican Diocese of Cape Town  <=  1986-09-07 Desmond Tutu becomes the first black Anglican Church bishop in South Africa (slashyear)
+  [date+title] 1986-01-11 The Gateway Bridge, Brisbane, Queensland, Australia is officially opened  <=  1986-01-11 The Gateway Bridge in Brisbane, Australia, at this time the world's longest prestressed… (slashyear)
+  [date+title] 1986-08-06 A low-pressure system that redeveloped off the New South Wales coast dumps a record 328…  <=  1986-08-06 A low-pressure system moving from South Australia and redeveloping off the New South… (slashyear)
+  [date+title] 1986-10-03 TASCC, a superconducting cyclotron at the Chalk River Laboratories in Canada, is…  <=  1986-10-03 TASCC, a superconducting cyclotron, officially opens at Chalk River Laboratories (slashyear)
+  [date+title] 1986-01-24 The Voyager 2 space probe makes its closest approach to Uranus  <=  1986-01-24 The Voyager 2 space probe makes its first encounter with Uranus (slashyear)
+  [date+title] 1986-02-09 Halley's Comet last appeared in the inner Solar System  <=  1986-02-09 Halley's Comet reaches its perihelion, the closest point to the Sun, during its second… (slashyear)
+  [date+title] 1986-02-07 Twenty-eight years of one-family rule end in Haiti, when President Jean-Claude Duvalier…  <=  1986-02-07 Anti-Duvalier protest movement: President Jean-Claude Duvalier ("Baby Doc") flees Haiti,… (slashyear)
+  [date+title] 1986-05-25 The Hands Across America event takes place  <=  1986-05-25 Hands Across America: At least 5,000,000 people form a human chain from New York City to… (slashyear)
+  [date+title] 1986-08-20 In Edmond, Oklahoma, U.S. Postal employee Patrick Sherrill shoots and kills 14 of his…  <=  1986-08-20 In Edmond, Oklahoma, United States Postal Service employee Patrick Sherrill guns down 14… (slashyear)
+  [date+title] 1986-02-28 Olof Palme, 26th Prime Minister of Sweden, is assassinated in Stockholm  <=  1986-02-28 Swedish Prime Minister Olof Palme is shot to death on his way home from the cinema in… (slashyear)
+  [date+title] 1986-01-28 Space Shuttle program: STS-51-L mission: Space Shuttle Challenger disintegrates after…  <=  1986-01-28 Space Shuttle Challenger disaster (slashyear)
+  [date+title] 1986-02-16 The Soviet liner MS Mikhail Lermontov runs aground in the Marlborough Sounds, New Zealand  <=  1986-02-16 The Soviet liner MS Mikhail Lermontov sinks in the Marlborough Sounds, New Zealand (slashyear)
+  [date+title] 1986-03-27 A car bomb explodes outside Russell Street Police HQ in Melbourne, Australia, killing one…  <=  1986-03-27 Russell Street Bombing: A car bomb explodes at Russell Street Police Headquarters in… (slashyear)
+  [date+title] 1986-03-31 Mexicana de Aviación Flight 940 crashes into the Sierra Madre Oriental mountain range…  <=  1986-03-31 Mexicana Flight 940 crashes near Maravatío, Mexico, killing 167 (slashyear)
+  [date+title] 1986-04-14 The heaviest hailstones ever recorded, each weighing 1 kilogram (2.2 lb), fall on the…  <=  1986-04-14 Hailstones weighing 1 kg fall on Gopalganj District, Bangladesh, killing 92 (slashyear)
+  [date+title] 1986-04-26 The Chernobyl disaster occurs in the Ukrainian Soviet Socialist Republic  <=  1986-04-26 Chernobyl disaster: A mishandled safety test at the Chernobyl Nuclear Power Plant in… (slashyear)
+  [date+title] 1986-06-14 The Mindbender derails, killing three riders and severely injuring one at the Fantasyland…  <=  1986-06-14 Fantasyland's Mindbender derails and kills three people (slashyear)
+  [date+title] 1986-08-31 The Soviet passenger liner Admiral Nakhimov sinks in the Black Sea after colliding with…  <=  1986-08-31 The Soviet passenger liner SS Admiral Nakhimov collides with the bulk carrier Pyotr Vasev… (slashyear)
+  [date+title] 1986-08-31 Aeroméxico Flight 498 collides with a Piper PA-28 Cherokee over Cerritos, California,…  <=  1986-08-31 Aeroméxico Flight 498, a Douglas DC-9, collides with a Piper PA-28 over Cerritos,… (slashyear)
+  [date+title] 1986-08-31 The Soviet passenger liner Admiral Nakhimov sinks in the Black Sea after colliding with…  <=  1986-08-31 Sinking of SS Admiral Nakhimov in the Black Sea, 423 deaths (slashyear)
+  [date+title] 1986-09-05 Pan Am Flight 73 from Mumbai, India with 358 people on board is hijacked at Karachi…  <=  1986-09-05 Pan Am Flight 73, with 358 people on board, is hijacked at Karachi International Airport… (slashyear)
+  [date+title] 1986-12-04 The MV Amazon Venture oil tanker begins leaking oil while at the port of Savannah in the…  <=  1986-12-04 The MV Amazon Venture oil tanker begins leaking oil while at the port of Savannah in the… (slashyear)
+  [date+title] 1986-12-31 Three disgruntled employees set fire to the Dupont Plaza Hotel in San Juan, Puerto Rico,…  <=  1986-12-31 Dupont Plaza Hotel arson: A hotel fire in San Juan, Puerto Rico, kills 97 and injures 140 (slashyear)
+  [date+title] 1986-08-21 Carbon dioxide gas erupts from volcanic Lake Nyos in Cameroon, killing up to 1,800 people…  <=  1986-08-21 Lake Nyos disaster: A large amount of carbon dioxide erupts from Lake Nyos resulting in… (slashyear)
+  [date+title] 1986-09-13 A magnitude 6.0 earthquake strikes Kalamata, Greece with a maximum Modified Mercalli…  <=  1986-09-13 The 6.0 Mw Kalamata earthquake shook southern Greece with a maximum Mercalli intensity of… (slashyear)
+  [date+title] 1986-09-13 A magnitude 6.0 earthquake strikes Kalamata, Greece with a maximum Modified Mercalli…  <=  1986-09-13 The 6.0 Mw Kalamata earthquake shook the area with a maximum Mercalli intensity of X… (slashyear)
+  [date+title] 1986-10-10 A 5.7 Mw San Salvador earthquake shakes El Salvador, killing 1,500  <=  1986-10-10 The 5.7 Mw San Salvador earthquake shook San Salvador, El Salvador with a maximum… (slashyear)
+  [date+title] 1986-01-21 Conservative protestors attack a mock shanty town that had been erected on the Green at…  <=  1986-01-21 Conservative protestors attacked a mock shanty town that had been erected on the Green at… (slashyear)
+  [date+title] 1986-06-22 The famous Hand of God goal, scored by Diego Maradona in the quarter-finals of the 1986…  <=  1986-06-22 In one of the most famous FIFA World Cup matches, Argentinian football player Diego… (slashyear)
+  [date+title] 1986-06-22 The famous Hand of God goal, scored by Diego Maradona in the quarter-finals of the 1986…  <=  1986-06-22 In one of the most famous FIFA World Cup matches, Argentinian football player Diego… (slashyear)
+  [date+title] 1986-06-29 The Argentina national football team wins the FIFA World Cup held in Mexico after…  <=  1986-06-29 Argentina defeats West Germany 3–2 in the final to win the 1986 World Cup at the Estadio… (slashyear)
+  [date+title] 1986-10-09 The Phantom of the Opera, eventually the second longest running musical in London, opens…  <=  1986-10-09 The Phantom of the Opera, the longest running Broadway show in history, opens at Her… (slashyear)
+  [date+title] 1986-02-10 Born: Radamel Falcao  <=  1986-02-10 Born: Radamel Falcao (slashyear)
+  [date+title] 1986-02-11 Born: Gabriel Boric  <=  1986-02-11 Born: Gabriel Boric (slashyear)
+  [date+title] 1986-03-28 Born: Lady Gaga  <=  1986-03-28 Born: Lady Gaga (slashyear)
+  [date+title] 1986-04-22 Born: Marshawn Lynch  <=  1986-04-22 Born: Marshawn Lynch (slashyear)
+  [date+title] 1986-04-30 Born: Dianna Agron  <=  1986-04-30 Born: Dianna Agron (slashyear)
+  [date+title] 1986-05-13 Born: Robert Pattinson  <=  1986-05-13 Born: Robert Pattinson (slashyear)
+  [date+title] 1986-05-28 Born: Seth Rollins  <=  1986-05-28 Born: Seth Rollins (slashyear)
+  [date+title] 1986-08-27 Born: Sebastian Kurz  <=  1986-08-27 Born: Sebastian Kurz (slashyear)
+  [date+title] 1986-10-24 Born: Drake  <=  1986-10-24 Born: Drake (slashyear)
+  [date+title] 1986-11-08 Born: Aaron Swartz  <=  1986-11-08 Born: Aaron Swartz (slashyear)
+  [date+title] 1986-12-08 Born: Amir Khan  <=  1986-12-08 Born: Amir Khan (slashyear)
+  [date+title] 1986-12-27 Born: Shelly-Ann Fraser-Pryce  <=  1986-12-27 Born: Shelly-Ann Fraser-Pryce (slashyear)
+  [date+title] 1986-01-24 Died: L. Ron Hubbard  <=  1986-01-24 Died: L. Ron Hubbard (slashyear)
+  [date+title] 1986-03-06 Died: Georgia O'Keeffe  <=  1986-03-06 Died: Georgia O'Keeffe (slashyear)
+  [date+title] 1986-03-30 Died: James Cagney  <=  1986-03-30 Died: James Cagney (slashyear)
+  [date+title] 1986-04-14 Died: Simone de Beauvoir  <=  1986-04-14 Died: Simone de Beauvoir (slashyear)
+  [date+title] 1986-04-22 Died: Mircea Eliade  <=  1986-04-22 Died: Mircea Eliade (slashyear)
+  [date+title] 1986-05-27 Died: Lois Lamya al-Faruqi  <=  1986-05-27 Died: Islamic scholars Isma'il and Lois Lamya al-Faruqi are murdered in their home in Wyncote (slashyear)
+  [date+title] 1986-06-14 Died: Jorge Luis Borges  <=  1986-06-14 Died: Jorge Luis Borges (slashyear)
+  [date+title] 1986-07-25 Died: Vincente Minnelli  <=  1986-07-25 Died: Vincente Minnelli (slashyear)
+  [date+title] 1986-11-08 Died: Vyacheslav Molotov  <=  1986-11-08 Died: Vyacheslav Molotov (slashyear)
+  [date+title] 1986-11-29 Died: Cary Grant  <=  1986-11-29 Died: Cary Grant (slashyear)
+  [date+title] 1986-12-29 Died: Andrei Tarkovsky  <=  1986-12-29 Died: Andrei Tarkovsky (slashyear)
+  [date+title] 1986-12-29 Died: Harold Macmillan  <=  1986-12-29 Died: Harold Macmillan (slashyear)
+  [date+title] 1987-04-27 The U.S. Department of Justice bars Austrian President Kurt Waldheim (and his wife,…  <=  1987-04-27 The United States Department of Justice declares incumbent Austrian president Kurt… (slashyear)
+  [date+title] 1987-07-29 Prime Minister of India Rajiv Gandhi and President of Sri Lanka J. R. Jayewardene sign…  <=  1987-07-29 The Indo-Sri Lanka Peace Accord is signed in Colombo between Indian Prime Minister Rajiv… (slashyear)
+  [date+title] 1987-10-07 Sikh nationalists declare the independence of Khalistan from India  <=  1987-10-07 Sikh nationalists declare the independence of Khalistan from India (slashyear)
+  [date+title] 1987-11-07 In Tunisia, president Habib Bourguiba is overthrown and replaced by Prime Minister Zine…  <=  1987-11-07 Zine El Abidine Ben Ali assumes the Presidency of Tunisia (slashyear)
+  [date+title] 1987-12-08 Cold War: The Intermediate-Range Nuclear Forces Treaty is signed by U.S. President Ronald…  <=  1987-12-08 The Intermediate-Range Nuclear Forces Treaty is signed in Washington, D.C. by U.S.… (slashyear)
+  [date+title] 1987-12-22 In Zimbabwe, the political parties ZANU and ZAPU reach an agreement that ends the…  <=  1987-12-22 In Zimbabwe, the political parties ZANU and ZAPU reach an agreement that ends the… (slashyear)
+  [date+title] 1987-01-24 About 20,000 protestors march in a civil rights demonstration in Forsyth County, Georgia,…  <=  1987-01-24 1987 Forsyth County protests: About 20,000 protestors marched in a civil rights… (slashyear)
+  [date+title] 1987-05-08 The SAS kills eight Provisional Irish Republican Army volunteers and a civilian during an…  <=  1987-05-08 Loughgall ambush: A 24-man unit of the British Army Special Air Service (SAS) ambushed… (slashyear)
+  [date+title] 1987-05-17 Iran–Iraq War: An Iraqi Dassault Mirage F1 fighter jet fires two missiles into the U.S.…  <=  1987-05-17 Iran–Iraq War: USS Stark is hit by two Iraqi-owned Exocet AM39 air-to-surface missiles… (slashyear)
+  [date+title] 1987-05-22 Hashimpura massacre occurs in Meerut, India  <=  1987-05-22 The Hashimpura massacre occurs in Meerut, India (slashyear)
+  [date+title] 1987-06-12 Cold War: At the Brandenburg Gate, U.S. President Ronald Reagan publicly challenges…  <=  1987-06-12 During a visit to Berlin, Germany, U.S. President Ronald Reagan challenges Soviet general… (slashyear)
+  [date+title] 1987-06-12 Cold War: At the Brandenburg Gate, U.S. President Ronald Reagan publicly challenges…  <=  1987-06-12 "Tear down this wall!" speech by Ronald Reagan in Berlin (slashyear)
+  [date+title] 1987-06-19 Basque separatist group ETA commits one of its most violent attacks, in which a bomb is…  <=  1987-06-19 Hipercor bombing: the Basque terrorist group ETA perpetrate a car-bomb attack at an… (slashyear)
+  [date+title] 1987-08-19 Hungerford massacre: In the United Kingdom, Michael Ryan kills sixteen people with a…  <=  1987-08-19 Hungerford massacre: Sixteen people die in an apparently motiveless mass shooting in the… (slashyear)
+  [date+title] 1987-09-02 In Moscow, the trial begins for 19-year-old pilot Mathias Rust, who flew his Cessna…  <=  1987-09-02 In Moscow, USSR, the trial begins for 19-year-old pilot Mathias Rust, who flew his Cessna… (slashyear)
+  [date+title] 1987-09-03 In a coup d'état in Burundi, President Jean-Baptiste Bagaza is deposed by Major Pierre…  <=  1987-09-03 In a coup d'état in Burundi, President Jean-Baptiste Bagaza is deposed by Major Pierre… (slashyear)
+  [date+title] 1987-10-15 A coup d'état in Burkina Faso overthrows and kills then President Thomas Sankara  <=  1987-10-15 In Burkina Faso, a military coup is orchestrated by Blaise Compaoré against incumbent… (slashyear)
+  [date+title] 1987-10-19 The United States Navy conducts Operation Nimble Archer, an attack on two Iranian oil…  <=  1987-10-19 Operation Earnest Will: US warships destroy two Iranian oil platforms in the Persian Gulf (slashyear)
+  [date+title] 1987-11-15 In Brașov, Romania, workers rebel against the communist regime of Nicolae Ceaușescu  <=  1987-11-15 In Brașov, Romania, workers rebel against the communist regime led by Nicolae Ceaușescu (slashyear)
+  [date+title] 1987-12-08 An Israeli army tank transporter kills four Palestinian refugees and injures seven others…  <=  1987-12-08 Israeli–Palestinian conflict: The First Intifada begins in the Gaza Strip and West Bank (slashyear)
+  [date+title] 1987-08-07 Cold War: Lynne Cox becomes the first person to swim from the United States to the Soviet…  <=  1987-08-07 American Lynne Cox becomes the first person to swim the Bering Strait, crossing from… (slashyear)
+  [date+title] 1987-08-04 The Federal Communications Commission rescinds the Fairness Doctrine which had required…  <=  1987-08-04 The Federal Communications Commission rescinds the Fairness Doctrine, which had required… (slashyear)
+  [date+title] 1987-11-07 The Mass Rapid Transit (MRT) system in Singapore opens for passenger service  <=  1987-11-07 Mass Rapid Transit (MRT) system in Singapore opens for passenger service (slashyear)
+  [date+title] 1987-05-28 An 18-year-old West German pilot, Mathias Rust, evades Soviet Union air defences and…  <=  1987-05-28 Eighteen-year-old West German pilot Mathias Rust evades Soviet air defenses and lands a… (slashyear)
+  [date+title] 1987-06-08 New Zealand's Labour government establishes a national nuclear-free zone under the New…  <=  1987-06-08 The New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act is passed, the first… (slashyear)
+  [date+title] 1987-03-20 The Food and Drug Administration approves the anti-AIDS drug, AZT  <=  1987-03-20 AZT is approved by the United States Food and Drug Administration for use in the… (slashyear)
+  [date+title] 1987-05-11 Klaus Barbie goes on trial in Lyon for war crimes committed during World War II  <=  1987-05-11 Klaus Barbie goes on trial in Lyon for war crimes committed during World War II (slashyear)
+  [date+title] 1987-01-04 The Maryland train collision: An Amtrak train en route to Boston from Washington, D.C.,…  <=  1987-01-04 1987 Maryland train collision: An Amtrak train en route from Washington, D.C. to Boston… (slashyear)
+  [date+title] 1987-03-06 The British ferry Herald of Free Enterprise capsizes in about 90 seconds, killing 193  <=  1987-03-06 Zeebrugge disaster: Roll-on/roll-off cross-channel ferry MS Herald of Free Enterprise… (slashyear)
+  [date+title] 1987-05-09 LOT Flight 5055 Tadeusz Kościuszko crashes after takeoff in Warsaw, Poland, killing all…  <=  1987-05-09 A Soviet-made Ilyushin Il-62 airliner, operated by LOT Polish Airlines, crashes into a… (slashyear)
+  [date+title] 1987-08-16 Northwest Airlines Flight 255, a McDonnell Douglas MD-82, crashes after takeoff in…  <=  1987-08-16 Northwest Airlines Flight 255 (a McDonnell Douglas MD-82) crashes on takeoff from Detroit… (slashyear)
+  [date+title] 1987-11-18 King's Cross fire: In London, 31 people die in a fire at the city's busiest underground…  <=  1987-11-18 The King's Cross fire on the London Underground kills 31 people and injures a further 100 (slashyear)
+  [date+title] 1987-11-28 South African Airways Flight 295 crashes into the Indian Ocean, killing all 159 people on…  <=  1987-11-28 South African Airways Flight 295 crashes into the Indian Ocean off Mauritius, due to a… (slashyear)
+  [date+title] 1987-11-29 North Korean agents plant a bomb on Korean Air Flight 858, which kills all 115 passengers…  <=  1987-11-29 Korean Air Flight 858 is blown up over the Andaman Sea, killing 115 crew and passengers.… (slashyear)
+  [date+title] 1987-11-29 North Korean agents plant a bomb on Korean Air Flight 858, which kills all 115 passengers…  <=  1987-11-29 Bombing of Korean Air Flight 858 (slashyear)
+  [date+title] 1987-11-29 North Korean agents plant a bomb on Korean Air Flight 858, which kills all 115 passengers…  <=  1987-11-29 Korean Air Flight 858 was blown by the detonated bomb by the North Korean agents (slashyear)
+  [date+title] 1987-12-07 Pacific Southwest Airlines Flight 1771, a British Aerospace 146-200A, crashes near Paso…  <=  1987-12-07 Pacific Southwest Airlines Flight 1771 crashes near Paso Robles, California, United… (slashyear)
+  [date+title] 1987-12-20 In the worst peacetime sea disaster, the passenger ferry Doña Paz sinks after colliding…  <=  1987-12-20 In history's worst peacetime sea disaster, the passenger ferry MV Doña Paz sinks after… (slashyear)
+  [date+title] 1987-12-20 In the worst peacetime sea disaster, the passenger ferry Doña Paz sinks after colliding…  <=  1987-12-20 Interisland passenger ferry MV Doña Paz, travelling from Leyte to Manila and said to be… (slashyear)
+  [date+title] 1987-06-17 With the death of the last individual of the species, the dusky seaside sparrow becomes…  <=  1987-06-17 With the death of the last known individual, the dusky seaside sparrow, a subspecies… (slashyear)
+  [date+title] 1987-11-25 Typhoon Nina pummels the Philippines with category 5 winds of 265 km/h (165 mph) and a…  <=  1987-11-25 Category 5 Typhoon Nina smashes the Philippines with 265 km/h winds and a devastating… (slashyear)
+  [date+title] 1987-05-22 First ever Rugby World Cup kicks off with New Zealand playing Italy at Eden Park in…  <=  1987-05-22 The inaugural Rugby World Cup hosted by both New Zealand and Australia kicks off. In the… (slashyear)
+  [date+title] 1987-01-12 Born: Naya Rivera  <=  1987-01-12 Born: Naya Rivera (slashyear)
+  [date+title] 1987-01-17 Born: Oleksandr Usyk  <=  1987-01-17 Born: Oleksandr Usyk (slashyear)
+  [date+title] 1987-01-24 Born: Luis Suárez  <=  1987-01-24 Born: Luis Suárez (slashyear)
+  [date+title] 1987-01-30 Born: Becky Lynch  <=  1987-01-30 Born: Becky Lynch (slashyear)
+  [date+title] 1987-02-01 Born: Ronda Rousey  <=  1987-02-01 Born: Ronda Rousey (slashyear)
+  [date+title] 1987-02-13 Born: Eljero Elia  <=  1987-02-13 Born: Eljero Elia (slashyear)
+  [date+title] 1987-04-19 Born: Maria Sharapova  <=  1987-04-19 Born: Maria Sharapova (slashyear)
+  [date+title] 1987-05-15 Born: Andy Murray  <=  1987-05-15 Born: Andy Murray (slashyear)
+  [date+title] 1987-05-22 Born: Novak Djokovic  <=  1987-05-22 Born: Novak Djokovic (slashyear)
+  [date+title] 1987-06-17 Born: Kendrick Lamar  <=  1987-06-17 Born: Kendrick Lamar (slashyear)
+  [date+title] 1987-07-03 Born: Sebastian Vettel  <=  1987-07-03 Born: Sebastian Vettel (slashyear)
+  [date+title] 1987-08-07 Born: Sidney Crosby  <=  1987-08-07 Born: Sidney Crosby (slashyear)
+  [date+title] 1987-09-28 Born: Hilary Duff  <=  1987-09-28 Born: Hilary Duff (slashyear)
+  [date+title] 1987-02-22 Died: Andy Warhol  <=  1987-02-22 Died: Andy Warhol (slashyear)
+  [date+title] 1987-03-03 Died: Danny Kaye  <=  1987-03-03 Died: Danny Kaye (slashyear)
+  [date+title] 1987-04-01 Died: Henri Cochet  <=  1987-04-01 Died: Henri Cochet (slashyear)
+  [date+title] 1987-05-03 Died: Dalida  <=  1987-05-03 Died: Dalida (slashyear)
+  [date+title] 1987-08-17 Died: Rudolf Hess  <=  1987-08-17 Died: Rudolf Hess (slashyear)
+  [date+title] 1987-08-28 Died: John Huston  <=  1987-08-28 Died: John Huston (slashyear)
+  [date+title] 1987-09-13 Died: Mervyn LeRoy  <=  1987-09-13 Died: Mervyn LeRoy (slashyear)
+  [date+title] 1987-11-10 Died: Noor Hossain  <=  1987-11-10 Died: Bangladeshi activist Noor Hossain was killed by the Bangladesh Police while protesting against the rule of President Hussain Muhammad Ershad near zero point in Dhaka. (slashyear)
+  [date+title] 1987-11-18 Died: Jacques Anquetil  <=  1987-11-18 Died: Jacques Anquetil (slashyear)
+  [date+title] 1987-12-01 Died: James Baldwin  <=  1987-12-01 Died: James Baldwin (slashyear)
+  [date+title] 1987-12-24 Died: M. G. Ramachandran  <=  1987-12-24 Died: M. G. Ramachandran (slashyear)
+  [date+title] 1988-01-13 Lee Teng-hui becomes the first native Taiwanese President of the Republic of China  <=  1988-01-13 Vice-president Lee Teng-hui takes over as President of the Republic of China and Chairman… (slashyear)
+  [date+title] 1988-05-29 U.S. President Ronald Reagan begins his first visit to the Soviet Union when he arrives…  <=  1988-05-29 June 3 – The Moscow Summit meeting between U.S. President Ronald Reagan and General… (slashyear)
+  [date+title] 1988-11-08 U.S. Vice President George H. W. Bush is elected as the 41st president  <=  1988-11-08 The United States Vice-president and Republican nominee George H. W. Bush defeats the… (slashyear)
+  [date+title] 1988-11-15 Israeli–Palestinian conflict: An independent State of Palestine is proclaimed by the…  <=  1988-11-15 Israeli–Palestinian conflict: An independent State of Palestine is proclaimed at the… (slashyear)
+  [date+title] 1988-11-16 In the first open election in more than a decade, voters in Pakistan elect populist…  <=  1988-11-16 In the first open election in more than a decade, voters in Pakistan choose populist… (slashyear)
+  [date+title] 1988-12-02 Benazir Bhutto is sworn in as Prime Minister of Pakistan, becoming the first woman to…  <=  1988-12-02 Benazir Bhutto is sworn in as Prime Minister of Pakistan, becoming the first woman to… (slashyear)
+  [date+title] 1988-12-20 War on drugs: The United Nations agrees upon and promulgates the United Nations…  <=  1988-12-20 The United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic… (slashyear)
+  [date+title] 1988-02-20 The Nagorno-Karabakh Autonomous Oblast votes to secede from Azerbaijan and join Armenia,…  <=  1988-02-20 The Nagorno-Karabakh Autonomous Oblast votes to secede from the Azerbaijan Soviet… (slashyear)
+  [date+title] 1988-02-23 Saddam Hussein begins the Anfal genocide against Kurds and Assyrians in northern Iraq  <=  1988-02-23 Start of Anfal campaign, a genocidal counterinsurgency operation within the Iran–Iraq War… (slashyear)
+  [date+title] 1988-03-06 Operation Flavius: Three Provisional Irish Republican Army volunteers are shot dead by…  <=  1988-03-06 Operation Flavius: A Special Air Service team of the British Army shoots dead 3 unarmed… (slashyear)
+  [date+title] 1988-03-17 Eritrean War of Independence: The Nadew Command, an Ethiopian army corps in Eritrea, is…  <=  1988-03-17 Eritrean War of Independence (slashyear)
+  [date+title] 1988-03-20 Eritrean War of Independence: Having defeated the Nadew Command, the Eritrean People's…  <=  1988-03-20 Eritrean War of Independence: Having defeated the Nadew Command, the EPLF enters the town… (slashyear)
+  [date+title] 1988-04-10 The Ojhri Camp explosion kills or injures more than 1,000 people in Rawalpindi and…  <=  1988-04-10 The Ojhri Camp Disaster occurs in Islamabad and Rawalpindi (slashyear)
+  [date+title] 1988-04-14 The USS Samuel B. Roberts strikes a mine in the Persian Gulf during Operation Earnest Will  <=  1988-04-14 The USS Samuel B. Roberts (FFG-58) strikes a naval mine in the Persian Gulf, while… (slashyear)
+  [date+title] 1988-04-18 The United States launches Operation Praying Mantis against Iranian naval forces in the…  <=  1988-04-18 The United States Navy retaliates for the USS Samuel B. Roberts mining with Operation… (slashyear)
+  [date+title] 1988-05-15 Soviet–Afghan War: After more than eight years of fighting, the Soviet Army begins to…  <=  1988-05-15 Soviet–Afghan War: After more than 8 years of fighting, the Soviet Army begins its… (slashyear)
+  [date+title] 1988-05-27 Somaliland War of Independence: The Somali National Movement launches a major offensive…  <=  1988-05-27 29 – Somaliland War of Independence: Somali National Movement launches a major offensive… (slashyear)
+  [date+title] 1988-06-27 Villa Tunari massacre: Bolivian anti-narcotics police kill nine to 12 and injure over a…  <=  1988-06-27 Villa Tunari massacre: Bolivian anti-narcotics police kills 9 to 12 and injures over a… (slashyear)
+  [date+title] 1988-08-11 A meeting between Sayyed Imam Al-Sharif, Osama bin Laden, Abdullah Yusuf Azzam, and…  <=  1988-08-11 A meeting of Islamic Jihadi leaders, including Osama bin Laden, takes place, leading to… (slashyear)
+  [date+title] 1988-08-20 Iran–Iraq War: A ceasefire is agreed after almost eight years of war  <=  1988-08-20 A ceasefire effectively ends the Iran–Iraq War, with an estimated one million lives lost (slashyear)
+  [date+title] 1988-11-03 Sri Lankan Tamil mercenaries attempt to overthrow the Maldivian government. At President…  <=  1988-11-03 1988 Maldives coup attempt: The People's Liberation Organisation of Tamil Eelam, a Sri… (slashyear)
+  [date+title] 1988-11-03 Sri Lankan Tamil mercenaries attempt to overthrow the Maldivian government. At President…  <=  1988 Indian intervention in the Sri Lankan Civil War (slashyear)
+  [date+title] 1988-02-20 The Nagorno-Karabakh Autonomous Oblast votes to secede from Azerbaijan and join Armenia,…  <=  1988-02-20 Council of People's Deputies of the Nagorno-Karabakh Autonomous Oblast (NKAO) declares… (slashyear)
+  [date+title] 1988-11-15 The first Fairtrade label, Max Havelaar, is launched in the Netherlands  <=  1988-11-15 The first Fairtrade label, Max Havelaar, is launched by Nico Roozen, Frans van der Hoff… (slashyear)
+  [date+title] 1988-07-03 The Fatih Sultan Mehmet Bridge in Istanbul, Turkey is completed, providing the second…  <=  1988-07-03 The Fatih Sultan Mehmet Bridge in Istanbul, Turkey, is completed, providing the second… (slashyear)
+  [date+title] 1988-10-19 The British government imposes a broadcasting ban on television and radio interviews with…  <=  1988-10-19 Broadcasting ban against Sinn Féin and other paramilitary linked groups begins (slashyear)
+  [date+title] 1988-02-12 Cold War: The 1988 Black Sea bumping incident: The U.S. missile cruiser USS Yorktown…  <=  1988-02-12 The 1988 Black Sea bumping incident: Soviet frigate Bezzavetnyy intentionally rams USS… (slashyear)
+  [date+title] 1988-02-12 Cold War: The 1988 Black Sea bumping incident: The U.S. missile cruiser USS Yorktown…  <=  1988-02-12 American cruiser USS Yorktown and destroyer USS Caron enter Soviet territorial waters in… (slashyear)
+  [date+title] 1988-09-29 NASA launches STS-26, the first Space Shuttle mission since the Challenger disaster  <=  1988-09-29 STS-26: NASA resumes Space Shuttle flights, grounded after the Challenger disaster, with… (slashyear)
+  [date+title] 1988-11-02 The Morris worm, the first Internet-distributed computer worm to gain significant…  <=  1988-11-02 The Morris worm, the first computer worm distributed via the Internet, written by Robert… (slashyear)
+  [date+title] 1988-11-15 In the Soviet Union, the uncrewed Shuttle Buran makes its only space flight  <=  1988-11-15 In the Soviet Union, the uncrewed Shuttle Buran is launched by an Energia rocket on its… (slashyear)
+  [date+title] 1988-12-01 World AIDS Day is proclaimed worldwide by the UN member states  <=  1988-12-01 The first World AIDS Day is held (slashyear)
+  [date+title] 1988-12-20 War on drugs: The United Nations agrees upon and promulgates the United Nations…  <=  1988-12-20 The United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic… (slashyear)
+  [date+title] 1988-03-16 Iran–Contra affair: Lieutenant Colonel Oliver North and Vice Admiral John Poindexter are…  <=  1988-03-16 Iran–Contra affair: Lieutenant Colonel Oliver North and Vice Admiral John Poindexter are… (slashyear)
+  [date+title] 1988-10-12 Two officers of the Victoria Police are gunned down execution-style in the Walsh Street…  <=  1988-10-12 Walsh Street police shootings: Two Victoria Police officers are gunned down, execution… (slashyear)
+  [date+title] 1988-03-17 A Colombian Boeing 727 jetliner, Avianca Flight 410, crashes into a mountainside near the…  <=  1988-03-17 A Colombian Boeing 727 jetliner, Avianca Flight 410, crashes into the side of the… (slashyear)
+  [date+title] 1988-03-17 A Colombian Boeing 727 jetliner, Avianca Flight 410, crashes into a mountainside near the…  <=  1988-03-17 Avianca Flight 410 crashes in Cúcuta, killing all 143 people on board (slashyear)
+  [date+title] 1988-06-27 The Gare de Lyon rail accident in Paris, France, kills 56 people  <=  1988-06-27 The Gare de Lyon rail accident occurs in Paris, France as a commuter train headed inbound… (slashyear)
+  [date+title] 1988-07-03 United States Navy warship USS Vincennes shoots down Iran Air Flight 655 over the Persian…  <=  1988-07-03 Iran Air Flight 655 is shot down by a missile launched from the USS Vincennes, killing a… (slashyear)
+  [date+title] 1988-07-03 United States Navy warship USS Vincennes shoots down Iran Air Flight 655 over the Persian…  <=  1988-07-03 Iran Air Flight 655, a civilian airliner was shot down by the USS Vincennes over the… (slashyear)
+  [date+title] 1988-07-06 The Piper Alpha drilling platform in the North Sea is destroyed by explosions and fires.…  <=  1988-07-06 The Piper Alpha production platform in the North Sea is destroyed by explosions and… (slashyear)
+  [date+title] 1988-07-31 Thirty-two people are killed and 1,674 injured when a bridge at the Sultan Abdul Halim…  <=  1988-07-31 Sultan Abdul Halim ferry terminal bridge collapse in Butterworth, Penang killed 32 and… (slashyear)
+  [date+title] 1988-08-17 President of Pakistan Muhammad Zia-ul-Haq and U.S. Ambassador Arnold Raphel are killed in…  <=  1988-08-17 Pakistani President Muhammad Zia-ul-Haq and the U.S. ambassador to Pakistan, Arnold Lewis… (slashyear)
+  [date+title] 1988-12-12 The Clapham Junction rail crash kills thirty-five and injures hundreds after two…  <=  1988-12-12 The Clapham Junction rail crash in London kills 35 and injures 132 (slashyear)
+  [date+title] 1988-12-21 A bomb explodes on board Pan Am Flight 103 over Lockerbie, Dumfries and Galloway,…  <=  1988-12-21 Pan Am Flight 103 is blown up over Lockerbie, Scotland, killing a total of 270 people.… (slashyear)
+  [date+title] 1988-08-21 The 6.9 Mw Nepal earthquake shakes the Nepal–India border with a maximum Mercalli…  <=  1988-08-21 The Mw 6.9 Nepal earthquake shakes the Nepal–India border with a maximum Mercalli… (slashyear)
+  [date+title] 1988-09-12 Hurricane Gilbert devastates Jamaica  <=  1988-09-12 Hurricane Gilbert devastates Jamaica (slashyear)
+  [date+title] 1988-11-06 Lancang–Gengma earthquakes: At least 730 are killed after two powerful earthquakes rock…  <=  1988-11-06 The 1988 Lancang–Gengma earthquakes kills at least 938 people when it strikes the… (slashyear)
+  [date+title] 1988-12-07 The 6.8 Ms Armenian earthquake shakes the northern part of the country with a maximum MSK…  <=  1988-12-07 The 6.8 Ms Armenian earthquake leaves 25,000–50,000 dead and 31,000–130,000 injured (slashyear)
+  [date+title] 1988-03-25 The Candle demonstration in Bratislava is the first mass demonstration of the 1980s…  <=  1988-03-25 The Candle demonstration in Bratislava, Slovakia, is the first mass demonstration of the… (slashyear)
+  [date+title] 1988-01-05 Born: Nikola Kalinić  <=  1988-01-05 Born: Nikola Kalinić (slashyear)
+  [date+title] 1988-02-07 Born: Matthew Stafford  <=  1988-02-07 Born: Matthew Stafford (slashyear)
+  [date+title] 1988-02-20 Born: Rihanna  <=  1988-02-20 Born: Rihanna (slashyear)
+  [date+title] 1988-03-14 Born: Stephen Curry  <=  1988-03-14 Born: Stephen Curry (slashyear)
+  [date+title] 1988-05-05 Born: Adele  <=  1988-05-05 Born: Adele (slashyear)
+  [date+title] 1988-06-01 Born: Javier Hernández  <=  1988-06-01 Born: Javier Hernández (slashyear)
+  [date+title] 1988-06-02 Born: Sergio Agüero  <=  1988-06-02 Born: Sergio Agüero (slashyear)
+  [date+title] 1988-07-14 Born: Conor McGregor  <=  1988-07-14 Born: Conor McGregor (slashyear)
+  [date+title] 1988-08-12 Born: Tyson Fury  <=  1988-08-12 Born: Tyson Fury (slashyear)
+  [date+title] 1988-08-18 Born: G-Dragon  <=  1988-08-18 Born: G-Dragon (slashyear)
+  [date+title] 1988-08-21 Born: Robert Lewandowski  <=  1988-08-21 Born: Robert Lewandowski (slashyear)
+  [date+title] 1988-09-23 Born: Juan Martín del Potro  <=  1988-09-23 Born: Juan Martín del Potro (slashyear)
+  [date+title] 1988-09-29 Born: Kevin Durant  <=  1988-09-29 Born: Kevin Durant (slashyear)
+  [date+title] 1988-10-15 Born: Mesut Özil  <=  1988-10-15 Born: Mesut Özil (slashyear)
+  [date+title] 1988-11-29 Born: Russell Wilson  <=  1988-11-29 Born: Russell Wilson (slashyear)
+  [date+title] 1988-02-15 Died: Richard Feynman  <=  1988-02-15 Died: Richard Feynman (slashyear)
+  [date+title] 1988-03-31 Died: William McMahon  <=  1988-03-31 Died: Sir William McMahon (slashyear)
+  [date+title] 1988-05-08 Died: Robert A. Heinlein  <=  1988-05-08 Died: Robert A. Heinlein (slashyear)
+  [date+title] 1988-05-11 Died: Kim Philby  <=  1988-05-11 Died: Kim Philby (slashyear)
+  [date+title] 1988-08-12 Died: Jean-Michel Basquiat  <=  1988-08-12 Died: Jean-Michel Basquiat (slashyear)
+  [date+title] 1988-08-17 Died: Zia-ul-Haq  <=  1988-08-17 Died: Muhammad Zia-ul-Haq (slashyear)
+  [date+title] 1988-09-26 Died: Branko Zebec  <=  1988-09-26 Died: Branko Zebec (slashyear)
+  [date+title] 1988-10-15 Died: Kaikhosru Shapurji Sorabji  <=  1988-10-15 Died: Kaikhosru Shapurji Sorabji (slashyear)
+  [date+title] 1988-12-06 Died: Roy Orbison  <=  1988-12-06 Died: Roy Orbison (slashyear)
+  [date+title] 1989-02-03 After a stroke two weeks previously, South African President P. W. Botha resigns as…  <=  1989-02-03 After a stroke, State President of South Africa P. W. Botha resigns as Leader of the… (slashyear)
+  [date+title] 1989-03-07 Iran and the United Kingdom break diplomatic relations after a fight over Salman Rushdie…  <=  1989-03-07 Iran breaks off diplomatic relations with the United Kingdom over Salman Rushdie's The… (slashyear)
+  [date+title] 1989-06-04 Solidarity's victory in the 1989 Polish legislative election occurs, the first election…  <=  1989-06-04 1989 Polish legislative election: Solidarity's victory in the first round is the first of… (slashyear)
+  [date+title] 1989-08-23 Singing Revolution: Two million people from Estonia, Latvia and Lithuania stand on the…  <=  1989-08-23 Singing Revolution: Two million indigenous people of Estonia, Latvia and Lithuania join… (slashyear)
+  [date+title] 1989-10-01 Denmark introduces the world's first legal same-sex registered partnerships  <=  1989-10-01 Civil union between partners in a same-sex relationship becomes legal in Denmark under a… (slashyear)
+  [date+title] 1989-11-28 Cold War: Velvet Revolution: In the face of protests, the Communist Party of…  <=  1989-11-28 Cold War: Velvet Revolution (slashyear)
+  [date+title] 1989-12-10 Mongolian Revolution: At the country's first open pro-democracy public demonstration,…  <=  1989-12-10 Tsakhiagiin Elbegdorj announces the establishment of Mongolia's democratic movement, that… (slashyear)
+  [date+title] 1989-12-17 Fernando Collor de Mello defeats Luiz Inácio Lula da Silva in the second round of the…  <=  1989-12-17 Brazil holds the second round of its first free election in 29 years (slashyear)
+  [date+title] 1989-02-02 Soviet–Afghan War: The last Soviet armoured column leaves Kabul  <=  1989-02-02 Soviet–Afghan War: The last Soviet Union armoured column leaves Kabul, ending nine years… (slashyear)
+  [date+title] 1989-04-27 The April 27 demonstrations, student-led protests responding to the April 26 Editorial,…  <=  1989-04-27 A major demonstration occurs in Beijing as part of the 1989 Tiananmen Square protests (slashyear)
+  [date+title] 1989-06-05 The Tank Man halts the progress of a column of advancing tanks for over half an hour…  <=  1989-06-05 1989 Tiananmen Square protests: An unknown Chinese protester, "Tank Man", stands in front… (slashyear)
+  [date+title] 1989-07-06 The Tel Aviv–Jerusalem bus 405 suicide attack: Sixteen bus passengers are killed when a…  <=  1989-07-06 The Tel Aviv–Jerusalem bus 405 suicide attack, the first Palestinian suicide attack on… (slashyear)
+  [date+title] 1989-11-17 Cold War: Velvet Revolution begins: In Czechoslovakia, a student demonstration in Prague…  <=  1989-11-17 Cold War: Velvet Revolution (slashyear)
+  [date+title] 1989-11-20 Velvet Revolution: The number of protesters assembled in Prague, Czechoslovakia, swells…  <=  1989-11-20 Cold War: Velvet Revolution (slashyear)
+  [date+title] 1989-12-03 In a meeting off the coast of Malta, U.S. President George H. W. Bush and Soviet General…  <=  1989-12-03 Cold War: Malta Summit – Concluding a 2-day meeting off the coast of Malta, U.S.… (slashyear)
+  [date+title] 1989-12-20 The United States invasion of Panama deposes Manuel Noriega  <=  1989-12-20 The United States invasion of Panama ("Operation Just Cause") is launched in an attempt… (slashyear)
+  [date+title] 1989-12-22 Romanian Revolution: Communist President of Romania Nicolae Ceaușescu is overthrown by…  <=  1989-12-22 After a week of bloody demonstrations, Ion Iliescu takes over as President of Romania,… (slashyear)
+  [date+title] 1989-08-23 Singing Revolution: Two million people from Estonia, Latvia and Lithuania stand on the…  <=  1989-08-23 Two million indigenous people of Estonia, Latvia and Lithuania, then still occupied by… (slashyear)
+  [date+title] 1989-04-01 Margaret Thatcher's new local government tax, the Community Charge (commonly known as the…  <=  1989-04-01 Margaret Thatcher's new local government tax (the poll tax) is introduced in Scotland. It… (slashyear)
+  [date+title] 1989-12-29 The Nikkei 225 for the Tokyo Stock Exchange hits its all-time intra-day high of 38,957.44…  <=  1989-12-29 Nikkei 225 for Tokyo Stock Exchange hits its all-time intra-day high of 38,957.44 and… (slashyear)
+  [date+title] 1989-06-04 Ufa train disaster: A natural gas explosion near Ufa, Russia, kills 575 as two trains…  <=  1989-06-04 Ufa train disaster: A natural gas explosion near Ufa, Russia kills 575 as two trains… (slashyear)
+  [date+title] 1989-11-09 Cold War: Fall of the Berlin Wall: East Germany opens checkpoints in the Berlin Wall,…  <=  1989-11-09 Cold War and Fall of the Berlin Wall: East German official Günter Schabowski accidentally… (slashyear)
+  [date+title] 1989-12-22 German reunification: Berlin's Brandenburg Gate re-opens after nearly 30 years,…  <=  1989-12-22 The Brandenburg Gate in Berlin is reopened (slashyear)
+  [date+title] 1989-03-12 Tim Berners-Lee submits his proposal to CERN for an information management system, which…  <=  1989-03-12 Tim Berners-Lee produces the proposal document that will become the blueprint for the… (slashyear)
+  [date+title] 1989-08-08 Space Shuttle program: STS-28 Mission: Space Shuttle Columbia takes off on a secret…  <=  1989-08-08 STS-28: Space Shuttle Columbia takes off on a secret five-day military mission (slashyear)
+  [date+title] 1989-08-25 Voyager 2 spacecraft makes its closest approach to Neptune, the last planet in the Solar…  <=  1989-08-25 Voyager 2 makes its closest approach to Neptune and its largest moon Triton (slashyear)
+  [date+title] 1989-10-18 The Space Shuttle Atlantis launches on STS-34 to deploy the Jupiter-bound Galileo space…  <=  1989-10-18 NASA launches the uncrewed Galileo orbiter on a mission to study the planet Jupiter, via… (slashyear)
+  [date+title] 1989-05-20 The Chinese authorities declare martial law in the face of pro-democracy demonstrations,…  <=  1989-05-20 1989 Tiananmen Square protests: The Chinese government declares martial law in Beijing (slashyear)
+  [date+title] 1989-05-20 The Chinese authorities declare martial law in the face of pro-democracy demonstrations,…  <=  1989-05-20 Tiananmen Square protests of 1989: The Chinese government declares martial law in Beijing (slashyear)
+  [date+title] 1989-05-04 Iran–Contra affair: Former White House aide Oliver North is convicted of three crimes and…  <=  1989-05-04 Oliver North is convicted in the United States on charges related to the Iran–Contra… (slashyear)
+  [date+title] 1989-07-26 A federal grand jury indicts Cornell University student Robert T. Morris, Jr. for…  <=  1989-07-26 A federal grand jury indicts Cornell University student Robert Tappan Morris for… (slashyear)
+  [date+title] 1989-09-14 The Standard Gravure shooting where Joseph T. Wesbecker, a 47-year-old pressman, killed…  <=  1989-09-14 Standard Gravure shooting: Joseph T. Wesbecker, a pressman on disability for mental… (slashyear)
+  [date+title] 1989-12-06 The École Polytechnique massacre (or Montreal Massacre): Marc Lépine, an anti-feminist…  <=  1989-12-06 École Polytechnique massacre (or Montreal Massacre): Marc Lépine, an anti-feminist… (slashyear)
+  [date+title] 1989-12-25 Romanian Revolution: Deposed President of Romania Nicolae Ceaușescu and his wife, Elena,…  <=  1989-12-25 Trial and execution of Nicolae and Elena Ceaușescu: Deposed Romanian leader Nicolae… (slashyear)
+  [date+title] 1989-12-25 Romanian Revolution: Deposed President of Romania Nicolae Ceaușescu and his wife, Elena,…  <=  1989-12-25 Romanian leader Nicolae Ceaușescu and his wife are captured and executed in the Romanian… (slashyear)
+  [date+title] 1989-01-04 Second Gulf of Sidra incident: A pair of Libyan MiG-23 "Floggers" are shot down by a pair…  <=  1989-01-04 Gulf of Sidra incident (1989): Two Libyan MiG-23 "Floggers" are engaged and shot down by… (slashyear)
+  [date+title] 1989-02-14 Union Carbide agrees to pay $470 million to the Indian government for damages it caused…  <=  1989-02-14 Union Carbide agrees to pay $470,000,000 to the Indian government for damages in the 1984… (slashyear)
+  [date+title] 1989-03-24 In Prince William Sound in Alaska, the Exxon Valdez spills 240,000 barrels (38,000 m3) of…  <=  1989-03-24 Exxon Valdez oil spill: In Alaska's Prince William Sound, the Exxon Valdez spills 240,000… (slashyear)
+  [date+title] 1989-04-07 Soviet submarine Komsomolets sinks in the Barents Sea off the coast of Norway, killing 42…  <=  1989-04-07 The Soviet submarine K-278 Komsomolets sinks in the Barents Sea, killing 41 (slashyear)
+  [date+title] 1989-04-19 A gun turret explodes on the USS Iowa, killing 47 sailors  <=  1989-04-19 The USS Iowa turret explodes on the U.S. battleship Iowa, killing 47 crew members (slashyear)
+  [date+title] 1989-05-12 The San Bernardino train disaster kills four people, only to be followed a week later by…  <=  1989-05-12 25 – San Bernardino train disaster: Southern Pacific freight locomotive SP 7551 East… (slashyear)
+  [date+title] 1989-06-07 Surinam Airways Flight 764 crashes on approach to Paramaribo-Zanderij International…  <=  1989-06-07 Surinam Airways Flight 764 crashes in Paramaribo, Suriname, killing 176 (slashyear)
+  [date+title] 1989-07-19 United Airlines Flight 232 crashes in Sioux City, Iowa, killing 111  <=  1989-07-19 United Airlines Flight 232 (Douglas DC-10) crashes in Sioux City, Iowa, killing 112 (slashyear)
+  [date+title] 1989-08-07 U.S. Congressman Mickey Leland (D-TX) and 15 others die in a plane crash in Ethiopia  <=  1989-08-07 U.S. Representative Mickey Leland (D-TX) and fifteen others die in a plane crash in… (slashyear)
+  [date+title] 1989-08-20 The pleasure boat Marchioness sinks on the River Thames following a collision. Fifty-one…  <=  1989-08-20 Marchioness disaster: Fifty-one people die when a pleasure boat collides with a dredger… (slashyear)
+  [date+title] 1989-09-19 A bomb destroys UTA Flight 772 in mid-air above the Tùnùrù Desert, Niger, killing all 170…  <=  1989-09-19 UTA Flight 772 is blown up over Niger, killing all 170 passengers and crew on board.… (slashyear)
+  [date+title] 1989-10-23 An explosion at the Houston Chemical Complex in Pasadena, Texas, which registered a 3.5…  <=  1989-10-23 The Phillips disaster, a chemical plant explosion, in Pasadena, Texas, kills 23 and… (slashyear)
+  [date+title] 1989-10-26 China Airlines Flight 204 crashes after takeoff from Hualien Airport in Taiwan, killing…  <=  1989-10-26 The crash of China Airlines Flight 204 in Hualien County (slashyear)
+  [date+title] 1989-10-28 Aloha Island Air Flight 1712, a Twin Otter 300, crashed into terrain at night in Hawaii…  <=  1989-10-28 Aloha Island Air Flight 1712, a Twin Otter 300, crashed into mountainous terrain at night… (slashyear)
+  [date+title] 1989-11-27 Avianca Flight 203: A Boeing 727 explodes in mid-air over Colombia, killing all 107…  <=  1989-11-27 Colombian domestic passenger flight Avianca Flight 203 is bombed by the Medellín drug… (slashyear)
+  [date+title] 1989-10-17 The 6.9 Mw Loma Prieta earthquake shakes the San Francisco Bay Area and the Central…  <=  1989-10-17 The 6.9 Mw Loma Prieta earthquake shakes the San Francisco Bay Area and the Central Coast… (slashyear)
+  [date+title] 1989-12-28 A magnitude 5.6 earthquake hits Newcastle, New South Wales, Australia, killing 13 people  <=  1989-12-28 The Ml Newcastle earthquake affected New South Wales, Australia with a maximum Mercalli… (slashyear)
+  [date+title] 1989-02-14 Iranian leader Ruhollah Khomeini issues a fatwa encouraging Muslims to kill Salman…  <=  1989-02-14 The Satanic Verses controversy: Ayatollah Ruhollah Khomeini, Supreme Leader of Iran (d.… (slashyear)
+  [date+title] 1989-06-16 Revolutions of 1989: Imre Nagy, the former Hungarian prime minister, is reburied in…  <=  1989-06-16 A crowd of 250,000 gathers at Heroes Square in Budapest for the historic reburial of Imre… (slashyear)
+  [date+title] 1989-11-07 David Dinkins becomes the first African American to be elected Mayor of New York City  <=  1989-11-07 David Dinkins becomes the first African-American mayor of New York City (slashyear)
+  [date+title] 1989-11-10 Longtime Bulgarian leader Todor Zhivkov is removed from office and replaced by Petar…  <=  1989-11-10 After 45 years of Communist rule in Bulgaria, Bulgarian Communist Party leader Todor… (slashyear)
+  [date+title] 1989-11-13 Hans-Adam II, the present Prince of Liechtenstein, begins his reign on the death of his…  <=  1989-11-13 Hans-Adam II becomes Prince of Liechtenstein on the death of his father, Prince Franz… (slashyear)
+  [date+title] 1989-12-17 The Simpsons premieres on television with the episode "Simpsons Roasting on an Open Fire"  <=  1989-12-17 The first full-length episode of the animated series of The Simpsons, created by Matt… (slashyear)
+  [date+title] 1989-01-07 Died: Hirohito  <=  1989-01-07 Died: Hirohito (slashyear)
+  [date+title] 1989-01-24 Died: Ted Bundy  <=  1989-01-24 Died: Ted Bundy (slashyear)
+  [date+title] 1989-04-15 Died: Hu Yaobang  <=  1989-04-15 Died: Hu Yaobang (slashyear)
+  [date+title] 1989-06-03 Died: Ruhollah Khomeini  <=  1989-06-03 Died: Ayatollah Ruhollah Khomeini (slashyear)
+  [date+title] 1989-07-11 Died: Laurence Olivier  <=  1989-07-11 Died: Laurence Olivier (slashyear)
+  [date+title] 1989-09-28 Died: Ferdinand Marcos  <=  1989-09-28 Died: Ferdinand Marcos (slashyear)
+  [date+title] 1989-12-25 Died: Nicolae Ceaușescu  <=  1989-12-25 Died: Nicolae Ceaușescu (slashyear)
+  [date+title] 1990-03-11 Patricio Aylwin is sworn in as the first democratically elected President of Chile since…  <=  1990-03-11 Augusto Pinochet hands over power to the elected president Patricio Aylwin, marking the… (slashyear)
+  [date+title] 1990-04-25 Violeta Chamorro takes office as the President of Nicaragua, the first woman to hold the…  <=  1990-04-25 Violeta Chamorro is sworn in as President of Nicaragua, the first woman elected (February… (slashyear)
+  [date+title] 1990-05-04 Latvia declares independence from the Soviet Union  <=  1990-05-04 Singing Revolution: The Latvian SSR declares independence from the Soviet Union (slashyear)
+  [date+title] 1990-05-20 The first post-Communist presidential and parliamentary elections are held in Romania  <=  1990-05-20 Cold War: The first post-Communist presidential and parliamentary elections are held in… (slashyear)
+  [date+title] 1990-06-01 Cold War: George H. W. Bush and Mikhail Gorbachev sign a treaty to end chemical weapon…  <=  1990-06-01 Cold War: U.S. President George H. W. Bush and Soviet President Mikhail Gorbachev sign a… (slashyear)
+  [date+title] 1990-07-26 The Americans with Disabilities Act of 1990 is signed into law by President George H. W.…  <=  1990-07-26 U.S. President George H. W. Bush signs the Americans with Disabilities Act, designed to… (slashyear)
+  [date+title] 1990-01-03 United States invasion of Panama: Manuel Noriega, former leader of Panama, surrenders to…  <=  1990-01-03 United States invasion of Panama: General Manuel Noriega is deposed as leader of Panama… (slashyear)
+  [date+title] 1990-01-20 Protests in Azerbaijan, part of the Dissolution of the Soviet Union  <=  1990-01-20 Cold War: Black January – Soviet troops occupy Baku, Azerbaijan SSR, under the state of… (slashyear)
+  [date+title] 1990-05-13 The Dinamo–Red Star riot takes place at Maksimir Stadium in Zagreb, Croatia, between the…  <=  1990-05-13 Dinamo Zagreb-Red Star Belgrade riot occurred at Stadion Maksimir in Zagreb (slashyear)
+  [date+title] 1990-07-27 The Jamaat al Muslimeen attempt a coup d'état in Trinidad and Tobago  <=  1990-07-27 The parliament building and a government television house in Port of Spain, Trinidad and… (slashyear)
+  [date+title] 1990-07-27 The Jamaat al Muslimeen attempt a coup d'état in Trinidad and Tobago  <=  1990-07-27 1 August – Jamaat al Muslimeen coup attempt (slashyear)
+  [date+title] 1990-08-02 Iraqi invasion of Kuwait: Iraq invades Kuwait and temporarily establishes the Republic of…  <=  1990-08-02 Gulf War: Iraq invades Kuwait, eventually leading to the Gulf War (slashyear)
+  [date+title] 1990-08-02 Iraqi invasion of Kuwait: Iraq invades Kuwait and temporarily establishes the Republic of…  <=  1990-08-02 Iraq invaded Kuwait. See: Gulf War (slashyear)
+  [date+title] 1990-08-06 Gulf War: The United Nations Security Council orders a global trade embargo against Iraq…  <=  1990-08-06 Gulf War: With United Nations Security Council Resolution 661 the United Nations Security… (slashyear)
+  [date+title] 1990-10-08 First Intifada: Israeli police kill 17 Palestinians and wound over 100 near the Dome of…  <=  1990-10-08 Israeli–Palestinian conflict: In Jerusalem, Israeli police kill 17 Palestinians and wound… (slashyear)
+  [date+title] 1990-10-13 Syrian forces attack free areas of Lebanon, removing General Michel Aoun from the…  <=  1990-10-13 Lebanese Civil War: Syrian military forces invade and occupy Mount Lebanon, ousting… (slashyear)
+  [date+title] 1990-10-24 Italian prime minister Giulio Andreotti reveals to the Italian parliament the existence…  <=  1990-10-24 Italian Prime Minister Giulio Andreotti reveals the existence of Operation Gladio, a… (slashyear)
+  [date+title] 1990-12-11 Demonstrations by students and workers across Albania begin, which eventually trigger the…  <=  1990-12-11 Fall of communism in Albania: Ramiz Alia, leader of the People's Socialist Republic of… (slashyear)
+  [date+title] 1990-07-22 Greg LeMond, an American road racing cyclist, wins his third Tour de France after leading…  <=  1990 France's Christophe Lavainne wins the 1990 Tour de Luxembourg (slashyear)
+  [date+title] 1990-09-29 Construction of the Cathedral Church of Saint Peter and Saint Paul (better known as…  <=  1990-09-29 Washington National Cathedral is finished (slashyear)
+  [date+title] 1990-07-01 German reunification: East Germany accepts the Deutsche Mark as its currency, thus…  <=  1990-07-01 German reunification: East Germany and West Germany merge their economies, the West… (slashyear)
+  [date+title] 1990-03-27 The United States begins broadcasting anti-Castro propaganda to Cuba on TV Martí  <=  1990-03-27 The United States begins broadcasting Radio y Televisión Martí to Cuba (slashyear)
+  [date+title] 1990-12-01 Channel Tunnel sections started from the United Kingdom and France meet beneath the seabed  <=  1990-12-01 Channel Tunnel workers from the United Kingdom and France meet 40 metres beneath the… (slashyear)
+  [date+title] 1990-02-14 The Voyager 1 spacecraft takes the photograph of planet Earth that later becomes famous…  <=  1990-02-14 The Pale Blue Dot photograph of Earth is sent back from the Voyager 1 probe after… (slashyear)
+  [date+title] 1990-04-24 STS-31: The Hubble Space Telescope is launched from the Space Shuttle Discovery  <=  1990-04-24 STS-31: The Hubble Space Telescope is launched aboard Space Shuttle Discovery (slashyear)
+  [date+title] 1990-08-12 Sue, the largest and most complete Tyrannosaurus rex skeleton found to date, is…  <=  1990-08-12 "Sue", the best preserved Tyrannosaurus rex specimen ever found, is discovered near… (slashyear)
+  [date+title] 1990-11-02 British Satellite Broadcasting and Sky Television plc merge to form BSkyB as a result of…  <=  1990-11-02 British Satellite Broadcasting and Sky Television plc merge to form BSkyB as a result of… (slashyear)
+  [date+title] 1990-11-12 Tim Berners-Lee publishes a formal proposal for the World Wide Web  <=  1990-11-12 Tim Berners-Lee publishes a more formal proposal for the World Wide Web (slashyear)
+  [date+title] 1990-11-15 Space Shuttle Atlantis is launched on STS-38, a classified mission for the Department of…  <=  1990-11-15 STS-38: Space Shuttle Atlantis is launched on a classified U.S. military mission (slashyear)
+  [date+title] 1990-05-17 The General Assembly of the World Health Organization (WHO) eliminates homosexuality from…  <=  1990-05-17 The World Health Organization removes homosexuality from its list of diseases (slashyear)
+  [date+title] 1990-06-02 The Lower Ohio Valley tornado outbreak spawns 66 confirmed tornadoes in Illinois,…  <=  1990-06-02 The Lower Ohio Valley tornado outbreak spawns 88 confirmed tornadoes in Illinois,… (slashyear)
+  [date+title] 1990-02-11 Nelson Mandela is released from Victor Verster Prison outside Cape Town, South Africa…  <=  1990-02-11 Nelson Mandela is released from Victor Verster Prison, near Cape Town, South Africa,… (slashyear)
+  [date+title] 1990-03-01 Steve Jackson Games is raided by the United States Secret Service, prompting the later…  <=  1990-03-01 Steve Jackson Games is raided by the U.S. Secret Service, prompting the later formation… (slashyear)
+  [date+title] 1990-03-20 Ferdinand Marcos's widow, Imelda Marcos, goes on trial for bribery, embezzlement, and…  <=  1990-03-20 Ferdinand Marcos's widow, Imelda Marcos, goes on trial for bribery, embezzlement, and… (slashyear)
+  [date+title] 1990-04-07 John Poindexter is convicted for his role in the Iran–Contra affair. In 1991 the…  <=  1990-04-07 Iran–Contra affair: John Poindexter is found guilty of 5 charges for his part in the… (slashyear)
+  [date+title] 1990-11-05 Rabbi Meir Kahane, founder of the far-right Kach movement, is shot dead after a speech at…  <=  1990-11-05 Rabbi Meir Kahane, founder of the far-right Kach movement, is shot dead after a speech at… (slashyear)
+  [date+title] 1990-11-20 Andrei Chikatilo, one of the Soviet Union's most prolific serial killers, is arrested  <=  1990-11-20 Andrei Chikatilo, one of the Soviet Union's most prolific serial killers, is arrested in… (slashyear)
+  [date+title] 1990-01-25 Avianca Flight 052 crashes in Cove Neck, New York, killing 73  <=  1990-01-25 Avianca Flight 052 crashes into Cove Neck, New York after a miscommunication between the… (slashyear)
+  [date+title] 1990-01-25 Avianca Flight 052 crashes in Cove Neck, New York, killing 73  <=  1990-01-25 Avianca Flight 052: 73 people die after an Avianca plane flying from Medellín to New York… (slashyear)
+  [date+title] 1990-02-14 Ninety-two people are killed when Indian Airlines Flight 605 crashes in Bangalore, India  <=  1990-02-14 Indian Airlines Flight 605, an Airbus A320-231 registered as VT-EPN, crashes shortly… (slashyear)
+  [date+title] 1990-07-02 In the 1990 Mecca tunnel tragedy, 1,400 Muslim pilgrims are suffocated to death and…  <=  1990-07-02 1990 Mecca tunnel tragedy: A stampede in a pedestrian tunnel leading to Mecca kills 1,426 (slashyear)
+  [date+title] 1990-07-21 Taiwan's military police forces mainland Chinese illegal immigrants into sealed holds of…  <=  1990-07-21 22 – The Min Ping Yu No. 5540 incident occurs when the Taiwan Garrison Command forces 76… (slashyear)
+  [date+title] 1990-07-21 Taiwan's military police forces mainland Chinese illegal immigrants into sealed holds of…  <=  1990-07 21–22 July – The Min Ping Yu No. 5540 transports 76 mainland Chinese from Yilan County,… (slashyear)
+  [date+title] 1990-11-14 While on approach to Zurich Airport, Alitalia Flight 404 crashes into Stadlerberg…  <=  1990-11-14 Alitalia Flight 404 crashes on approach to Zurich Airport, killing all 46 occupants (slashyear)
+  [date+title] 1990-12-11 Several fatal collisions in the 1990 Interstate 75 fog disaster result in a total of 12…  <=  1990-12-11 A multi-vehicle traffic collision known as the 1990 Interstate 75 fog disaster occurs (slashyear)
+  [date+title] 1990-07-13 Lenin Peak disaster: a 6.4-magnitude earthquake in Afghanistan triggers an avalanche on…  <=  1990-07-13 The Lenin Peak disaster occurs when an earthquake triggers an avalanche in the Pamir… (slashyear)
+  [date+title] 1990-08-28 An F5 tornado strikes the Illinois cities of Plainfield and Joliet, killing 29 people  <=  1990-08-28 The Plainfield Tornado (F5 on the Fujita scale) strikes the towns of Plainfield, Crest… (slashyear)
+  [date+title] 1990-03-18 In the largest art theft in US history, 12 paintings, collectively worth around $500…  <=  1990-03-18 Twelve paintings and a Shang dynasty vase, collectively worth $100 to $300 million, are… (slashyear)
+  [date+title] 1990-06-19 The Communist Party of the Russian Soviet Federative Socialist Republic is founded in…  <=  1990-06-19 The Communist Party of the Russian Soviet Federative Socialist Republic holds its… (slashyear)
+  [date+title] 1990-07-08 West Germany win the FIFA World Cup final against defending champions Argentina, with…  <=  1990-07-08 1990 FIFA World Cup final (Association football): West Germany defeats Argentina 1–0 to… (slashyear)
+  [date+title] 1990-07-08 West Germany win the FIFA World Cup final against defending champions Argentina, with…  <=  1990-07-08 1990 FIFA World Cup Final (Association football): Argentina lose 1–0 to West Germany in… (slashyear)
+  [date+title] 1990-09-29 The Tampere Hall, the largest concert and congress center in the Nordic countries, is…  <=  1990-09-29 The Tampere Hall, the largest concert and congress center in the Nordic countries, was… (slashyear)
+  [date+title] 1990-11-07 Mary Robinson becomes the first woman to be elected President of the Republic of Ireland  <=  1990-11-07 Mary Robinson defeats odds-on favorite Brian Lenihan to become the first female President… (slashyear)
+  [date+title] 1990-04-15 Died: Greta Garbo  <=  1990-04-15 Died: Greta Garbo (slashyear)
+  [date+title] 1990-05-16 Died: Sammy Davis Jr.  <=  1990-05-16 Died: Sammy Davis Jr. (slashyear)
+  [date+title] 1990-05-16 Died: Jim Henson  <=  1990-05-16 Died: Jim Henson (slashyear)
+  [date+title] 1990-06-25 Died: Ronald Gene Simmons  <=  1990-06-25 Died: Ronald Gene Simmons (slashyear)
+  [date+title] 1990-07-30 Died: Ian Gow  <=  1990-07-30 Died: British politician and former Member of Parliament Ian Gow is assassinated by a Provisional Irish Republican Army car bomb outside his home in England. (slashyear)
+  [date+title] 1990-09-04 Died: Irene Dunne  <=  1990-09-04 Died: Irene Dunne (slashyear)
+  [date+title] 1990-10-14 Died: Leonard Bernstein  <=  1990-10-14 Died: Leonard Bernstein (slashyear)
+  [date+title] 1990-10-22 Died: Louis Althusser  <=  1990-10-22 Died: Louis Althusser (slashyear)
+  [date+title] 1990-11-23 Died: Roald Dahl  <=  1990-11-23 Died: Roald Dahl (slashyear)

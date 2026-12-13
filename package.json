@@ -1,0 +1,9 @@
+{
+  "name": "rewind-80s",
+  "private": true,
+  "description": "1980s time tunnel and its data",
+  "type": "module",
+  "scripts": {
+    "timeline": "node tools/timeline/build.mjs"
+  }
+}
