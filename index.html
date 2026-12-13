@@ -40,6 +40,15 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 .top{position:fixed;top:calc(18*var(--px));right:max(2.5vw,calc(16*var(--px)));display:flex;gap:calc(8*var(--px));align-items:flex-start;flex-wrap:wrap;justify-content:flex-end;width:min(calc(560*var(--px)),60vw)}
 .btn{min-height:calc(46*var(--px));min-width:calc(46*var(--px));padding:0 calc(16*var(--px));border:0;border-radius:0;background:var(--blue);color:var(--osd);font:calc(28*var(--px))/1 var(--vt);text-transform:uppercase;display:inline-flex;align-items:center;justify-content:center;gap:calc(10*var(--px))}
 .btn:hover{background:var(--osd);color:var(--bg)}
+.top{flex-direction:row-reverse;flex-wrap:nowrap;align-items:flex-start}
+.top{pointer-events:none}.top>*{pointer-events:auto}
+#menu{flex:none;padding:0;width:calc(46*var(--px))}#menu svg{width:calc(20*var(--px));height:calc(20*var(--px))}
+#menu[aria-expanded=true]{background:var(--osd);color:var(--bg)}
+#tools{display:flex;gap:calc(8*var(--px));flex-wrap:wrap;justify-content:flex-end;flex:1 1 auto;align-items:flex-start}#tools[hidden]{display:none}
+#about{position:fixed;top:calc(76*var(--px));right:max(2.5vw,calc(16*var(--px)));z-index:5;width:min(calc(400*var(--px)),90vw);padding:calc(18*var(--px)) calc(20*var(--px));background:var(--bg);border:calc(3*var(--px)) solid var(--osd);box-shadow:calc(6*var(--px)) calc(6*var(--px)) 0 #000;display:flex;flex-direction:column;gap:calc(12*var(--px));text-transform:uppercase;text-shadow:calc(2*var(--px)) calc(2*var(--px)) 0 #000}
+#about[hidden]{display:none}#about h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
+#about .how{margin:0;font:calc(20*var(--px))/1.25 var(--vt);color:var(--osd);opacity:.85}
+#aboutX{align-self:flex-start}
 #play{background:var(--osd);color:var(--bg)}
 #play::before{content:"";width:calc(14*var(--px));height:calc(16*var(--px));flex:none;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 16'%3E%3Cpath d='M1 0h4.5v16H1zM8.5 0H13v16H8.5z' fill='%230a0b1a'/%3E%3C/svg%3E")}
 #play[aria-pressed=false]::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 16'%3E%3Cpath d='M1 0l13 8-13 8z' fill='%230a0b1a'/%3E%3C/svg%3E")}
@@ -121,7 +130,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 /* wide screens: controls and footer end at the open panel's left edge, moving with it */
 @media(min-width:701px){
  .top,.foot{transition:right .3s}
- body.po .top{right:calc(var(--pw) + max(2.5vw,calc(16*var(--px))))}
+ body.po .top{right:calc(var(--pw) + max(2.5vw,calc(16*var(--px))))} body.po #about{right:calc(var(--pw) + max(2.5vw,calc(16*var(--px))))}
  body.po .foot{right:var(--pw)}
 }
 @media(max-width:700px){
@@ -141,16 +150,24 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 <div id="crt" aria-hidden="true"></div>
 <div id="load">Loading the decade…</div>
 <div class="hud">
- <div id="mode"></div>
- <div class="ttl"><h1>1980s time tunnel</h1> <span class="ver">rewind v5.4</span></div>
  <div id="when">1980</div>
- <p id="count"></p>
 </div>
 <div class="top">
- <button class="btn" id="play" aria-pressed="true">Pause</button>
+ <button class="btn" id="menu" aria-expanded="false" aria-controls="tools" aria-label="Controls and search" title="Controls and search"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="6.5" cy="6.5" r="5"/><path d="M10.5 10.5L15 15"/></svg></button>
+ <div id="tools" hidden>
+ <button class="btn" id="play" aria-pressed="false">Play</button>
  <button class="btn" id="speed" title="Travel speed">Speed 1x</button>
  <div class="find"><input id="q" type="search" placeholder="Search events" autocomplete="off" aria-label="Search events"><ul id="res"></ul></div>
+ <button class="btn" id="aboutB" aria-expanded="false" aria-controls="about">About</button>
+ </div>
 </div>
+<div id="about" hidden role="dialog" aria-labelledby="aboutH">
+ <div class="ttl"><h1 id="aboutH">1980s time tunnel</h1> <span class="ver">rewind v5.5</span></div>
+ <p id="count"></p>
+ <p class="how">Scroll or drag to travel through the decade, or press Play. Click a card to open its story. Arrow keys step from event to event; Esc closes.</p>
+ <button class="btn" id="aboutX">Close</button>
+</div>
+<div id="mode" hidden></div>
 <div id="tip">Scroll or drag to travel · click a card to open it</div>
 <div class="foot">
  <div id="chips" role="group" aria-label="Show categories"></div>
@@ -295,7 +312,7 @@ let EV=[],SRC={},CREDITS={},R,scene,cam,cardGeo,live=new Map(),gates=[],frames=[
 // video-feedback frames: D0 depth of the reference window, G depth ratio between frames, FLOW travel per frame, TILT/TWIST roll in degrees
 let EDGE,frameW=new Float32Array(17);const FR={D0:39.5,G:1.25,FLOW:40,TILT:8,TWIST:2.2,STROKE:2,FRINGE:3,GATE_MAX:235},NEAR=new THREE.Color("#0a0b1a"),FAR=new THREE.Color("#3038b0");
 const spiralRoll=(d,d0)=>THREE.MathUtils.degToRad(FR.TILT-FR.TWIST*Math.log(d/d0)/Math.log(FR.G));
-let day=START,target=START,playing=!reduce,sway={x:0,y:0,tx:0,ty:0},selFrame,shift={x:0,y:0};
+let day=START,target=START,playing=false,sway={x:0,y:0,tx:0,ty:0},selFrame,shift={x:0,y:0};
 
 function build(){
  R=new THREE.WebGLRenderer({canvas:$("gl"),antialias:true});
@@ -695,8 +712,13 @@ function bind(){
   else if(k==="ArrowLeft"){e.preventDefault();step(-1)}
   else if(k==="PageDown"){e.preventDefault();target=clampD(target+365)}
   else if(k==="PageUp"){e.preventDefault();target=clampD(target-365)}
-  else if(k==="Escape")closeP();
+  else if(k==="Escape"){if(!window.hudClose())closeP()}
  });
+ const tools=open=>{$("tools").hidden=!open;$("menu").setAttribute("aria-expanded",open);if(!open)about(false)};
+ const about=open=>{$("about").hidden=!open;$("aboutB").setAttribute("aria-expanded",open)};
+ $("menu").onclick=()=>{const o=$("tools").hidden;tools(o);if(o)$("q").focus({preventScroll:true})};
+ $("aboutB").onclick=()=>about($("about").hidden);$("aboutX").onclick=()=>{about(false);$("aboutB").focus()};
+ window.hudClose=()=>{if(!$("about").hidden){about(false);return true}if(!$("tools").hidden){tools(false);return true}return false};
  $("play").onclick=()=>{playing=!playing;if(playing&&target>=END-1)day=target=START;syncPlay()};
  const SP=[.5,1,2,4];
  const spl=()=>$("speed").textContent="Speed "+speed+"x";spl();
