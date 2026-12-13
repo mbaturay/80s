@@ -1,0 +1,90 @@
+1984-01-01|w|Brunei becomes independent|Brunei|Brunei becomes fully independent from Britain after nearly a century as a protectorate.
+1984-01-03|o|The FTSE 100 starts|FTSE 100 Index|The Financial Times and the Stock Exchange launch the FTSE 100 share index, starting at 1,000 points.
+1984-01-09|c|Sarah Tisdall jailed|Sarah Tisdall|Foreign Office clerk Sarah Tisdall is jailed for leaking papers about cruise missiles arriving at Greenham Common to The Guardian.
+1984-01-10|w|US and Vatican restore ties|Holy See–United States relations|The United States and the Holy See establish full diplomatic relations for the first time since 1867.
+1984-01-18|d|Mitsui Miike mine fire|Mitsui Miike Coal Mine|A fire in the Mitsui Miike coal mine in Japan kills 83 miners.
+1984-01-22|p|Super Bowl XVIII|Super Bowl XVIII|The Los Angeles Raiders crush the Washington Redskins 38-9 in Tampa.
+1984-02-03|t|First embryo transfer baby|John Buster|Doctors at Harbor–UCLA announce the birth of the first baby from an embryo transferred from one woman to another.
+1984-02-04|m|"Karma Chameleon" tops the US chart|Karma Chameleon|Culture Club's "Karma Chameleon" reaches No. 1 in the US.
+1984-02-08|p|Sarajevo Winter Olympics open|1984 Winter Olympics|The Winter Olympics open in Sarajevo, Yugoslavia, the first held in a socialist country.
+1984-02-14|p|Torvill and Dean's Bolero|Torvill and Dean|Jayne Torvill and Christopher Dean win ice dance gold with their Bolero routine, scoring a full set of perfect sixes for artistic impression.
+1984-02-16|p|Bill Johnson's downhill gold|Bill Johnson (skier)|Bill Johnson becomes the first American man to win Olympic gold in downhill skiing.
+1984-02-24|c|Los Angeles schoolyard shooting|49th Street Elementary School shooting|A gunman fires on a school playground in Los Angeles, killing a girl and a passer-by.
+1984-02-26|c|Christopher Wilder's spree|Christopher Wilder|Christopher Wilder, the "Beauty Queen Killer", begins a cross-country spree of abductions and murders.
+1984-02-26|w|US Marines leave Beirut|Multinational Force in Lebanon|The last US Marines pull out of Beirut, four months after the barracks bombing.
+1984-02-26|s|Spitting Image|Spitting Image|ITV launches Spitting Image, the satirical show starring latex puppets of politicians and celebrities.
+1984-03-02|s|This Is Spinal Tap|This Is Spinal Tap|Rob Reiner's mockumentary about a hapless British rock band opens. Its amp that goes "up to 11" passes into the language.
+1984-03-06|w|Miners' strike begins|UK miners' strike (1984–85)|British miners walk out over pit closures. The strike lasts a year and divides the country.
+1984-03-14|w|Gerry Adams shot|Gerry Adams|Loyalist gunmen fire into Sinn Féin leader Gerry Adams's car in Belfast. He is seriously wounded but survives.
+1984-03-16|w|William Buckley kidnapped|William Francis Buckley|Hezbollah kidnaps William Buckley, the CIA station chief in Beirut. He dies in captivity.
+1984-03-16|c|Gary Plauché shooting|Gary Plauché|Gary Plauché shoots the man who abducted his son, on camera at Baton Rouge airport.
+1984-03-22|c|McMartin preschool case|McMartin preschool trial|Seven teachers are charged with abusing children at the McMartin preschool. After years of trials, no one is convicted.
+1984-03-24|m|Lionel Richie's "Hello"|Hello (Lionel Richie song)|Lionel Richie's "Hello" goes to No. 1 in the UK and stays for six weeks.
+1984-03-27|s|Starlight Express opens|Starlight Express|Andrew Lloyd Webber's roller-skating musical Starlight Express opens in London.
+1984-04-03|t|First Indian in space|Rakesh Sharma|Rakesh Sharma flies to the Salyut 7 station on Soyuz T-11, the first Indian in space.
+1984-04-04|w|Reagan calls for a chemical weapons ban|Chemical Weapons Convention|Reagan calls for a worldwide ban on chemical weapons.
+1984-04-09|s|Terms of Endearment's Oscars|56th Academy Awards|Terms of Endearment wins five Oscars, including Best Picture.
+1984-04-12|w|Bus 300 affair|Bus 300 affair|Palestinian gunmen hijack an Israeli bus. Two captured hijackers are later killed by security agents, a cover-up that becomes a scandal.
+1984-04-13|w|India takes the Siachen Glacier|Operation Meghdoot|Indian troops seize the Siachen Glacier in Kashmir, starting the world's highest conflict.
+1984-04-15|s|Tommy Cooper dies on stage|Tommy Cooper|Comedian Tommy Cooper collapses with a heart attack on live TV. The audience at first thinks it is part of the act.
+1984-04-17|c|WPC Yvonne Fletcher killed|Murder of Yvonne Fletcher|A shot from the Libyan embassy in London kills police officer Yvonne Fletcher during a protest, leading to a siege.
+1984-04-20|w|Heathrow bomb|Heathrow Airport|A bomb goes off in the baggage hall of Heathrow's Terminal 2, injuring 22 people.
+1984-04-24|t|Big solar flare|Solar flare|The Sun produces one of the biggest X-class flares recorded up to that time.
+1984-05-08|o|Thames Barrier completed|Thames Barrier|The Queen opens the Thames Barrier, built to protect London from flooding.
+1984-05-08|p|Soviet Olympic boycott|1984 Summer Olympics boycott|The Soviet Union announces it will boycott the Los Angeles Olympics.
+1984-05-12|w|Mandela touches his wife|Nelson Mandela|Nelson Mandela is allowed his first contact visit with Winnie Mandela in 22 years.
+1984-05-19|p|Everton win the FA Cup|1984 FA Cup final|Everton beat Watford 2-0 at Wembley.
+1984-05-23|d|Abbeystead explosion|Abbeystead disaster|Methane explodes at a water works in Abbeystead, Lancashire, killing 16 people on a visit.
+1984-05-27|d|Tulsa Memorial Day flood|Tulsa|Up to 15 inches of rain in a few hours flood Tulsa, Oklahoma, killing 14.
+1984-05-30|p|Liverpool win the European Cup|1984 European Cup final|Liverpool beat Roma on penalties in Rome. Bruce Grobbelaar's wobbly legs unsettle the takers.
+1984-05-31|c|Mecklenburg death row escape|Mecklenburg Six|Six inmates escape from death row at Virginia's Mecklenburg prison, the biggest such escape in US history.
+1984-06-06|t|Tetris|Tetris|Alexey Pajitnov finishes the first version of Tetris on a Soviet Electronika 60 computer.
+1984-06-08|d|Barneveld tornado|1984 Barneveld tornado outbreak|An F5 tornado destroys much of Barneveld, Wisconsin, in the night, killing nine.
+1984-06-18|w|Battle of Orgreave|Battle of Orgreave|Thousands of police clash with striking miners at a coking plant in Orgreave, South Yorkshire.
+1984-06-20|o|GCSEs announced|General Certificate of Secondary Education|Britain announces O-levels and CSEs will be replaced by a single GCSE exam.
+1984-06-22|o|Virgin Atlantic's first flight|Virgin Atlantic|Richard Branson's Virgin Atlantic makes its first flight, from Gatwick to Newark.
+1984-06-30|m|Elton John live at Wembley|Elton John|Elton John's Wembley Stadium concert goes out live in full on BBC radio.
+1984-07-07|m|"When Doves Cry" hits No. 1|When Doves Cry|Prince's "When Doves Cry", a song with no bass line, starts five weeks at No. 1 and becomes the year's top single.
+1984-07-09|d|York Minster fire|York Minster|Lightning is blamed for a fire that destroys the roof of York Minster's south transept.
+1984-07-18|c|San Ysidro McDonald's massacre|San Ysidro McDonald's massacre|A gunman kills 21 people at a McDonald's in San Ysidro, California.
+1984-07-18|o|First woman to captain a 747|Beverley Burns|Beverley Burns becomes the first woman to captain a Boeing 747, for People Express.
+1984-07-19|d|Llŷn Peninsula earthquake|1984 Llŷn Peninsula earthquake|A magnitude 5.4 earthquake on the Llŷn Peninsula in Wales is Britain's largest onshore quake on record.
+1984-07-25|t|First woman to walk in space|Svetlana Savitskaya|Svetlana Savitskaya performs a spacewalk outside Salyut 7, the first woman to do so.
+1984-08-02|p|Jeff Blatnick's gold|Jeff Blatnick|Jeff Blatnick, back from Hodgkin's lymphoma, wins the first US Greco-Roman wrestling gold.
+1984-08-03|p|Mary Lou Retton's perfect 10|Mary Lou Retton|Mary Lou Retton scores a perfect 10 on vault to win the all-around gold, the first for an American woman.
+1984-08-03|w|Madras airport bomb|Meenambakkam bomb blast|A bomb meant for an Air Lanka flight explodes at Madras airport, killing about 30 people.
+1984-08-08|p|Nawal El Moutawakel's gold|Nawal El Moutawakel|Morocco's Nawal El Moutawakel wins the first women's Olympic 400 m hurdles, the first gold for a woman from a Muslim-majority country.
+1984-08-10|p|Budd and Decker collide|Mary Decker|Mary Decker falls after tangling with Zola Budd in the Olympic 3,000 m final, one of the Games' most famous moments.
+1984-08-16|c|DeLorean acquitted|John DeLorean|John DeLorean is cleared of cocaine trafficking after his lawyers argue he was entrapped by the FBI.
+1984-08-25|o|Truman Capote dies|Truman Capote|Truman Capote, author of Breakfast at Tiffany's and In Cold Blood, dies at 59.
+1984-08-27|t|Teacher in Space|Teacher in Space Project|Reagan announces that a schoolteacher will be the first ordinary citizen in space. Christa McAuliffe is later chosen.
+1984-08-30|t|Discovery's first flight|STS-41-D|Space Shuttle Discovery makes its first flight.
+1984-09-02|c|Milperra massacre|Milperra massacre|A shootout between rival bikie gangs in Milperra, Sydney, kills seven people.
+1984-09-10|t|DNA fingerprinting|Alec Jeffreys|Alec Jeffreys discovers DNA fingerprinting in his Leicester lab, changing forensic science.
+1984-09-15|w|Prince Harry born|Prince Harry, Duke of Sussex|Diana gives birth to her second son, Prince Henry, known as Harry.
+1984-09-18|t|First solo balloon crossing of the Atlantic|Joseph Kittinger|Joe Kittinger completes the first solo transatlantic balloon flight, landing in Italy.
+1984-09-20|w|US embassy annex bombing in Beirut|1984 United States embassy annex bombing|A Hezbollah suicide bomber hits the US embassy annex in East Beirut, killing 24 people.
+1984-09-23|s|Threads|Threads (1984 film)|The BBC airs Threads, a bleak film of nuclear war's effect on Sheffield.
+1984-09-24|s|Happy Days ends|Happy Days|Happy Days airs its final episode after 11 seasons.
+1984-10-03|p|Australians climb Everest|Tim Macartney-Snape|Tim Macartney-Snape and Greg Mortimer become the first Australians to reach Everest's summit, without bottled oxygen.
+1984-10-09|s|Thomas the Tank Engine|Thomas & Friends|Thomas the Tank Engine & Friends, narrated by Ringo Starr, begins on British TV.
+1984-10-11|t|First American woman to walk in space|Kathryn D. Sullivan|Kathryn Sullivan becomes the first American woman to make a spacewalk.
+1984-10-12|w|Brighton hotel bombing|Brighton hotel bombing|An IRA bomb at the Grand Hotel in Brighton kills five people. Margaret Thatcher narrowly escapes.
+1984-10-13|m|"I Just Called to Say I Love You"|I Just Called to Say I Love You|Stevie Wonder's "I Just Called to Say I Love You" reaches No. 1 in the US.
+1984-10-16|w|Tutu wins the Nobel Peace Prize|Desmond Tutu|Bishop Desmond Tutu wins the Nobel Peace Prize for his campaign against apartheid.
+1984-10-23|w|BBC report on Ethiopia's famine|1983–1985 famine in Ethiopia|Michael Buerk's report on famine in Ethiopia shocks Britain and inspires Band Aid.
+1984-10-31|w|Indira Gandhi assassinated|Assassination of Indira Gandhi|Indira Gandhi is shot dead by two of her Sikh bodyguards in New Delhi.
+1984-11-01|w|Anti-Sikh riots|1984 anti-Sikh riots|Mobs kill thousands of Sikhs in Delhi and elsewhere in India after Gandhi's assassination.
+1984-11-02|c|Velma Barfield executed|Velma Barfield|Velma Barfield becomes the first woman executed in the US since 1976.
+1984-11-08|t|First mother in space|Anna Lee Fisher|Anna Fisher flies on Discovery, the first mother in space.
+1984-11-12|m|"We All Stand Together"|We All Stand Together|Paul McCartney releases "We All Stand Together", the frog chorus song from Rupert and the Frog Song.
+1984-11-19|d|San Juanico disaster|San Juanico disaster|Explosions at a gas storage plant in San Juan Ixhuatepec near Mexico City kill hundreds of people.
+1984-11-23|d|Oxford Circus fire|Oxford Circus tube station|A fire at Oxford Circus tube station traps passengers on trains underground. Everyone is rescued.
+1984-11-30|c|Taxi driver killed in the miners' strike|Death of David Wilkie|Striking miners drop a concrete block onto a taxi carrying a working miner in South Wales, killing the driver, David Wilkie.
+1984-12-01|t|NASA crashes a jet on purpose|Controlled Impact Demonstration|NASA and the FAA crash a remote-controlled Boeing 720 to test a fuel meant to stop fires.
+1984-12-05|s|Beverly Hills Cop|Beverly Hills Cop|Eddie Murphy's Beverly Hills Cop opens and becomes the top film of the year in the US.
+1984-12-08|c|Robert Mathews killed|Robert Jay Mathews|Neo-Nazi Robert Mathews, leader of The Order, dies in a shootout with the FBI on Whidbey Island.
+1984-12-10|t|Planet claim that fizzled|Van Biesbroeck's star|Astronomers announce a possible planet around Van Biesbroeck's star. It is never confirmed.
+1984-12-19|w|Hong Kong deal signed|Sino-British Joint Declaration|Thatcher and Zhao Ziyang sign the agreement to hand Hong Kong back to China in 1997.
+1984-12-22|m|"Like a Virgin" hits No. 1|Like a Virgin (song)|Madonna's "Like a Virgin" starts six weeks at No. 1 in the US.
+1984-12-22|c|Bernhard Goetz subway shooting|1984 New York City Subway shooting|Bernhard Goetz shoots four young men he says were mugging him on a New York subway train.
