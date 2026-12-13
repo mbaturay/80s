@@ -58,3 +58,10 @@ How it was built: tools/enrich/ (media.tsv, texts.txt, apply.py). apply.py has a
 
 Version naming (Murat): 0.01, 0.02, 0.03 ... continue the first tunnel idea; 0.2, 0.21, 0.22 ... continue the night-drive design.
 Each kept version gets its own artifact and a frozen copy in versions/.
+
+## Rewind v5.2 (2026-12-13)
+The panel opens with the event's video at the top (its YouTube thumbnail and a Play button) instead of the still; several
+videos get tabs. Thumbnails: tools/fetch_posters.py -> images/yt/<id>.jpg (media[].poster). Locally the video plays in the
+panel; on claude.ai artifacts (iframes blocked, max 512 files) Play opens YouTube, pictures are renamed i/<n>.jpg and
+posters are packed into 4 sprite sheets s/<n>.jpg (media[].sprite = {src,i,cols,rows}).
+Online: https://claude.ai/artifact/8cLXLRXY5S5NaZ9nZUPvBn

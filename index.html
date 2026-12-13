@@ -597,7 +597,9 @@ function pickMedia(e,vs,i){
   b=document.createElement("a");b.href="https://www.youtube.com/watch?v="+v.id;b.target="_blank";b.rel="noopener";
   b.innerHTML=`<span>\u25B6 ${verb} on YouTube \u2197</span>`;
  }
- b.id="vplay";b.style.backgroundImage=`url("${encodeURI(poster)}")`;b.setAttribute("aria-label",`${verb}: ${v.title||e.title}`);
+ b.id="vplay";b.style.backgroundImage=`url("${encodeURI(v.sprite?v.sprite.src:poster)}")`;
+ // sprite: many posters packed into one sheet (hosts that cap the number of files)
+ if(v.sprite){const S=v.sprite,c=S.i%S.cols,r=Math.floor(S.i/S.cols);b.style.backgroundSize=`${S.cols*100}% ${S.rows*100}%`;b.style.backgroundPosition=`${c/(S.cols-1)*100}% ${r/(S.rows-1)*100}%`}b.setAttribute("aria-label",`${verb}: ${v.title||e.title}`);
  box.appendChild(b);
 }
 function tapeNo(){if(!sel)return;const vis=EV.filter(shown);$("idx").textContent=`Tape ${vis.indexOf(sel)+1} of ${vis.length}`}
