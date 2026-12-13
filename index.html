@@ -99,7 +99,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 #more:hover{color:var(--ink)}
 #vid{position:relative;width:100%;aspect-ratio:16/9;border-radius:calc(10*var(--px));overflow:hidden;background:#111}
 #vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-#vplay{position:absolute;inset:0;width:100%;display:flex;align-items:center;justify-content:center;gap:calc(10*var(--px));border:0;background:#111 center/cover no-repeat;color:#fff;font:700 calc(15*var(--px))/1.2 var(--type);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+#vplay{position:absolute;inset:0;width:100%;display:flex;text-decoration:none;align-items:center;justify-content:center;gap:calc(10*var(--px));border:0;background:#111 center/cover no-repeat;color:#fff;font:700 calc(15*var(--px))/1.2 var(--type);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
 #vplay span{padding:calc(10*var(--px)) calc(16*var(--px));background:rgba(0,0,0,.72);border:calc(2*var(--px)) solid #fff;border-radius:calc(6*var(--px))}
 #vplay:hover span{background:var(--pink,#e0457b)}
 .nav{display:flex;gap:calc(10*var(--px));margin-top:auto}
@@ -566,9 +566,17 @@ function open(e,fly=true){
  try{history.replaceState(null,"","#"+e.id)}catch(_){}
 }
 /* YouTube: a poster with a play button; the player loads only when asked, and stops when the panel closes or changes */
+// hosts that forbid other sites in frames (claude.ai artifacts) set data-noembed on <html>: there the button opens YouTube instead
+const EMBED=!document.documentElement.hasAttribute("data-noembed");
 function showMedia(e){
  const v=(e.media||[]).find(m=>m.type==="youtube"&&/^[\w-]{11}$/.test(m.id||"")),box=$("vid");box.innerHTML="";$("media").hidden=!v;if(!v)return;
  $("vcap").textContent=v.kind==="music"?"Listen":"Watch";
+ if(!EMBED){
+  const a=document.createElement("a");a.id="vplay";a.href="https://www.youtube.com/watch?v="+v.id;a.target="_blank";a.rel="noopener";
+  if(e.image&&!/^https?:/.test(e.image))a.style.backgroundImage=`url("${encodeURI(e.image)}")`;
+  a.innerHTML=`<span>\u25B6 ${v.kind==="music"?"Listen":"Watch"} on YouTube \u2197</span>`;a.setAttribute("aria-label",`Open on YouTube: ${v.title||e.title}`);
+  box.appendChild(a);return;
+ }
  const b=document.createElement("button");b.id="vplay";b.style.backgroundImage=`url(https://i.ytimg.com/vi/${v.id}/hqdefault.jpg)`;
  b.innerHTML=`<span>\u25B6 Play ${v.kind==="music"?"the song":"the clip"}</span>`;b.setAttribute("aria-label",`Play on YouTube: ${v.title||e.title}`);
  b.onclick=()=>{playing=false;syncPlay();box.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0" title="${esc(v.title||e.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`};

@@ -2,3 +2,6 @@
 _base.html
 _*.html
 tools/enrich/parts/
+dist/
+dist.tar
+__pycache__/
