@@ -73,3 +73,5 @@ selected card again. Several videos get tabs on the screen. The card is WebGL, s
 the card's projected rectangle (cardRect) and animated to tvTarget().
 Older versions stay playable on the site under versions/<n>/ (they share data/ and images/ through <base href="../../">):
 https://mbaturay.github.io/80s/versions/v5.4/
+Murat (Dec 13) went back to v5.4 (video inside the article, full-screen button) as the line to continue from. v6.0 is
+kept on branch rewind-v6 / tag rewind-v6.0 and on the site at https://mbaturay.github.io/80s/versions/v6.0/

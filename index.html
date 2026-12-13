@@ -105,17 +105,6 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 #vplay span.pl::after{content:"";position:absolute;left:54%;top:50%;transform:translate(-50%,-50%);border-style:solid;border-width:calc(14*var(--px)) 0 calc(14*var(--px)) calc(24*var(--px));border-color:transparent transparent transparent #fff}
 #vfs{position:absolute;left:calc(10*var(--px));bottom:calc(10*var(--px));z-index:2;width:calc(44*var(--px));height:calc(44*var(--px));padding:calc(9*var(--px));border:0;border-radius:calc(8*var(--px));background:rgba(0,0,0,.6);cursor:pointer}
 #vfs svg{display:block;width:100%;height:100%}#vfs:hover{background:var(--pink,#e0457b)}
-#tv{position:fixed;z-index:5;background:#000;border:calc(4*var(--px)) solid var(--yellow);border-radius:calc(12*var(--px));box-shadow:0 0 0 calc(3*var(--px)) #000,0 calc(18*var(--px)) calc(60*var(--px)) rgba(0,0,0,.7);overflow:hidden;opacity:1}
-#tv.anim{transition:left .55s cubic-bezier(.2,.8,.2,1),top .55s cubic-bezier(.2,.8,.2,1),width .55s cubic-bezier(.2,.8,.2,1),height .55s cubic-bezier(.2,.8,.2,1),opacity .55s}
-#tvCard{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s;z-index:3;pointer-events:none}
-#tvScreen{position:absolute;inset:0}#tvScreen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-#tv .tvb{position:absolute;z-index:4;width:calc(44*var(--px));height:calc(44*var(--px));padding:calc(9*var(--px));border:0;border-radius:calc(8*var(--px));background:rgba(0,0,0,.65);color:#fff;cursor:pointer}
-#tv .tvb svg{display:block;width:100%;height:100%}#tv .tvb:hover{background:var(--pink,#e0457b)}
-#tvClose{top:calc(10*var(--px));right:calc(10*var(--px))}#tvFs{bottom:calc(10*var(--px));left:calc(10*var(--px))}
-#tvTabs{position:absolute;z-index:4;left:calc(64*var(--px));right:calc(64*var(--px));bottom:calc(12*var(--px));display:flex;justify-content:center;flex-wrap:wrap;gap:calc(8*var(--px))}
-#tvTabs button{min-height:calc(36*var(--px));padding:calc(4*var(--px)) calc(12*var(--px));border:calc(2*var(--px)) solid #fff;border-radius:calc(6*var(--px));background:rgba(0,0,0,.65);color:#fff;font:700 calc(13*var(--px))/1.2 var(--type);cursor:pointer}
-#tvTabs button[aria-selected=true]{background:#fff;color:#000}
-#tv:not(.live) .tvb,#tv:not(.live) #tvTabs{opacity:0;pointer-events:none}
 #vplay:hover span.pl{background:var(--pink,#e0457b)}
 #screen{display:flex;flex-direction:column;gap:calc(8*var(--px))}
 #vid{border-radius:calc(14*var(--px))}
@@ -153,7 +142,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 <div id="load">Loading the decade…</div>
 <div class="hud">
  <div id="mode"></div>
- <div class="ttl"><h1>1980s time tunnel</h1> <span class="ver">rewind v6.0</span></div>
+ <div class="ttl"><h1>1980s time tunnel</h1> <span class="ver">rewind v5.4</span></div>
  <div id="when">1980</div>
  <p id="count"></p>
 </div>
@@ -166,13 +155,6 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 <div class="foot">
  <div id="chips" role="group" aria-label="Show categories"></div>
  <div id="scrub" role="slider" tabindex="0" aria-label="Position in the decade" aria-valuemin="1980" aria-valuemax="1989"><div id="head"></div></div>
-</div>
-<div id="tv" hidden role="dialog" aria-label="Video player">
- <img id="tvCard" alt="">
- <div id="tvScreen"></div>
- <button class="tvb" id="tvClose" type="button" aria-label="Close video" title="Close (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="#fff" stroke-width="2.6"/></svg></button>
- <button class="tvb" id="tvFs" type="button" aria-label="Full screen" title="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6" fill="none" stroke="#fff" stroke-width="2.5"/></svg></button>
- <div id="tvTabs" role="tablist" aria-label="Videos for this event"></div>
 </div>
 <aside class="side" id="panel" aria-label="Event details">
  <div class="lab">
@@ -576,7 +558,6 @@ function chips(){
 
 /* ---------- panels ---------- */
 function open(e,fly=true){
- if(tv&&tv.e!==e)closeTV(true);
  sel=e;playing=false;syncPlay();
  if(fly)flyTo(e);
  const c=document.createElement("canvas");c.width=800;c.height=472;freezeFrame(c.getContext("2d"),e,800,472);$("pic").src=c.toDataURL("image/jpeg",.9);
@@ -614,7 +595,12 @@ function pickMedia(e,vs,i){
  let b;
  if(EMBED){
   b=document.createElement("button");b.type="button";b.innerHTML=`<span class="pl" aria-hidden="true"></span>`;
-  b.onclick=()=>openTV(e,i);
+  b.onclick=()=>{playing=false;syncPlay();box.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&controls=0&rel=0&iv_load_policy=3&playsinline=1&disablekb=1&cc_load_policy=0" title="${esc(v.title||e.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+   // YouTube's own full-screen button lives in the control bar we hide, so the page adds one
+   const fs=document.createElement("button");fs.type="button";fs.id="vfs";fs.setAttribute("aria-label","Full screen");fs.title="Full screen";
+   fs.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6" fill="none" stroke="#fff" stroke-width="2.5"/></svg>`;
+   fs.onclick=()=>{const f=box.querySelector("iframe");if(!f)return;(f.requestFullscreen||f.webkitRequestFullscreen||(()=>{})).call(f)};
+   box.appendChild(fs)};
  }else{
   b=document.createElement("a");b.href="https://www.youtube.com/watch?v="+v.id;b.target="_blank";b.rel="noopener";
   b.innerHTML=`<span class="pl" aria-hidden="true"></span>`;
@@ -624,62 +610,8 @@ function pickMedia(e,vs,i){
  if(v.sprite){const S=v.sprite,c=S.i%S.cols,r=Math.floor(S.i/S.cols);b.style.backgroundSize=`${S.cols*100}% ${S.rows*100}%`;b.style.backgroundPosition=`${c/(S.cols-1)*100}% ${r/(S.rows-1)*100}%`}b.setAttribute("aria-label",`${verb}: ${v.title||e.title}`);
  box.appendChild(b);
 }
-/* ---------- the card grows into a video screen ----------
-   The card is WebGL, so the player is a DOM box laid exactly over the card's on-screen rectangle, which then grows
-   to about half the view (left of the panel); closing shrinks it back into the card. */
-let tv=null;
-const tvSrc=v=>`https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&controls=0&rel=0&iv_load_policy=3&playsinline=1&disablekb=1&cc_load_policy=0`;
-function cardRect(e){
- const m=live.get(e);if(!m||!m.visible)return null;
- m.updateMatrixWorld();cardGeo.computeBoundingBox();const b=cardGeo.boundingBox,r=$("gl").getBoundingClientRect();
- let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
- for(const x of [b.min.x,b.max.x])for(const y of [b.min.y,b.max.y]){const v=new THREE.Vector3(x,y,0).applyMatrix4(m.matrixWorld).project(cam);
-  if(v.z>1)return null;const sx=r.left+(v.x+1)/2*r.width,sy=r.top+(1-v.y)/2*r.height;x0=Math.min(x0,sx);x1=Math.max(x1,sx);y0=Math.min(y0,sy);y1=Math.max(y1,sy)}
- return {l:x0,t:y0,w:x1-x0,h:y1-y0};
-}
-function tvTarget(){
- const wide=innerWidth>700,pn=$("panel"),po=pn.classList.contains("open");
- const aw=innerWidth-(po&&wide?pn.offsetWidth:0),ah=innerHeight-(po&&!wide?pn.offsetHeight:0);
- const w=Math.min(aw*.86,ah*.8*16/9,1280),h=w*9/16;
- return {l:(aw-w)/2,t:(ah-h)/2,w,h};
-}
-function place(el,r){el.style.left=r.l+"px";el.style.top=r.t+"px";el.style.width=r.w+"px";el.style.height=r.h+"px"}
-function openTV(e,i){
- const vs=(e.media||[]).filter(m=>m.type==="youtube"&&/^[\w-]{11}$/.test(m.id||""));if(!vs.length)return;
- if(tv&&tv.e===e){tvPick(i);return}
- if(tv)closeTV(true);
- playing=false;syncPlay();
- const el=$("tv"),m=live.get(e);
- tv={e,vs,i,m};
- $("tvCard").src=m?m.material.map.image.toDataURL("image/jpeg",.85):"";$("tvCard").style.opacity=m?1:0;
- $("tvScreen").innerHTML="";el.classList.remove("live","anim");el.style.opacity=1;
- const from=cardRect(e)||(()=>{const t=tvTarget();return {l:t.l+t.w*.35,t:t.t+t.h*.35,w:t.w*.3,h:t.h*.3}})();
- place(el,from);el.hidden=false;if(m)m.visible=false;
- const tabs=$("tvTabs");tabs.innerHTML="";tabs.hidden=vs.length<2;
- vs.forEach((v,j)=>{const b=document.createElement("button");b.type="button";b.setAttribute("role","tab");b.textContent=v.title||("Video "+(j+1));b.onclick=()=>tvPick(j);tabs.appendChild(b)});
- void el.offsetWidth;el.classList.add("anim");place(el,tvTarget());
- const go=tv;setTimeout(()=>{if(tv!==go)return;el.classList.add("live");$("tvCard").style.opacity=0;tvPick(i)},reduce?0:560);
- $("tvClose").focus({preventScroll:true});
-}
-function tvPick(i){
- if(!tv)return;tv.i=i;const v=tv.vs[i];
- [...$("tvTabs").children].forEach((b,j)=>b.setAttribute("aria-selected",j===i));
- [...$("vtabs").children].forEach((b,j)=>b.setAttribute("aria-selected",j===i));
- $("tvScreen").innerHTML=`<iframe src="${tvSrc(v)}" title="${esc(v.title||tv.e.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
-}
-function closeTV(now){
- if(!tv)return;const t=tv,el=$("tv");tv=null;
- $("tvScreen").innerHTML="";el.classList.remove("live");$("tvCard").style.opacity=1;
- const to=!now&&cardRect(t.e)||null;
- const done=()=>{if(tv)return;el.hidden=true;el.classList.remove("anim");if(t.m&&live.get(t.e)===t.m)t.m.visible=true};
- if(now||reduce){done();return}
- if(t.m)t.m.visible=true;const r=cardRect(t.e);if(t.m)t.m.visible=false;
- if(r)place(el,r);else{el.style.opacity=0}
- setTimeout(done,560);
-}
-addEventListener("resize",()=>{if(tv&&$("tv").classList.contains("live")){$("tv").classList.remove("anim");place($("tv"),tvTarget())}});
 function tapeNo(){if(!sel)return;const vis=EV.filter(shown);$("idx").textContent=`Tape ${vis.indexOf(sel)+1} of ${vis.length}`}
-function closeP(){closeTV(true);$("vid").innerHTML="";$("panel").classList.remove("open");document.body.classList.remove("po");sel=null;try{history.replaceState(null,"",location.pathname+location.search)}catch(_){}}
+function closeP(){$("vid").innerHTML="";$("panel").classList.remove("open");document.body.classList.remove("po");sel=null;try{history.replaceState(null,"",location.pathname+location.search)}catch(_){}}
 function step(dir){const vis=EV.filter(shown);if(!vis.length)return;let i=sel?vis.indexOf(sel):-1;
  if(i<0){i=dir>0?vis.findIndex(e=>e.day>day+31):vis.findLastIndex(e=>e.day<day+29);if(i<0)i=dir>0?vis.length-1:0}else i=Math.max(0,Math.min(vis.length-1,i+dir));
  open(vis[i])}
@@ -732,7 +664,7 @@ function frame(now){
  live.forEach((m,e)=>{const s=e===sel?1.1:e===hover?1.06:1;m.scale.setScalar(m.scale.x+(s-m.scale.x)*Math.min(1,dt*10));
   m.lookAt(0,0,m.position.z+50);{const d=cz-m.position.z;if(d>1)m.rotateZ(Math.max(-12*Math.PI/180,Math.min(8*Math.PI/180,spiralRoll(d,22.2))))}
   e.dim=(e.dim??1)+((sel&&e!==sel?.55:1)-(e.dim??1))*Math.min(1,dt*6);m.material.opacity=e.alpha;m.material.color.setScalar(e.dim);/* dim by darkening, so walls never show through */m.renderOrder=e===sel?3:0});
- const sm=sel&&live.get(sel);selFrame.visible=!!sm&&!tv;
+ const sm=sel&&live.get(sel);selFrame.visible=!!sm;
  if(sm){selFrame.position.copy(sm.position);selFrame.quaternion.copy(sm.quaternion);selFrame.translateZ(.02);selFrame.scale.setScalar(sm.scale.x*(reduce?1:1+.035*Math.sin(now/180)));selFrame.material.opacity=reduce?1:.75+.25*Math.sin(now/180)}
  hud();
  if(tipT<8){tipT+=dt;if(tipT>=8)$("tip").style.opacity=0}
@@ -740,8 +672,6 @@ function frame(now){
 }
 
 function bind(){
- $("tvClose").onclick=()=>closeTV();
- $("tvFs").onclick=()=>{const f=$("tvScreen").querySelector("iframe");if(f)(f.requestFullscreen||f.webkitRequestFullscreen||(()=>{})).call(f)};
  const gl=$("gl");let down=null,moved=0;
  gl.addEventListener("pointerdown",e=>{down={x:e.clientX,y:e.clientY};moved=0;gl.setPointerCapture(e.pointerId)});
  gl.addEventListener("pointermove",e=>{
@@ -750,7 +680,7 @@ function bind(){
  });
  gl.addEventListener("pointerup",e=>{
   if(down&&moved<8){ptr.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);ray.setFromCamera(ptr,cam);
-   const hit=ray.intersectObjects([...live.values()])[0];if(hit){const he=hit.object.userData.e;if(he===sel&&EMBED&&(he.media||[]).length)openTV(he,0);else open(he,false)}}
+   const hit=ray.intersectObjects([...live.values()])[0];if(hit)open(hit.object.userData.e,false)}
   down=null;
  });
  gl.addEventListener("pointerleave",()=>{ptr.set(9,9);sway.tx=sway.ty=0});
@@ -765,7 +695,7 @@ function bind(){
   else if(k==="ArrowLeft"){e.preventDefault();step(-1)}
   else if(k==="PageDown"){e.preventDefault();target=clampD(target+365)}
   else if(k==="PageUp"){e.preventDefault();target=clampD(target-365)}
-  else if(k==="Escape"){if(tv)closeTV();else closeP()}
+  else if(k==="Escape")closeP();
  });
  $("play").onclick=()=>{playing=!playing;if(playing&&target>=END-1)day=target=START;syncPlay()};
  const SP=[.5,1,2,4];
