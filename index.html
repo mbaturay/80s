@@ -103,6 +103,8 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 #vplay span{padding:calc(10*var(--px)) calc(16*var(--px));background:rgba(0,0,0,.72);border:calc(2*var(--px)) solid #fff;border-radius:calc(6*var(--px))}
 #vplay span.pl{width:calc(72*var(--px));height:calc(72*var(--px));padding:0;border-radius:50%;background:rgba(0,0,0,.6);border:calc(3*var(--px)) solid #fff;position:relative}
 #vplay span.pl::after{content:"";position:absolute;left:54%;top:50%;transform:translate(-50%,-50%);border-style:solid;border-width:calc(14*var(--px)) 0 calc(14*var(--px)) calc(24*var(--px));border-color:transparent transparent transparent #fff}
+#vfs{position:absolute;left:calc(10*var(--px));bottom:calc(10*var(--px));z-index:2;width:calc(44*var(--px));height:calc(44*var(--px));padding:calc(9*var(--px));border:0;border-radius:calc(8*var(--px));background:rgba(0,0,0,.6);cursor:pointer}
+#vfs svg{display:block;width:100%;height:100%}#vfs:hover{background:var(--pink,#e0457b)}
 #vplay:hover span.pl{background:var(--pink,#e0457b)}
 #screen{display:flex;flex-direction:column;gap:calc(8*var(--px))}
 #vid{border-radius:calc(14*var(--px))}
@@ -140,7 +142,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 <div id="load">Loading the decade…</div>
 <div class="hud">
  <div id="mode"></div>
- <div class="ttl"><h1>1980s time tunnel</h1> <span class="ver">rewind v5.3</span></div>
+ <div class="ttl"><h1>1980s time tunnel</h1> <span class="ver">rewind v5.4</span></div>
  <div id="when">1980</div>
  <p id="count"></p>
 </div>
@@ -593,7 +595,12 @@ function pickMedia(e,vs,i){
  let b;
  if(EMBED){
   b=document.createElement("button");b.type="button";b.innerHTML=`<span class="pl" aria-hidden="true"></span>`;
-  b.onclick=()=>{playing=false;syncPlay();box.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&controls=0&rel=0&iv_load_policy=3&playsinline=1&disablekb=1&cc_load_policy=0" title="${esc(v.title||e.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`};
+  b.onclick=()=>{playing=false;syncPlay();box.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&controls=0&rel=0&iv_load_policy=3&playsinline=1&disablekb=1&cc_load_policy=0" title="${esc(v.title||e.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+   // YouTube's own full-screen button lives in the control bar we hide, so the page adds one
+   const fs=document.createElement("button");fs.type="button";fs.id="vfs";fs.setAttribute("aria-label","Full screen");fs.title="Full screen";
+   fs.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6" fill="none" stroke="#fff" stroke-width="2.5"/></svg>`;
+   fs.onclick=()=>{const f=box.querySelector("iframe");if(!f)return;(f.requestFullscreen||f.webkitRequestFullscreen||(()=>{})).call(f)};
+   box.appendChild(fs)};
  }else{
   b=document.createElement("a");b.href="https://www.youtube.com/watch?v="+v.id;b.target="_blank";b.rel="noopener";
   b.innerHTML=`<span class="pl" aria-hidden="true"></span>`;
