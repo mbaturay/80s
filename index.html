@@ -23,19 +23,7 @@ button{cursor:pointer}
 h1,h2{font-weight:400}
 /* CRT scanlines + vignette, tracking noise */
 #crt{position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px),radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.55) 100%)}
-#track{position:fixed;left:0;right:0;bottom:calc(178*var(--px));height:calc(24*var(--px));pointer-events:none;
- background:repeating-linear-gradient(90deg,rgba(244,244,236,.8) 0 calc(14*var(--px)),rgba(244,244,236,0) calc(14*var(--px)) calc(23*var(--px)),rgba(244,244,236,.45) calc(23*var(--px)) calc(54*var(--px)),rgba(244,244,236,0) calc(54*var(--px)) calc(76*var(--px)),rgba(244,244,236,.7) calc(76*var(--px)) calc(83*var(--px)),rgba(244,244,236,0) calc(83*var(--px)) calc(101*var(--px))) 0 calc(3*var(--px))/100% calc(2*var(--px)) repeat-x,
- repeating-linear-gradient(90deg,rgba(244,244,236,.5) 0 calc(23*var(--px)),rgba(244,244,236,0) calc(23*var(--px)) calc(36*var(--px)),rgba(244,244,236,.85) calc(36*var(--px)) calc(45*var(--px)),rgba(244,244,236,0) calc(45*var(--px)) calc(72*var(--px)),rgba(244,244,236,.35) calc(72*var(--px)) calc(113*var(--px)),rgba(244,244,236,0) calc(113*var(--px)) calc(129*var(--px))) 0 calc(10*var(--px))/100% calc(3*var(--px)) repeat-x,
- repeating-linear-gradient(90deg,rgba(244,244,236,0) 0 calc(17*var(--px)),rgba(244,244,236,.6) calc(17*var(--px)) calc(29*var(--px)),rgba(244,244,236,0) calc(29*var(--px)) calc(58*var(--px)),rgba(244,244,236,.4) calc(58*var(--px)) calc(79*var(--px)),rgba(244,244,236,0) calc(79*var(--px)) calc(88*var(--px)),rgba(244,244,236,.75) calc(88*var(--px)) calc(93*var(--px))) 0 calc(18*var(--px))/100% calc(2*var(--px)) repeat-x,
- rgba(244,244,236,.08);
- animation:jit 2.4s steps(1) infinite}
-@keyframes jit{
- 0%{background-position:0 calc(3*var(--px)),0 calc(10*var(--px)),0 calc(18*var(--px))}
- 16.66%{background-position:calc(-37*var(--px)) calc(3*var(--px)),calc(22*var(--px)) calc(10*var(--px)),calc(-14*var(--px)) calc(18*var(--px))}
- 33.33%{background-position:calc(18*var(--px)) calc(3*var(--px)),calc(-41*var(--px)) calc(10*var(--px)),calc(29*var(--px)) calc(18*var(--px))}
- 50%{background-position:calc(-12*var(--px)) calc(3*var(--px)),calc(9*var(--px)) calc(10*var(--px)),calc(-46*var(--px)) calc(18*var(--px))}
- 66.66%{background-position:calc(44*var(--px)) calc(3*var(--px)),calc(-26*var(--px)) calc(10*var(--px)),calc(11*var(--px)) calc(18*var(--px))}
- 83.33%{background-position:calc(-25*var(--px)) calc(3*var(--px)),calc(35*var(--px)) calc(10*var(--px)),calc(-31*var(--px)) calc(18*var(--px))}}
+#track{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
 /* HUD */
 .hud{position:fixed;top:0;left:0;padding:calc(18*var(--px)) max(2.5vw,calc(16*var(--px)));pointer-events:none;max-width:60%;display:flex;flex-direction:column;gap:calc(8*var(--px));text-shadow:calc(3*var(--px)) calc(3*var(--px)) 0 #000;text-transform:uppercase}
 #mode{display:flex;align-items:center;gap:calc(12*var(--px));font:calc(36*var(--px))/1 var(--vt)}
@@ -128,17 +116,17 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
  .chip{min-height:calc(48*var(--px));font-size:calc(19*var(--px))}
  .side{top:auto;height:56%;width:100%;transform:translateY(102%)}
 }
-@media(prefers-reduced-motion:reduce){.side,.top,.foot{transition:none}#track{animation:none}}
+@media(prefers-reduced-motion:reduce){.side,.top,.foot{transition:none}}
 </style>
 </head>
 <body>
 <canvas id="gl" aria-label="3D tunnel of 1980s events. Use the year bar, search or arrow keys to travel."></canvas>
+<canvas id="track" aria-hidden="true"></canvas>
 <div id="crt" aria-hidden="true"></div>
-<div id="track" aria-hidden="true"></div>
 <div id="load">Loading the decade…</div>
 <div class="hud">
  <div id="mode"></div>
- <div class="ttl"><h1>1980s time tunnel</h1> <span class="ver">rewind v3</span></div>
+ <div class="ttl"><h1>1980s time tunnel</h1> <span class="ver">rewind v4</span></div>
  <div id="when">1980</div>
  <p id="count"></p>
 </div>
@@ -250,22 +238,24 @@ function wrap(x,t,max,lines){
  return out;
 }
 function cardCanvas(e){
- const c=document.createElement("canvas");c.width=400;c.height=300;drawCard(c.getContext("2d"),e);return c;
+ const c=document.createElement("canvas");c.width=400*CARD.RES;c.height=300*CARD.RES;drawCard(c.getContext("2d"),e);return c;
 }
 function drawCard(x,e){
  const im=imgFor(e);
- x.clearRect(0,0,400,300);
+ x.setTransform(CARD.RES,0,0,CARD.RES,0,0);x.clearRect(0,0,400,300);
  rr(x,0,0,400,300,20);x.save();x.clip();
  x.fillStyle="#0a0b1a";x.fillRect(0,0,400,300);
- if(im){drawPic(x,im,0,28,400,158);
-  const g=x.createLinearGradient(0,28,0,110);g.addColorStop(0,"rgba(10,11,26,.75)");g.addColorStop(1,"rgba(10,11,26,0)");x.fillStyle=g;x.fillRect(0,28,400,82);
-  x.fillStyle="rgba(0,0,0,.2)";for(let y=28;y<186;y+=4)x.fillRect(0,y,400,1.5)}
+ if(im){drawPic(x,im,0,28,400,272);
+  // picture fills the card; darken behind the date (top) and the title (bottom)
+  let g=x.createLinearGradient(0,28,0,110);g.addColorStop(0,"rgba(10,11,26,.75)");g.addColorStop(1,"rgba(10,11,26,0)");x.fillStyle=g;x.fillRect(0,28,400,82);
+  g=x.createLinearGradient(0,170,0,300);g.addColorStop(0,"rgba(10,11,26,0)");g.addColorStop(.45,"rgba(10,11,26,.82)");g.addColorStop(1,"rgba(10,11,26,.92)");x.fillStyle=g;x.fillRect(0,170,400,130);
+  x.fillStyle="rgba(0,0,0,.16)";for(let y=28;y<300;y+=4)x.fillRect(0,y,400,1.5)}
  else placeholder(x,e,400,186);
  x.fillStyle=COL[e.cat];x.fillRect(0,0,400,28);
  x.font="44px VT323, monospace";const d=osd(e);
  x.fillStyle="#000";x.fillText(d,25,87);x.fillStyle="#f4f4ec";x.fillText(d,22,84);
  x.font="48px VT323, monospace";
- wrap(x,e.title.toUpperCase(),356,2).forEach((l,i)=>x.fillText(l,22,236+i*44));
+ wrap(x,e.title.toUpperCase(),356,2).forEach((l,i)=>{if(im){x.fillStyle="#000";x.fillText(l,25,239+i*44);x.fillStyle="#f4f4ec"}x.fillText(l,22,236+i*44)});
  x.restore();
  x.strokeStyle="#f4f4ec";x.lineWidth=6;rr(x,3,3,394,294,17);x.stroke();
 }
@@ -282,6 +272,8 @@ function gateCanvas(t){
 }
 
 /* ---------- 3D ---------- */
+// card size: S scales the card in the tunnel (v3 was 1), RES the canvas resolution, RADS the rings cards sit on
+const CARD={S:1.5,RES:1.5,RADS:[23,20.5,25.5]};
 let EV=[],SRC={},CREDITS={},R,scene,cam,cardGeo,live=new Map(),gates=[],frames=[],ray,ptr=new THREE.Vector2(9,9),hover=null,sel=null;
 // video-feedback frames: D0 depth of the reference window, G depth ratio between frames, FLOW travel per frame, TILT/TWIST roll in degrees
 let EDGE,frameW=new Float32Array(17);const FR={D0:39.5,G:1.25,FLOW:40,TILT:8,TWIST:2.2,STROKE:2,FRINGE:3,GATE_MAX:235},NEAR=new THREE.Color("#0a0b1a"),FAR=new THREE.Color("#3038b0");
@@ -323,20 +315,19 @@ function build(){
   const g=new THREE.Mesh(gateGeo,new THREE.MeshBasicMaterial({map:t,transparent:true,fog:false,depthWrite:false}));
   g.userData.yd=yd;scene.add(g);gates.push(g);
  }
- cardGeo=new THREE.PlaneGeometry(9,6.75);
+ cardGeo=new THREE.PlaneGeometry(9*CARD.S,6.75*CARD.S);
  {const c=document.createElement("canvas");c.width=560;c.height=440;const x=c.getContext("2d");
   x.strokeStyle="#ffe94a";x.lineWidth=8;rr(x,48,48,464,344,22);x.stroke();
   x.strokeStyle="#f4f4ec";x.lineWidth=8;x.lineCap="square";
   const L=56,a=18,b=18,A=542,B=422,h=4;
   [[a,b,1,1],[A,b,-1,1],[A,B,-1,-1],[a,B,1,-1]].forEach(([X,Y,sx,sy])=>{x.beginPath();x.moveTo(X+h*sx,Y+L*sy);x.lineTo(X+h*sx,Y+h*sy);x.lineTo(X+L*sx,Y+h*sy);x.stroke()});
-  selFrame=new THREE.Mesh(new THREE.PlaneGeometry(10.86,8.53),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c),transparent:true,fog:false,depthWrite:false}));
+  selFrame=new THREE.Mesh(new THREE.PlaneGeometry(10.86*CARD.S,8.53*CARD.S),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c),transparent:true,fog:false,depthWrite:false}));
   selFrame.visible=false;selFrame.renderOrder=4;scene.add(selFrame)}
  buildProps();
  resize();addEventListener("resize",resize);
 }
 const pxScale=()=>Math.max(1,Math.min(1.8,innerWidth/1440,innerHeight/900)); // same factor as CSS --px
-function trackPos(){$("track").style.bottom=document.querySelector(".foot").offsetHeight+18*pxScale()+"px"}
-function resize(){trackPos();R.setSize(innerWidth,innerHeight,false);cam.fov=innerWidth<innerHeight?84:70;view()}
+function resize(){tapeSize();R.setSize(innerWidth,innerHeight,false);cam.fov=innerWidth<innerHeight?84:70;view()}
 function view(){const w=innerWidth,h=innerHeight,X=Math.round(shift.x),Y=Math.round(shift.y);
  if(X||Y){cam.aspect=(w+X)/(h+Y);cam.setViewOffset(w+X,h+Y,X,Y,w,h)}else{cam.clearViewOffset();cam.aspect=w/h}
  cam.updateProjectionMatrix()}
@@ -409,7 +400,7 @@ function placeAll(){
  const V=ORDER.filter(k=>!off.has(k)),W=2*Math.PI/Math.max(1,V.length);
  V.forEach((k,i)=>catB[k]=Math.PI/2-i*W);
  const half=Math.max(0,W/2-.26),offs=[0];for(let a=.1;a<=half+1e-6;a+=.1)offs.push(a,-a);
- const RADS=[21,18.5,23.5],GAP=11,DIST=9.6,placed=[];
+ const RADS=CARD.RADS,GAP=11,DIST=9.6*CARD.S,placed=[];
  for(const e of EV){
   if(!shown(e))continue;
   let z=zAt(tabB,e.day),pos=null;
@@ -421,7 +412,7 @@ function placeAll(){
    }if(pos)break}
    if(!pos)z-=3;
   }
-  e.to=pos||{a:catB[e.cat],r:21,z};placed.push([Math.cos(e.to.a)*e.to.r,Math.sin(e.to.a)*e.to.r,e.to.z]);
+  e.to=pos||{a:catB[e.cat],r:RADS[0],z};placed.push([Math.cos(e.to.a)*e.to.r,Math.sin(e.to.a)*e.to.r,e.to.z]);
  }
 }
 function relayout(instant){
@@ -455,6 +446,49 @@ function stream(){
   if(want&&!live.has(e)&&made<5){makeCard(e);made++}
   else if(!want&&live.has(e))drop(e);
  }
+}
+
+/* ---------- tape noise ----------
+ Worn-tape tracking noise: a band of white streaks appears at a random height, drifts up or down
+ the screen, shears the picture under it sideways, then fades; after a pause another turns up
+ somewhere else, with its own height and speed. Now and then a tall band rolls across the whole
+ picture. Drawn on a 2D canvas over the tunnel, sampling the WebGL canvas right after it renders. */
+const TAPE={GAP:[.5,2.6],LIFE:[.35,1.6],H:[8,46],SPEED:[-50,170],ROLL:.14,ROLL_H:[90,190],ROLL_SPEED:[260,520],SHEAR:22,SCALE:.5};
+let tapeX,tapeBands=[],tapeWait=.8;
+const rnd=(a,b)=>a+Math.random()*(b-a);
+function tapeSize(){const c=$("track");c.width=Math.ceil(innerWidth*TAPE.SCALE);c.height=Math.ceil(innerHeight*TAPE.SCALE);tapeX=c.getContext("2d")}
+function tapeBand(){
+ const H=innerHeight,u=pxScale(),roll=Math.random()<TAPE.ROLL,h=(roll?rnd(...TAPE.ROLL_H):rnd(...TAPE.H))*u;
+ const v=(roll?rnd(...TAPE.ROLL_SPEED)*(Math.random()<.8?1:-1):rnd(...TAPE.SPEED))*u;
+ return{y:roll?(v>0?-h:H):rnd(.06,.72)*H,h,v,age:0,life:roll?(H+h)/Math.abs(v):rnd(...TAPE.LIFE),roll,seed:Math.random()*1e3,
+  streaks:Array.from({length:roll?18:6+Math.random()*7|0},()=>({y:Math.random(),x:Math.random(),w:rnd(.04,.4),t:rnd(1,3)*u,a:rnd(.35,.9),v:rnd(-260,260)*u}))};
+}
+function tape(now,dt){
+ const x=tapeX,c=$("track"),k=TAPE.SCALE;if(!x)return;
+ x.clearRect(0,0,c.width,c.height);
+ if(reduce)return;
+ tapeWait-=dt;
+ if(tapeWait<=0&&tapeBands.length<2){tapeBands.push(tapeBand());tapeWait=rnd(...TAPE.GAP)}
+ const W=innerWidth,G=R.domElement,gx=G.width/W,gy=G.height/innerHeight;
+ tapeBands=tapeBands.filter(b=>{
+  b.age+=dt;b.y+=b.v*dt;if(b.age>=b.life)return false;
+  const f=b.roll?1:Math.min(1,b.age/.12,(b.life-b.age)/.25),flick=.6+.4*Math.sin(now/37+b.seed);
+  // shear the picture under the band: slices shifted sideways, most at the band's centre
+  for(let y=Math.max(0,b.y);y<Math.min(innerHeight,b.y+b.h);y+=3*k*2){
+   const m=Math.sin(Math.PI*(y-b.y)/b.h),dx=(Math.sin(y*.21+now/53+b.seed)+.6*Math.sin(y*.07-now/91))*TAPE.SHEAR*pxScale()*m*f;
+   x.drawImage(G,0,y*gy,G.width,6*gy,dx*k,y*k,W*k,6*k);
+  }
+  // grey wash and white tracking streaks that slide along the band
+  x.fillStyle=`rgba(244,244,236,${.1*f})`;x.fillRect(0,b.y*k,W*k,b.h*k);
+  for(const s of b.streaks){
+   s.x=(s.x+s.v*dt/W+1)%1;const sy=b.y+s.y*b.h,sw=s.w*W;
+   x.fillStyle=`rgba(244,244,236,${s.a*f*flick})`;
+   x.fillRect(s.x*W*k,sy*k,sw*k,s.t*k);if(s.x*W+sw>W)x.fillRect((s.x*W-W)*k,sy*k,sw*k,s.t*k);
+  }
+  // a bright hairline along the band's leading edge
+  x.fillStyle=`rgba(244,244,236,${.5*f})`;x.fillRect(0,(b.v>0?b.y+b.h:b.y)*k,W*k,Math.max(1,1.5*pxScale()*k));
+  return true;
+ });
 }
 
 /* ---------- HUD ---------- */
@@ -547,14 +581,14 @@ function frame(now){
  const k=Math.min(1,dt*(reduce?99:6)),wide=innerWidth>700,po=!!sel;
  const tx=po&&wide?$("panel").offsetWidth:0,ty=po&&!wide?$("panel").offsetHeight:0;
  if(Math.abs(tx-shift.x)>.5||Math.abs(ty-shift.y)>.5||shift.x||shift.y){shift.x+=(tx-shift.x)*k;shift.y+=(ty-shift.y)*k;if(Math.abs(shift.x)<.5&&Math.abs(shift.y)<.5&&!tx&&!ty)shift.x=shift.y=0;view()}
- live.forEach((m,e)=>{const s=e===sel?1.18:e===hover?1.1:1;m.scale.setScalar(m.scale.x+(s-m.scale.x)*Math.min(1,dt*10));
+ live.forEach((m,e)=>{const s=e===sel?1.1:e===hover?1.06:1;m.scale.setScalar(m.scale.x+(s-m.scale.x)*Math.min(1,dt*10));
   m.lookAt(0,0,m.position.z+50);{const d=cz-m.position.z;if(d>1)m.rotateZ(Math.max(-12*Math.PI/180,Math.min(8*Math.PI/180,spiralRoll(d,22.2))))}
   e.dim=(e.dim??1)+((sel&&e!==sel?.55:1)-(e.dim??1))*Math.min(1,dt*6);m.material.opacity=e.alpha;m.material.color.setScalar(e.dim);/* dim by darkening, so walls never show through */m.renderOrder=e===sel?3:0});
  const sm=sel&&live.get(sel);selFrame.visible=!!sm;
  if(sm){selFrame.position.copy(sm.position);selFrame.quaternion.copy(sm.quaternion);selFrame.translateZ(.02);selFrame.scale.setScalar(sm.scale.x*(reduce?1:1+.035*Math.sin(now/180)));selFrame.material.opacity=reduce?1:.75+.25*Math.sin(now/180)}
  hud();
  if(tipT<8){tipT+=dt;if(tipT>=8)$("tip").style.opacity=0}
- R.render(scene,cam);requestAnimationFrame(frame);
+ R.render(scene,cam);tape(now,dt);requestAnimationFrame(frame);
 }
 
 function bind(){
@@ -613,7 +647,7 @@ async function start(data){
   try{const r=await fetch("images/credits.json");if(r.ok)CREDITS=await r.json()}catch(_){}
   ev.forEach(e=>e.day=dayOf(e));ev.sort((a,b)=>a.day-b.day);EV=ev;src.forEach(s=>SRC[s.id]=s);
   await Promise.race([Promise.all(["44px VT323","48px VT323","420px VT323"].map(f=>document.fonts.load(f))),new Promise(r=>setTimeout(r,2500))]);
-  EV.forEach(e=>e.alpha=shown(e)?1:0);relayout(true);build();sceneZ();chips();scrubBars();bind();syncPlay();trackPos();new ResizeObserver(trackPos).observe(document.querySelector(".foot"));
+  EV.forEach(e=>e.alpha=shown(e)?1:0);relayout(true);build();sceneZ();chips();scrubBars();bind();syncPlay();
   if(data&&typeof data.day==="number")day=target=clampD(data.day);
   window.claude?.hot?.snapshot?.(()=>({day}));
   fromHash();
