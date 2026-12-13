@@ -4,6 +4,6 @@
   "description": "1980s time tunnel and its data",
   "type": "module",
   "scripts": {
-    "timeline": "node tools/timeline/build.mjs"
+    "timeline": "node tools/timeline/run.mjs"
   }
 }

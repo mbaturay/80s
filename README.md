@@ -104,3 +104,15 @@ the same date), then the same date plus a fuzzy title match. A merged entry keep
 Attribution: text, links and pictures from Wikipedia and Wikimedia (On This Day, and slashyear's quotes of Wikipedia) are
 CC BY-SA 4.0. Credit Wikipedia contributors, link the article (each entry's `sources` url points at it), and share changes
 under the same license. Pictures keep the license shown on their Wikimedia Commons file page.
+
+### Step 2: the tunnel's file (data/tunnel.json, v5.8+)
+`npm run timeline` then runs `tools/timeline/tunnel.mjs`, which writes what the page loads (1980-1989 only):
+- `data/tunnel.json`: the curated store (`data/events.json`, never changed by the pipeline) plus the pipeline's events and
+  Billboard #1s, in the same record shape. A pipeline entry that matches a curated event (same Wikipedia article within 2 days,
+  or similar wording within a day; songs by title within 60 days) only adds its sources to that event.
+- Births and deaths: the most notable people become normal cards in their field's category (shortlist of 300 by number of
+  Wikipedia language editions, then ordered by 2025 English Wikipedia page views; 120 deaths and 60 births before duplicates).
+  Everyone else is rolled up into one "Born in / Died in <month>" card per month (categories `b` and `x`, off by default).
+- `data/people.json`: the names behind the roll-ups, loaded only when a roll-up opens or a search runs. Search finds them.
+Older pages under versions/ keep reading `data/events.json`. Edit curated events with `tools/ingest.py` as before, then
+rerun `npm run timeline -- --offline` to rebuild `data/tunnel.json`.

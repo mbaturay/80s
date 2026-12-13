@@ -148,5 +148,35 @@
   "added": "2026-12-13",
   "notes": "Month-by-month list of the year's events. New events were written up in our own words and enriched with Wikipedia and YouTube.",
   "events": 105
+ },
+ {
+  "id": "wikipedia-otd",
+  "name": "Wikipedia On This Day (Wikimedia feed, all 366 days)",
+  "kind": "web",
+  "url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/all/",
+  "quality": 4,
+  "notes": "Events, births and deaths 1980-1989, with Wikidata ids, articles and pictures. CC BY-SA 4.0. Built by npm run timeline.",
+  "added": "2026-12-13",
+  "events": 1469
+ },
+ {
+  "id": "slashyear",
+  "name": "slashyear bulk dump (sentences quoted from Wikipedia year articles)",
+  "kind": "web",
+  "url": "https://slashyear.com",
+  "quality": 3,
+  "notes": "Each entry links the Wikipedia revision it quotes. CC BY-SA 4.0. Built by npm run timeline.",
+  "added": "2026-12-13",
+  "events": 2361
+ },
+ {
+  "id": "billboard-hot100",
+  "name": "Billboard Hot 100 #1 runs (utdata/rwd-billboard-data)",
+  "kind": "data",
+  "url": "https://github.com/utdata/rwd-billboard-data",
+  "quality": 4,
+  "notes": "Consecutive weeks at #1 by the same song. Built by npm run timeline.",
+  "added": "2026-12-13",
+  "events": 234
  }
 ]

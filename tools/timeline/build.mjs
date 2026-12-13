@@ -142,10 +142,12 @@ async function loadSlashyear() {
       m = MONTHS.indexOf(fold(md[1] || md[4])) + 1;
       d = m ? Number(md[2] || md[3] || 0) : 0;
     }
-    const text = clean(r.text.replace(/^(?:[A-Z][a-z]+ \d{1,2}|\d{1,2} [A-Z][a-z]+|[A-Z][a-z]+)(?:,? \d{4})?\s*(?:[–—:-]|&ndash;)\s*/, ""));
+    const text = clean(r.text.replace(/^(?:[A-Z][a-z]+ \d{1,2}(?:\s*[–-]\s*(?:[A-Z][a-z]+ )?\d{1,2})?|\d{1,2}(?:\s*[–-]\s*\d{1,2})? [A-Z][a-z]+|[A-Z][a-z]+)(?:,? \d{4})?\s*(?:[–—:-]|&ndash;)\s*/, ""));
     if (!text) continue;
-    const kind = r.section === "Births" ? "birth" : r.section === "Deaths" ? "death" : "event";
-    let category = SECTION[r.section] ?? (r.section === "Culture & Society" ? classify(text, "o") : classify(text));
+    // people also turn up under "Births"/"Deaths" headings of country articles, filed under another subject
+    const sub = r.source_section || "";
+    const kind = r.section === "Births" || /\bbirths?\b/i.test(sub) ? "birth" : r.section === "Deaths" || /\bdeaths?\b/i.test(sub) ? "death" : "event";
+    let category = kind === "birth" ? "b" : kind === "death" ? "x" : SECTION[r.section] ?? (r.section === "Culture & Society" ? classify(text, "o") : classify(text));
     if (kind === "event" && category === "w") category = classify(text, "w");
     const person = kind === "event" ? null : text.split(/,|\(/)[0].trim();
     out.push({ src: "slashyear", kind, ...makeDate(r.year, m, d), year: r.year, category,

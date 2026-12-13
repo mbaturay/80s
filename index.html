@@ -10,7 +10,7 @@
 <style>
 :root{color-scheme:dark;--px:clamp(1px,min(100vw / 1440,100vh / 900),1.8px);--pw:min(calc(420*var(--px)),100%);--bg:#0a0b1a;--osd:#f4f4ec;--blue:#1d2bd6;--yellow:#ffe94a;--red:#ff4a3e;--cyan:#3fd4d4;--pink:#ff4a8a;
 --label:#f1eee4;--ink:#1a1a24;--ink-mute:#55556a;--placeholder:#c5cbff;
---w:#e8e8e2;--o:#e6de3a;--t:#3fd4d4;--p:#46cf52;--d:#f09a30;--m:#dc50d6;--c:#e04a3e;--s:#4a63f0;
+--w:#e8e8e2;--o:#e6de3a;--t:#3fd4d4;--p:#46cf52;--d:#f09a30;--m:#dc50d6;--c:#e04a3e;--s:#4a63f0;--b:#f6a5c0;--x:#8e93ad;
 --vt:VT323,'Courier New',monospace;--marker:'Permanent Marker','Comic Sans MS',cursive;--type:'Courier Prime','Courier New',monospace}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -68,7 +68,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 #load{position:fixed;inset:0;display:grid;place-items:center;text-align:center;background:var(--blue);font:calc(36*var(--px))/1.1 var(--vt);text-transform:uppercase;color:var(--osd);text-shadow:calc(3*var(--px)) calc(3*var(--px)) 0 #000;pointer-events:none;z-index:9}
 /* footer: colour bars + scrubber */
 .foot{position:fixed;left:0;right:0;bottom:0;padding:0 max(2.5vw,calc(16*var(--px))) calc(14*var(--px));display:flex;flex-direction:column;gap:calc(10*var(--px))}
-#chips{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:0;border:calc(3*var(--px)) solid var(--osd);padding:0;overflow:visible}
+#chips{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:0;border:calc(3*var(--px)) solid var(--osd);padding:0;overflow:visible}
 .chip{min-height:calc(60*var(--px));padding:calc(6*var(--px)) calc(8*var(--px));border:0;border-radius:0;background:var(--k);color:var(--kt);font:calc(22*var(--px))/.95 var(--vt);text-transform:uppercase;text-align:left;display:flex;align-items:flex-end}
 .chip[aria-pressed=false]{background:#1a1b2e;color:#9a9fc4;text-decoration:line-through;box-shadow:inset 0 calc(6*var(--px)) 0 var(--k)}
 .chip:focus-visible{outline-offset:calc(-6*var(--px));box-shadow:inset 0 0 0 calc(3*var(--px)) #0a0b1a;position:relative;z-index:1}
@@ -84,7 +84,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 /* details panel: tape label */
 .side{position:fixed;top:0;right:0;bottom:0;width:var(--pw);background:var(--label);color:var(--ink);font-family:var(--type);overflow-y:auto;padding:0;display:flex;flex-direction:column;transform:translateX(102%);transition:transform .3s;z-index:6}
 .side.open{transform:none}
-.side::before{content:"";flex:none;height:calc(12*var(--px));background:linear-gradient(90deg,var(--w) 0 12.5%,var(--o) 0 25%,var(--t) 0 37.5%,var(--p) 0 50%,var(--d) 0 62.5%,var(--m) 0 75%,var(--c) 0 87.5%,var(--s) 0)}
+.side::before{content:"";flex:none;height:calc(12*var(--px));background:linear-gradient(90deg,var(--w) 0 10%,var(--o) 0 20%,var(--t) 0 30%,var(--p) 0 40%,var(--d) 0 50%,var(--m) 0 60%,var(--c) 0 70%,var(--s) 0 80%,var(--b) 0 90%,var(--x) 0)}
 .lab{flex:1 0 auto;display:flex;flex-direction:column;gap:calc(14*var(--px));padding:calc(14*var(--px)) calc(24*var(--px)) calc(24*var(--px))}
 .row{display:flex;justify-content:space-between;align-items:center;gap:calc(12*var(--px))}
 #idx{font:700 calc(13*var(--px))/1.2 var(--type);letter-spacing:.12em;text-transform:uppercase}
@@ -104,6 +104,12 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 #cat{display:flex;align-items:center;gap:calc(8*var(--px))}
 .sw{flex:none;width:calc(14*var(--px));height:calc(14*var(--px));background:var(--k);border:calc(2*var(--px)) solid var(--ink)}
 #notes{margin:0;font:400 calc(16*var(--px))/1.55 var(--type)}
+#plist{margin:calc(6*var(--px)) 0 0;padding:0;list-style:none;max-height:calc(360*var(--px));overflow:auto;border-top:1px solid var(--ink-mute)}
+#plist li{display:flex;gap:calc(10*var(--px));padding:calc(5*var(--px)) 0;border-bottom:1px solid rgba(128,128,128,.25);font:400 calc(14*var(--px))/1.35 var(--type)}
+#plist li.hit{background:#ffe94a55}
+#plist .pd{flex:none;width:calc(26*var(--px));font-weight:700;color:var(--ink-mute);text-align:right}
+#plist a{font-weight:700;color:var(--blue)}
+#plist small{display:block;color:var(--ink-mute);font-size:calc(13*var(--px))}
 #more{display:inline-block;font:700 calc(15*var(--px))/1.5 var(--type);color:var(--blue)}
 #more:hover{color:var(--ink)}
 #vid{position:relative;width:100%;aspect-ratio:16/9;border-radius:calc(10*var(--px));overflow:hidden;background:#111}
@@ -115,7 +121,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 #vfs{position:absolute;left:calc(10*var(--px));bottom:calc(10*var(--px));z-index:2;width:calc(44*var(--px));height:calc(44*var(--px));padding:calc(9*var(--px));border:0;border-radius:calc(8*var(--px));background:rgba(0,0,0,.6);cursor:pointer}
 #vfs svg{display:block;width:100%;height:100%}#vfs:hover{background:var(--pink,#e0457b)}
 #vplay:hover span.pl{background:var(--pink,#e0457b)}
-#screen{display:flex;flex-direction:column;gap:calc(8*var(--px))}
+#screen{display:flex;flex-direction:column;gap:calc(8*var(--px))}#screen[hidden]{display:none}
 #vid{border-radius:calc(14*var(--px))}
 #vplay span{font-size:calc(17*var(--px));padding:calc(12*var(--px)) calc(20*var(--px))}
 #vtitle{margin:0;font:700 calc(13*var(--px))/1.35 var(--type);color:var(--ink-mute)}
@@ -137,7 +143,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
  .hud{max-width:none;right:0;padding-top:calc(118*var(--px))}
  .top{left:calc(16*var(--px));right:calc(16*var(--px));width:auto}
  #tip{display:none}
- #chips{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #chips{grid-template-columns:repeat(5,minmax(0,1fr))}
  .chip{min-height:calc(48*var(--px));font-size:calc(19*var(--px))}
  .side{top:auto;height:56%;width:100%;transform:translateY(102%)}
 }
@@ -162,7 +168,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
  </div>
 </div>
 <div id="about" hidden role="dialog" aria-labelledby="aboutH">
- <div class="ttl"><h1 id="aboutH">1980s time tunnel</h1> <span class="ver">rewind v5.7</span></div>
+ <div class="ttl"><h1 id="aboutH">1980s time tunnel</h1> <span class="ver">rewind v5.8</span></div>
  <p id="count"></p>
  <p class="how">Scroll or drag to travel through the decade, or press Play. Click a card to open its story. Arrow keys step from event to event; Esc closes.</p>
  <button class="btn" id="aboutX">Close</button>
@@ -183,7 +189,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
    <div class="fld"><div class="cap">Date</div><div class="hand" id="date"></div></div>
    <div class="fld"><div class="cap">Category</div><div class="hand" id="cat"></div></div>
   </div>
-  <div><div class="cap">What happened</div><p id="notes"></p></div>
+  <div><div class="cap">What happened</div><p id="notes"></p><ul id="plist" hidden></ul></div>
   <div id="screen" hidden><div id="vid"></div><p id="vtitle"></p><div id="vtabs" role="tablist" aria-label="Videos for this event"></div></div>
   <div id="morebox" hidden><a id="more" target="_blank" rel="noopener"></a></div>
   <div class="nav"><button id="prev">Earlier</button><button id="next">Later</button></div>
@@ -194,11 +200,11 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const CATS={w:"World & politics",m:"Music",s:"Film & TV",p:"Sports",t:"Science & tech",c:"Crime",d:"Disasters",o:"Business & oddities"};
-const ORDER=["w","m","s","p","t","c","d","o"];
-const COL={w:"#e8e8e2",o:"#e6de3a",t:"#3fd4d4",p:"#46cf52",d:"#f09a30",m:"#dc50d6",c:"#e04a3e",s:"#4a63f0"};
-const TXT={w:"#0a0b1a",o:"#0a0b1a",t:"#0a0b1a",p:"#0a0b1a",d:"#0a0b1a",m:"#0a0b1a",c:"#0a0b1a",s:"#ffffff"};
-const BARS=["w","o","t","p","d","m","c","s"]; // colour-bar order for the chips (brightest to darkest); ORDER still drives the tunnel layout
+const CATS={w:"World & politics",m:"Music",s:"Film & TV",p:"Sports",t:"Science & tech",c:"Crime",d:"Disasters",o:"Business & oddities",b:"Births",x:"Deaths"};
+const ORDER=["w","m","s","p","t","c","d","o","b","x"];
+const COL={w:"#e8e8e2",o:"#e6de3a",t:"#3fd4d4",p:"#46cf52",d:"#f09a30",m:"#dc50d6",c:"#e04a3e",s:"#4a63f0",b:"#f6a5c0",x:"#8e93ad"};
+const TXT={w:"#0a0b1a",o:"#0a0b1a",t:"#0a0b1a",p:"#0a0b1a",d:"#0a0b1a",m:"#0a0b1a",c:"#0a0b1a",s:"#ffffff",b:"#0a0b1a",x:"#0a0b1a"};
+const BARS=["w","o","t","p","d","m","c","s","b","x"]; // colour-bar order for the chips (brightest to darkest); ORDER still drives the tunnel layout
 const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const MONL=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const FIELDN={date:"date",cat:"category",title:"title",text:"text",image:"photo"};
@@ -212,8 +218,8 @@ const fmt=e=>{const p=e.date.split("-");return p.length===3?`${+p[2]} ${MON[p[1]
 const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
 const rng=seed=>()=>((seed=Math.imul(seed^seed>>>15,1|seed)+0x6D2B79F5|0,((seed^seed>>>7)>>>0)%100000)/100000);
 let save={};try{save=JSON.parse(localStorage.getItem("tunnel80")||"{}")}catch(e){}
-const store=()=>{try{localStorage.setItem("tunnel80",JSON.stringify({off:[...off],speed}))}catch(e){}};
-const off=new Set(save.off||[]);
+const store=()=>{try{localStorage.setItem("tunnel80",JSON.stringify({v:58,off:[...off],speed}))}catch(e){}};
+const off=new Set(save.off||[]);if(!(save.v>=58)){off.add("b");off.add("x")} // births and deaths start switched off
 let speed=save.speed||1;
 
 async function getJSON(url,label){
@@ -288,8 +294,10 @@ function drawCard(x,e){
  x.fillStyle=COL[e.cat];x.fillRect(0,0,400,28);
  x.font="44px VT323, monospace";const d=osd(e);
  x.fillStyle="#000";x.fillText(d,25,87);x.fillStyle="#f4f4ec";x.fillText(d,22,84);
- x.font="48px VT323, monospace";
- wrap(x,e.title.toUpperCase(),356,2).forEach((l,i)=>{if(im){x.fillStyle="#000";x.fillText(l,25,239+i*44);x.fillStyle="#f4f4ec"}x.fillText(l,22,236+i*44)});
+ const T=e.title.toUpperCase();x.font="48px VT323, monospace";
+ let L=wrap(x,T,356,2),lh=44,y0=236;
+ if(L.join(" ")!==T){x.font="38px VT323, monospace";L=wrap(x,T,356,3);lh=33;y0=214} // long titles: smaller, three lines
+ L.forEach((l,i)=>{if(im){x.fillStyle="#000";x.fillText(l,25,y0+3+i*lh);x.fillStyle="#f4f4ec"}x.fillText(l,22,y0+i*lh)});
  x.restore();
  x.strokeStyle="#f4f4ec";x.lineWidth=6;rr(x,3,3,394,294,17);x.stroke();
 }
@@ -308,7 +316,7 @@ function gateCanvas(t){
 /* ---------- 3D ---------- */
 // card size: S scales the card in the tunnel (v3 was 1), RES the canvas resolution, RADS the rings cards sit on
 const CARD={S:1.5,RES:1.5,RADS:[23,20.5,25.5]};
-let EV=[],SRC={},CREDITS={},R,scene,cam,cardGeo,live=new Map(),gates=[],frames=[],ray,ptr=new THREE.Vector2(9,9),hover=null,sel=null;
+let EV=[],EVID={},SRC={},CREDITS={},R,scene,cam,cardGeo,live=new Map(),gates=[],frames=[],ray,ptr=new THREE.Vector2(9,9),hover=null,sel=null;
 // video-feedback frames: D0 depth of the reference window, G depth ratio between frames, FLOW travel per frame, TILT/TWIST roll in degrees
 let EDGE,frameW=new Float32Array(17);const FR={D0:39.5,G:1.25,FLOW:40,TILT:8,TWIST:2.2,STROKE:2,FRINGE:3,GATE_MAX:235},NEAR=new THREE.Color("#0a0b1a"),FAR=new THREE.Color("#3038b0");
 const spiralRoll=(d,d0)=>THREE.MathUtils.degToRad(FR.TILT-FR.TWIST*Math.log(d/d0)/Math.log(FR.G));
@@ -585,13 +593,24 @@ function open(e,fly=true){
  $("pic").alt=e.image?(CREDITS[e.id]?.kind==="cover"?"Cover art for ":"Picture for ")+e.title:"Placeholder freeze-frame for a visual of "+e.title;
  tapeNo();
  $("ttl").textContent=e.title;
- $("date").innerHTML=esc(fmt(e))+(e.precision!=="day"?"<small>(exact day unknown)</small>":"");
+ $("date").innerHTML=esc(fmt(e))+(e.precision!=="day"&&!e.rollup?"<small>(exact day unknown)</small>":"");
  $("cat").innerHTML=`<span class="sw" style="--k:${COL[e.cat]}"></span>${esc(CATS[e.cat])}`;
  $("notes").textContent=e.text||e.summary||"";
+ showPeople(e);
  showMedia(e);
  const mo=e.more;$("morebox").hidden=!mo;if(mo){$("more").href=mo.url;$("more").textContent="More: "+(mo.label||"read more")+" \u2197"}
  $("panel").classList.add("open");document.body.classList.add("po");
  try{history.replaceState(null,"","#"+e.id)}catch(_){}
+}
+/* births and deaths roll-ups: one card per month, the names load from data/people.json when first needed */
+let PEOPLE=null,peopleP=null,hitName="";
+const loadPeople=()=>peopleP||(peopleP=fetch("data/people.json").then(r=>r.ok?r.json():{}).catch(()=>({})).then(j=>PEOPLE=j));
+function showPeople(e){
+ const ul=$("plist");ul.hidden=!e.rollup;ul.innerHTML="";if(!e.rollup)return;
+ const want=hitName;hitName="";
+ loadPeople().then(P=>{if(sel!==e)return;const L=P[e.id]||[],m=e.date.split("-")[1];
+  ul.innerHTML=L.slice().sort((a,b)=>(a.d||99)-(b.d||99)).map(p=>`<li${p.n===want?' class="hit"':""}><span class="pd">${p.d||""}</span><span>${p.w?`<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(p.w.replace(/ /g,"_"))}" target="_blank" rel="noopener">${esc(p.n)}</a>`:esc(p.n)}${p.t?`<small>${esc(p.t)}</small>`:""}</span></li>`).join("");
+  const h=ul.querySelector(".hit");if(h)h.scrollIntoView({block:"center"});else ul.scrollTop=0});
 }
 /* YouTube: a poster with a play button; the player loads only when asked, and stops when the panel closes or changes */
 // hosts that forbid other sites in frames (claude.ai artifacts) set data-noembed on <html>: there the button opens YouTube instead
@@ -735,19 +754,21 @@ function bind(){
  const q=$("q"),res=$("res");
  const find=()=>{const s=q.value.trim().toLowerCase();if(s.length<2){res.innerHTML="";return[]}
   const m=EV.filter(e=>e.title.toLowerCase().includes(s)).slice(0,10);
-  res.innerHTML=m.length?m.map(e=>`<li><button data-id="${esc(e.id)}"><span class="dot" style="--k:${COL[e.cat]}"></span>${esc(e.title)}<small>${esc(osd(e))}</small></button></li>`).join(""):`<li><small style="padding:8px 10px;display:block">No events match</small></li>`;return m};
+  if(!PEOPLE)loadPeople().then(()=>{if(q.value.trim().toLowerCase()===s)find()});
+  else if(m.length<10)for(const id in PEOPLE){for(const p of PEOPLE[id])if(p.n.toLowerCase().includes(s)&&!m.some(x=>x.title.startsWith(p.n+" "))){const e=EVID[id];if(e)m.push({...e,title:p.n,ev:e,who:p.n,kind:e.rollup.kind,pd:p.d});if(m.length>=10)break}if(m.length>=10)break}
+  res.innerHTML=m.length?m.map(e=>`<li><button data-id="${esc(e.id)}"${e.who?` data-who="${esc(e.who)}"`:""}><span class="dot" style="--k:${COL[e.cat]}"></span>${esc(e.title)}<small>${e.who?(e.kind==="birth"?"Born ":"Died ")+(e.pd?e.pd+" ":"")+esc(fmt(e.ev)):esc(osd(e))}</small></button></li>`).join(""):`<li><small style="padding:8px 10px;display:block">No events match</small></li>`;return m};
  q.addEventListener("input",find);
- q.addEventListener("keydown",e=>{if(e.key==="Enter"){const m=find();if(m[0]){if(off.has(m[0].cat)){off.delete(m[0].cat);chips();scrubBars();relayout(true);sceneZ()}open(m[0]);res.innerHTML="";q.blur()}}else if(e.key==="Escape"){q.value="";res.innerHTML=""}});
- res.onclick=e=>{const b=e.target.closest("button");if(!b)return;const ev=EV.find(x=>x.id===b.dataset.id);if(off.has(ev.cat)){off.delete(ev.cat);chips();scrubBars();relayout(true);sceneZ()}open(ev);res.innerHTML="";q.value=""};
+ q.addEventListener("keydown",e=>{if(e.key==="Enter"){const m=find().map(x=>{if(x.who){hitName=x.who;return x.ev}return x});if(m[0]){if(off.has(m[0].cat)){off.delete(m[0].cat);chips();scrubBars();relayout(true);sceneZ()}open(m[0]);res.innerHTML="";q.blur()}}else if(e.key==="Escape"){q.value="";res.innerHTML=""}});
+ res.onclick=e=>{const b=e.target.closest("button");if(!b)return;const ev=EV.find(x=>x.id===b.dataset.id);hitName=b.dataset.who||"";if(off.has(ev.cat)){off.delete(ev.cat);chips();scrubBars();relayout(true);sceneZ()}open(ev);res.innerHTML="";q.value=""};
  addEventListener("hashchange",fromHash);
 }
 function fromHash(){const id=decodeURIComponent(location.hash.slice(1));const e=id&&EV.find(x=>x.id===id);if(e&&e!==sel){if(off.has(e.cat)){off.delete(e.cat);chips();scrubBars();relayout(true);sceneZ()}day=target=dayFor(e);open(e,false)}}
 
 async function start(data){
  try{
-  const [ev,src]=await Promise.all([getJSON("data/events.json","events"),getJSON("data/sources.json","sources")]);
+  const [ev,src]=await Promise.all([getJSON("data/tunnel.json","events"),getJSON("data/sources.json","sources")]);
   try{const r=await fetch("images/credits.json");if(r.ok)CREDITS=await r.json()}catch(_){}
-  ev.forEach(e=>e.day=dayOf(e));ev.sort((a,b)=>a.day-b.day);EV=ev;src.forEach(s=>SRC[s.id]=s);
+  ev.forEach(e=>e.day=dayOf(e));ev.sort((a,b)=>a.day-b.day);EV=ev;ev.forEach(e=>EVID[e.id]=e);src.forEach(s=>SRC[s.id]=s);
   await Promise.race([Promise.all(["44px VT323","48px VT323","420px VT323"].map(f=>document.fonts.load(f))),new Promise(r=>setTimeout(r,2500))]);
   EV.forEach(e=>e.alpha=shown(e)?1:0);relayout(true);build();sceneZ();chips();scrubBars();bind();syncPlay();
   if(data&&typeof data.day==="number")day=target=clampD(data.day);
