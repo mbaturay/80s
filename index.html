@@ -101,7 +101,9 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 #vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 #vplay{position:absolute;inset:0;width:100%;display:flex;text-decoration:none;align-items:center;justify-content:center;gap:calc(10*var(--px));border:0;background:#111 center/cover no-repeat;color:#fff;font:700 calc(15*var(--px))/1.2 var(--type);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
 #vplay span{padding:calc(10*var(--px)) calc(16*var(--px));background:rgba(0,0,0,.72);border:calc(2*var(--px)) solid #fff;border-radius:calc(6*var(--px))}
-#vplay:hover span{background:var(--pink,#e0457b)}
+#vplay span.pl{width:calc(72*var(--px));height:calc(72*var(--px));padding:0;border-radius:50%;background:rgba(0,0,0,.6);border:calc(3*var(--px)) solid #fff;position:relative}
+#vplay span.pl::after{content:"";position:absolute;left:54%;top:50%;transform:translate(-50%,-50%);border-style:solid;border-width:calc(14*var(--px)) 0 calc(14*var(--px)) calc(24*var(--px));border-color:transparent transparent transparent #fff}
+#vplay:hover span.pl{background:var(--pink,#e0457b)}
 #screen{display:flex;flex-direction:column;gap:calc(8*var(--px))}
 #vid{border-radius:calc(14*var(--px))}
 #vplay span{font-size:calc(17*var(--px));padding:calc(12*var(--px)) calc(20*var(--px))}
@@ -138,7 +140,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 <div id="load">Loading the decade…</div>
 <div class="hud">
  <div id="mode"></div>
- <div class="ttl"><h1>1980s time tunnel</h1> <span class="ver">rewind v5.2</span></div>
+ <div class="ttl"><h1>1980s time tunnel</h1> <span class="ver">rewind v5.3</span></div>
  <div id="when">1980</div>
  <p id="count"></p>
 </div>
@@ -155,7 +157,6 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 <aside class="side" id="panel" aria-label="Event details">
  <div class="lab">
   <div class="row"><span id="idx"></span><button id="close">Close</button></div>
-  <div id="screen" hidden><div id="vid"></div><p id="vtitle"></p><div id="vtabs" role="tablist" aria-label="Videos for this event"></div></div>
   <img id="pic" alt="">
   <p id="credit" hidden></p>
   <div class="fld big"><div class="cap">Title</div><h2 id="ttl"></h2></div>
@@ -164,6 +165,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
    <div class="fld"><div class="cap">Category</div><div class="hand" id="cat"></div></div>
   </div>
   <div><div class="cap">What happened</div><p id="notes"></p></div>
+  <div id="screen" hidden><div id="vid"></div><p id="vtitle"></p><div id="vtabs" role="tablist" aria-label="Videos for this event"></div></div>
   <div id="morebox" hidden><a id="more" target="_blank" rel="noopener"></a></div>
   <div class="nav"><button id="prev">Earlier</button><button id="next">Later</button></div>
  </div>
@@ -575,12 +577,11 @@ function open(e,fly=true){
 /* YouTube: a poster with a play button; the player loads only when asked, and stops when the panel closes or changes */
 // hosts that forbid other sites in frames (claude.ai artifacts) set data-noembed on <html>: there the button opens YouTube instead
 const EMBED=!document.documentElement.hasAttribute("data-noembed");
-/* events with YouTube media show the video at the top of the panel in place of the still; several videos get tabs.
+/* events with YouTube media show the video inside the article, under the story; several videos get tabs.
    The poster is the video's own thumbnail (m.poster when shipped as a file, else YouTube's). */
 function showMedia(e){
  const vs=(e.media||[]).filter(m=>m.type==="youtube"&&/^[\w-]{11}$/.test(m.id||""));
- $("vid").innerHTML="";$("screen").hidden=!vs.length;$("pic").hidden=!!vs.length;
- if(vs.length)$("credit").hidden=true;
+ $("vid").innerHTML="";$("screen").hidden=!vs.length;
  const tabs=$("vtabs");tabs.innerHTML="";tabs.hidden=vs.length<2;
  vs.forEach((m,i)=>{const b=document.createElement("button");b.type="button";b.setAttribute("role","tab");b.textContent=m.title||("Video "+(i+1));b.onclick=()=>pickMedia(e,vs,i);tabs.appendChild(b)});
  if(vs.length)pickMedia(e,vs,0);
@@ -591,11 +592,11 @@ function pickMedia(e,vs,i){
  $("vtitle").textContent=v.title||"";box.innerHTML="";
  let b;
  if(EMBED){
-  b=document.createElement("button");b.type="button";b.innerHTML=`<span>\u25B6 ${verb}</span>`;
-  b.onclick=()=>{playing=false;syncPlay();box.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0" title="${esc(v.title||e.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`};
+  b=document.createElement("button");b.type="button";b.innerHTML=`<span class="pl" aria-hidden="true"></span>`;
+  b.onclick=()=>{playing=false;syncPlay();box.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&controls=0&rel=0&iv_load_policy=3&playsinline=1&disablekb=1&cc_load_policy=0" title="${esc(v.title||e.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`};
  }else{
   b=document.createElement("a");b.href="https://www.youtube.com/watch?v="+v.id;b.target="_blank";b.rel="noopener";
-  b.innerHTML=`<span>\u25B6 ${verb} on YouTube \u2197</span>`;
+  b.innerHTML=`<span class="pl" aria-hidden="true"></span>`;
  }
  b.id="vplay";b.style.backgroundImage=`url("${encodeURI(v.sprite?v.sprite.src:poster)}")`;
  // sprite: many posters packed into one sheet (hosts that cap the number of files)
