@@ -65,3 +65,11 @@ videos get tabs. Thumbnails: tools/fetch_posters.py -> images/yt/<id>.jpg (media
 panel; on claude.ai artifacts (iframes blocked, max 512 files) Play opens YouTube, pictures are renamed i/<n>.jpg and
 posters are packed into 4 sprite sheets s/<n>.jpg (media[].sprite = {src,i,cols,rows}).
 Online: https://claude.ai/artifact/8cLXLRXY5S5NaZ9nZUPvBn
+
+## Rewind v6.0 (2026-12-13) — branch rewind-v6
+Play a video and its card grows out of the tunnel into a big screen (about half the view, left of the panel) and plays
+inside it; close (X or Esc) and it shrinks back into the card. Start it from the panel's play button, or click the
+selected card again. Several videos get tabs on the screen. The card is WebGL, so the screen is a DOM box placed over
+the card's projected rectangle (cardRect) and animated to tvTarget().
+Older versions stay playable on the site under versions/<n>/ (they share data/ and images/ through <base href="../../">):
+https://mbaturay.github.io/80s/versions/v5.4/
