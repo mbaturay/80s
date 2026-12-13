@@ -95,8 +95,13 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 #cat{display:flex;align-items:center;gap:calc(8*var(--px))}
 .sw{flex:none;width:calc(14*var(--px));height:calc(14*var(--px));background:var(--k);border:calc(2*var(--px)) solid var(--ink)}
 #notes{margin:0;font:400 calc(16*var(--px))/1.55 var(--type)}
-#srcs a{display:block;font:400 calc(15*var(--px))/1.5 var(--type);color:var(--blue)}
-#srcs a:hover{color:var(--ink)}
+#more{display:inline-block;font:700 calc(15*var(--px))/1.5 var(--type);color:var(--blue)}
+#more:hover{color:var(--ink)}
+#vid{position:relative;width:100%;aspect-ratio:16/9;border-radius:calc(10*var(--px));overflow:hidden;background:#111}
+#vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#vplay{position:absolute;inset:0;width:100%;display:flex;align-items:center;justify-content:center;gap:calc(10*var(--px));border:0;background:#111 center/cover no-repeat;color:#fff;font:700 calc(15*var(--px))/1.2 var(--type);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+#vplay span{padding:calc(10*var(--px)) calc(16*var(--px));background:rgba(0,0,0,.72);border:calc(2*var(--px)) solid #fff;border-radius:calc(6*var(--px))}
+#vplay:hover span{background:var(--pink,#e0457b)}
 .nav{display:flex;gap:calc(10*var(--px));margin-top:auto}
 .nav button{flex:1;min-height:calc(50*var(--px));border:0;border-radius:calc(6*var(--px));background:var(--ink);color:var(--osd);font:calc(26*var(--px))/1 var(--vt);text-transform:uppercase;display:inline-flex;align-items:center;justify-content:center;gap:calc(10*var(--px))}
 .nav button:hover{background:var(--blue)}
@@ -150,8 +155,9 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
    <div class="fld"><div class="cap">Date</div><div class="hand" id="date"></div></div>
    <div class="fld"><div class="cap">Category</div><div class="hand" id="cat"></div></div>
   </div>
-  <div><div class="cap">Notes</div><p id="notes"></p></div>
-  <div><div class="cap">Source</div><div id="srcs"></div></div>
+  <div><div class="cap">What happened</div><p id="notes"></p></div>
+  <div id="media" hidden><div class="cap" id="vcap">Watch</div><div id="vid"></div></div>
+  <div id="morebox" hidden><a id="more" target="_blank" rel="noopener"></a></div>
   <div class="nav"><button id="prev">Earlier</button><button id="next">Later</button></div>
  </div>
 </aside>
@@ -201,11 +207,11 @@ function placeholder(x,e,W,H){
  for(let i=0;i<n;i++){const w=(60+R()*160)*u;x.fillRect(R()*(W-w),(34+R()*(H/u-46))*u,w,6*u)}
 }
 const mixHex=(a,b,t)=>{const A=parseInt(a.slice(1),16),B=parseInt(b.slice(1),16),c=s=>Math.round(((A>>s)&255)*t+((B>>s)&255)*(1-t));return`rgb(${c(16)},${c(8)},${c(0)})`};
-/* event pictures: local files named by e.image, loaded once, drawn when ready */
+/* event pictures: local files or Wikimedia URLs named by e.image, loaded once, drawn when ready */
 const IMG={};
 function imgFor(e,onload){
  if(!e.image)return null;let r=IMG[e.id];
- if(!r){r=IMG[e.id]={im:new Image(),ok:false,wait:[]};r.im.onload=()=>{r.ok=true;r.wait.splice(0).forEach(f=>f())};r.im.onerror=()=>{r.wait.length=0};r.im.src=e.image}
+ if(!r){r=IMG[e.id]={im:new Image(),ok:false,wait:[]};r.im.onload=()=>{r.ok=true;r.wait.splice(0).forEach(f=>f())};r.im.onerror=()=>{r.wait.length=0};if(/^https?:/.test(e.image))r.im.crossOrigin="anonymous";r.im.src=e.image}
  if(r.ok)return r.im;if(onload)r.wait.push(onload);return null;
 }
 // the picture fitted whole over a dimmed, enlarged copy of itself, like a still on a TV
@@ -545,20 +551,31 @@ function open(e,fly=true){
  if(fly)flyTo(e);
  const c=document.createElement("canvas");c.width=800;c.height=472;freezeFrame(c.getContext("2d"),e,800,472);$("pic").src=c.toDataURL("image/jpeg",.9);
  if(e.image&&!imgFor(e))imgFor(e,()=>{if(sel===e){freezeFrame(c.getContext("2d"),e,800,472);$("pic").src=c.toDataURL("image/jpeg",.9)}});
- const cr=CREDITS[e.id];$("credit").hidden=!cr;
+ const cr=CREDITS[e.id],ic=e.imageCredit;$("credit").hidden=!(cr||ic);
  if(cr)$("credit").innerHTML=`Picture: <a href="${esc(cr.page)}" target="_blank" rel="noopener">${esc(cr.author||"Wikipedia")}</a>, ${esc(cr.license)}${cr.kind==="cover"?" (cover art)":""}`;
+ else if(ic)$("credit").innerHTML=`Picture: <a href="${esc(ic.page)}" target="_blank" rel="noopener">${esc(ic.site||"Wikimedia")}</a> (see file page for author and license)`;
  $("pic").alt=e.image?(CREDITS[e.id]?.kind==="cover"?"Cover art for ":"Picture for ")+e.title:"Placeholder freeze-frame for a visual of "+e.title;
  tapeNo();
  $("ttl").textContent=e.title;
  $("date").innerHTML=esc(fmt(e))+(e.precision!=="day"?"<small>(exact day unknown)</small>":"");
  $("cat").innerHTML=`<span class="sw" style="--k:${COL[e.cat]}"></span>${esc(CATS[e.cat])}`;
- $("notes").textContent=e.text||"";
- $("srcs").innerHTML=(e.sources||[]).map(s=>{const S=SRC[s.src];if(!S)return"";let u=S.url;if(/^t=\d+$/.test(s.ref||""))u+=(u.includes("?")?"&":"?")+s.ref;return`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(S.name)}</a>`}).join("");
+ $("notes").textContent=e.text||e.summary||"";
+ showMedia(e);
+ const mo=e.more;$("morebox").hidden=!mo;if(mo){$("more").href=mo.url;$("more").textContent="More: "+(mo.label||"read more")+" \u2197"}
  $("panel").classList.add("open");document.body.classList.add("po");
  try{history.replaceState(null,"","#"+e.id)}catch(_){}
 }
+/* YouTube: a poster with a play button; the player loads only when asked, and stops when the panel closes or changes */
+function showMedia(e){
+ const v=(e.media||[]).find(m=>m.type==="youtube"&&/^[\w-]{11}$/.test(m.id||"")),box=$("vid");box.innerHTML="";$("media").hidden=!v;if(!v)return;
+ $("vcap").textContent=v.kind==="music"?"Listen":"Watch";
+ const b=document.createElement("button");b.id="vplay";b.style.backgroundImage=`url(https://i.ytimg.com/vi/${v.id}/hqdefault.jpg)`;
+ b.innerHTML=`<span>\u25B6 Play ${v.kind==="music"?"the song":"the clip"}</span>`;b.setAttribute("aria-label",`Play on YouTube: ${v.title||e.title}`);
+ b.onclick=()=>{playing=false;syncPlay();box.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0" title="${esc(v.title||e.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`};
+ box.appendChild(b);
+}
 function tapeNo(){if(!sel)return;const vis=EV.filter(shown);$("idx").textContent=`Tape ${vis.indexOf(sel)+1} of ${vis.length}`}
-function closeP(){$("panel").classList.remove("open");document.body.classList.remove("po");sel=null;try{history.replaceState(null,"",location.pathname+location.search)}catch(_){}}
+function closeP(){$("vid").innerHTML="";$("panel").classList.remove("open");document.body.classList.remove("po");sel=null;try{history.replaceState(null,"",location.pathname+location.search)}catch(_){}}
 function step(dir){const vis=EV.filter(shown);if(!vis.length)return;let i=sel?vis.indexOf(sel):-1;
  if(i<0){i=dir>0?vis.findIndex(e=>e.day>day+31):vis.findLastIndex(e=>e.day<day+29);if(i<0)i=dir>0?vis.length-1:0}else i=Math.max(0,Math.min(vis.length-1,i+dir));
  open(vis[i])}

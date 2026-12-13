@@ -1,3 +1,4 @@
 .DS_Store
 _base.html
 _*.html
+tools/enrich/parts/

@@ -12,7 +12,8 @@ Usage
 FILE can be
   .txt   pipe lines: date|cat|title|text[|ref]   (the original 6-field Weird History list also works:
          date|cat|title|text|key|seconds)
-  .json  an array of objects with date, cat, title, text, and optional ref, image, match
+  .json  an array of objects with date, cat, title, text, and optional summary, ref, image, more
+         ({"label", "url"}), media ([{"type": "youtube", "id", "title", "kind"}]), timeline, match
   .csv   the same fields as column headers
 
 How merging works
@@ -20,7 +21,7 @@ How merging works
      otherwise by date (within a tolerance that depends on precision) plus title-word overlap.
   2. Matched: the source is added to the event's provenance list. Each field (date, cat, title, text,
      image) is replaced when the incoming source has a higher quality than the source that last set
-     that field, or when the field is empty. A same-quality source can still sharpen a date from
+     that field, or when the field is empty. Fields: date, cat, title, summary, text, image, more, media. A same-quality source can still sharpen a date from
      month or year precision to a day. Every replacement is kept in the event's history.
   3. Unmatched: a new event is added.
   4. A report of what was added, upgraded, corroborated and in conflict is written to reports/.
@@ -29,7 +30,7 @@ import argparse, csv, datetime as dt, json, os, re, sys, unicodedata
 
 CATS = {"w": "World & politics", "m": "Music", "s": "Film & TV", "p": "Sports",
         "t": "Science & tech", "c": "Crime", "d": "Disasters", "o": "Business & oddities"}
-FIELDS = ["date", "cat", "title", "text", "image"]
+FIELDS = ["date", "cat", "title", "summary", "text", "image", "more", "media"]
 STOP = set("a an the of in on at to for and or is are was were be by with from as its it his her their "
            "into over after first new us u s out up off".split())
 TOL = {"day": 45, "month": 75, "year": 400}
@@ -134,6 +135,7 @@ def main():
     ap.add_argument("--url", default=""); ap.add_argument("--notes", default="")
     ap.add_argument("--quality", type=int, choices=range(1, 6))
     ap.add_argument("--root", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+    ap.add_argument("--timeline", default="1980s", help="timeline id for new events (see data/timelines.json)")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
 
@@ -190,7 +192,9 @@ def main():
                 eid, n = f"{base}-{n}", n + 1
             ids.add(eid)
             e = {"id": eid, "date": r["date"], "precision": r["precision"], "cat": r["cat"],
-                 "title": r["title"], "text": r.get("text", ""), "image": r.get("image") or None,
+                 "title": r["title"], "summary": r.get("summary", ""), "text": r.get("text", ""),
+                 "image": r.get("image") or None, "more": r.get("more") or None, "media": r.get("media") or [],
+                 "timeline": r.get("timeline") or a.timeline,
                  "prov": {f: src["id"] for f in FIELDS if (r.get(f) or None) is not None},
                  "sources": [ref], "history": []}
             events.append(e); by_id[eid] = e; touched.add(eid)

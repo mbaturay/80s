@@ -6,7 +6,7 @@
   "url": "https://www.youtube.com/watch?v=O7-l9IuDLNU",
   "quality": 2,
   "added": "2026-12-11",
-  "notes": "Events taken from the video transcript. Dates as the narration gives them, a few clear slips corrected; ref is the estimated time in the video.",
+  "notes": "Seed list of events (titles, dates, short summaries). Timestamps into the video are no longer kept.",
   "events": 475
  },
  {
@@ -18,5 +18,35 @@
   "added": "2026-12-12",
   "notes": "",
   "events": 59
+ },
+ {
+  "id": "wikipedia",
+  "name": "Wikipedia (articles and pictures)",
+  "kind": "web",
+  "url": "https://en.wikipedia.org",
+  "quality": 4,
+  "added": "2026-12-13",
+  "notes": "Article linked as each event's \"more\" link; lead picture used where no local picture exists.",
+  "events": 470
+ },
+ {
+  "id": "rewind-editorial",
+  "name": "Rewind editorial descriptions",
+  "kind": "editorial",
+  "url": "",
+  "quality": 3,
+  "added": "2026-12-13",
+  "notes": "Short descriptions written for Rewind from the linked Wikipedia articles.",
+  "events": 0
+ },
+ {
+  "id": "youtube",
+  "name": "YouTube (embeddable videos and songs)",
+  "kind": "video",
+  "url": "https://www.youtube.com",
+  "quality": 2,
+  "added": "2026-12-13",
+  "notes": "One embeddable video per event where a fitting one exists: official music videos, trailers, news footage.",
+  "events": 352
  }
 ]

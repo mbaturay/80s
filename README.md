@@ -31,6 +31,20 @@ into `history`. Unmatched records become new events. Then republish index.html +
 475 events from Weird History, "Timeline: The 80s" (quality 2), ingested 2026-12-11.
 Artifact: 1980s time tunnel (slug in project memory).
 
+## Rewind v5: real content (2026-12-13)
+Every event now carries real content; the page no longer links to the seed video or its timestamps.
+Event fields added:
+- `timeline`: which timeline the event belongs to ("1980s"). Timelines are listed in `data/timelines.json`,
+  so new decades or themes can be added as more files and ingested with `tools/ingest.py --timeline <id>`.
+- `summary`: the original one-line note; `text`: a 2-3 sentence description (shown as "What happened").
+- `more`: `{label, url}`, usually the Wikipedia article (a Wikipedia search link when no article fits).
+- `image`: a local file in images/ or a Wikimedia thumbnail URL; `imageCredit`: `{page, site}` file page for remote pictures.
+- `media`: `[{type:"youtube", id, title, kind:"video"|"music"}]`, played in the side panel (youtube-nocookie embed,
+  loaded only when Play is pressed, stopped when the panel closes or changes). All ids were checked to allow embedding.
+Counts: 475 events, 413 pictures, 352 videos or songs, 470 Wikipedia articles.
+Sources added: wikipedia (quality 4), rewind-editorial (3, the descriptions), youtube (2).
+How it was built: tools/enrich/ (media.tsv, texts.txt, apply.py). apply.py has already been applied; do not run it again.
+
 ## Versions
 - 0.01: fixed 45° slice per category, fixed time scale. Frozen copy in versions/0.01 and its own artifact ("1980s time tunnel 0.01").
 - 0.1 (main artifact): visible categories share the full circle (cards glide when filters change); elastic time

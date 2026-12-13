@@ -1,0 +1,10 @@
+[
+ {
+  "id": "1980s",
+  "title": "The 1980s",
+  "start": "1980-01-01",
+  "end": "1989-12-31",
+  "events": "data/events.json",
+  "notes": "Every event carries \"timeline\": \"1980s\". Add a new timeline here and give its events the matching id (tools/ingest.py --timeline)."
+ }
+]
