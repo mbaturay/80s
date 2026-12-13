@@ -394,7 +394,8 @@ function table(){
 const zAt=(T,d)=>{let x=d-DMIN;if(x<0)return T[0]-x*BASE_L;if(x>=NT)return T[NT]-(x-NT)*BASE_L;const i=Math.floor(x),f=x-i;return T[i]+(T[i+1]-T[i])*f};
 const ease=t=>t<.5?2*t*t:1-((2-2*t)**2)/2;
 const zOf=d=>blend>=1?zAt(tabB,d):zAt(tabA,d)+(zAt(tabB,d)-zAt(tabA,d))*ease(blend);
-const lenAt=d=>Math.max(.05,zAt(tabB,d)-zAt(tabB,d+1));
+// move a day position by a distance along the tunnel (forward is positive), so travel speed is even whatever the event density
+const stepZ=(d,dz)=>dayAtZ(zAt(tabB,d)-dz);
 function dayAtZ(z){let lo=0,hi=NT;while(hi-lo>1){const m=(lo+hi)>>1;if(tabB[m]>z)lo=m;else hi=m}const f=(tabB[lo]-z)/((tabB[lo]-tabB[hi])||1);return lo+f+DMIN}
 function placeAll(){
  const V=ORDER.filter(k=>!off.has(k)),W=2*Math.PI/Math.max(1,V.length);
@@ -548,9 +549,13 @@ function syncPlay(){$("play").textContent=playing?"Pause":"Play";$("play").setAt
 let last=performance.now(),tipT=0;
 function frame(now){
  const dt=Math.min(.05,(now-last)/1000);last=now;
- if(playing){target+=ZSPEED*speed*dt/lenAt(target);if(target>=END){target=END;playing=false;syncPlay()}}
+ if(playing){target=stepZ(target,ZSPEED*speed*dt);if(target>=END){target=END;playing=false;syncPlay()}}
  target=clampD(target);
- day+=(target-day)*(reduce?1:1-Math.exp(-dt*3.5));
+ // ease the camera in tunnel distance, not in days: event days are much longer than empty days,
+ // so easing in days made the camera surge and stall each time it passed an event
+ if(reduce)day=target;
+ else if(blend<1)day+=(target-day)*(1-Math.exp(-dt*3.5));
+ else{const zc=zOf(day),zt=zOf(target);day=dayAtZ(zc+(zt-zc)*(1-Math.exp(-dt*3.5)))}
  sway.x+=(sway.tx-sway.x)*Math.min(1,dt*3);sway.y+=(sway.ty-sway.y)*Math.min(1,dt*3);
  if(blend<1){blend=Math.min(1,blend+dt/.9);const t=ease(blend);EV.forEach(e=>{if(e.to)lerpPos(e,t)});live.forEach((m,e)=>{const p=xyz(e.cur);m.position.set(...p);m.lookAt(0,0,p[2]+50)});sceneZ()}
  EV.forEach(e=>{const a=shown(e)?1:0;if(e.alpha!==a)e.alpha=Math.abs(a-e.alpha)<.02?a:e.alpha+(a-e.alpha)*Math.min(1,dt*(reduce?99:4))});
@@ -596,7 +601,7 @@ function bind(){
  gl.addEventListener("pointerdown",e=>{down={x:e.clientX,y:e.clientY};moved=0;gl.setPointerCapture(e.pointerId)});
  gl.addEventListener("pointermove",e=>{
   ptr.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);sway.tx=ptr.x;sway.ty=ptr.y;
-  if(down){const dy=e.clientY-down.y;moved+=Math.abs(dy)+Math.abs(e.clientX-down.x);target=clampD(target-dy*.4/lenAt(target));down={x:e.clientX,y:e.clientY}}
+  if(down){const dy=e.clientY-down.y;moved+=Math.abs(dy)+Math.abs(e.clientX-down.x);target=clampD(stepZ(target,-dy*.4));down={x:e.clientX,y:e.clientY}}
  });
  gl.addEventListener("pointerup",e=>{
   if(down&&moved<8){ptr.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);ray.setFromCamera(ptr,cam);
@@ -604,7 +609,7 @@ function bind(){
   down=null;
  });
  gl.addEventListener("pointerleave",()=>{ptr.set(9,9);sway.tx=sway.ty=0});
- addEventListener("wheel",e=>{if(e.target.closest(".side,#res"))return;e.preventDefault();target=clampD(target+e.deltaY*(e.deltaMode?16:1)*.07/lenAt(target))},{passive:false});
+ addEventListener("wheel",e=>{if(e.target.closest(".side,#res"))return;e.preventDefault();target=clampD(stepZ(target,e.deltaY*(e.deltaMode?16:1)*.07))},{passive:false});
  addEventListener("keydown",e=>{
   if(e.target.matches("input"))return;
   const k=e.key;
