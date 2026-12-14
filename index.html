@@ -68,8 +68,11 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 #load{position:fixed;inset:0;display:grid;place-items:center;text-align:center;background:var(--blue);font:calc(36*var(--px))/1.1 var(--vt);text-transform:uppercase;color:var(--osd);text-shadow:calc(3*var(--px)) calc(3*var(--px)) 0 #000;pointer-events:none;z-index:9}
 /* footer: colour bars + scrubber */
 .foot{position:fixed;left:0;right:0;bottom:0;padding:0 max(2.5vw,calc(16*var(--px))) calc(14*var(--px));display:flex;flex-direction:column;gap:calc(10*var(--px))}
-#chips{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:0;border:calc(3*var(--px)) solid var(--osd);padding:0;overflow:visible}
+#chips{display:grid;grid-template-columns:repeat(10,minmax(0,1fr)) minmax(0,.7fr);gap:0;border:calc(3*var(--px)) solid var(--osd);padding:0;overflow:visible}
 .chip{min-height:calc(60*var(--px));padding:calc(6*var(--px)) calc(8*var(--px));border:0;border-radius:0;background:var(--k);color:var(--kt);font:calc(22*var(--px))/.95 var(--vt);text-transform:uppercase;text-align:left;display:flex;align-items:flex-end}
+.chip.all{--k:#e8e6d8;--kt:#0a0b1a;justify-content:center;align-items:center}
+#chips:not(.picked) .chip.all{background:#e8e6d8}
+#chips.picked .chip.all{background:#1a1b2e;color:#e8e6d8;text-decoration:none;box-shadow:inset 0 0 0 calc(3*var(--px)) #e8e6d8}
 .chip[aria-pressed=false]{background:#1a1b2e;color:#9a9fc4;text-decoration:line-through;box-shadow:inset 0 calc(6*var(--px)) 0 var(--k)}
 .chip:focus-visible{outline-offset:calc(-6*var(--px));box-shadow:inset 0 0 0 calc(3*var(--px)) #0a0b1a;position:relative;z-index:1}
 .chip[aria-pressed=false]:focus-visible{box-shadow:inset 0 calc(6*var(--px)) 0 var(--k),inset 0 0 0 calc(3*var(--px)) #0a0b1a}
@@ -144,6 +147,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
  .top{left:calc(16*var(--px));right:calc(16*var(--px));width:auto}
  #tip{display:none}
  #chips{grid-template-columns:repeat(5,minmax(0,1fr))}
+ #chips .all{grid-column:1/-1;min-height:calc(34*var(--px))}
  .chip{min-height:calc(48*var(--px));font-size:calc(19*var(--px))}
  .side{top:auto;height:56%;width:100%;transform:translateY(102%)}
 }
@@ -168,9 +172,9 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
  </div>
 </div>
 <div id="about" hidden role="dialog" aria-labelledby="aboutH">
- <div class="ttl"><h1 id="aboutH">1980s time tunnel</h1> <span class="ver">rewind v5.8</span></div>
+ <div class="ttl"><h1 id="aboutH">1980s time tunnel</h1> <span class="ver">rewind v5.9</span></div>
  <p id="count"></p>
- <p class="how">Scroll or drag to travel through the decade, or press Play. Click a card to open its story. Arrow keys step from event to event; Esc closes.</p>
+ <p class="how">Scroll or drag to travel through the decade, or press Play. Click a card to open its story. Arrow keys step from event to event; Esc closes. Under the magnifier, pick a category to see only that one, pick more to add them, and All to see everything again.</p>
  <button class="btn" id="aboutX">Close</button>
 </div>
 <div id="mode" hidden></div>
@@ -218,8 +222,14 @@ const fmt=e=>{const p=e.date.split("-");return p.length===3?`${+p[2]} ${MON[p[1]
 const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
 const rng=seed=>()=>((seed=Math.imul(seed^seed>>>15,1|seed)+0x6D2B79F5|0,((seed^seed>>>7)>>>0)%100000)/100000);
 let save={};try{save=JSON.parse(localStorage.getItem("tunnel80")||"{}")}catch(e){}
-const store=()=>{try{localStorage.setItem("tunnel80",JSON.stringify({v:58,off:[...off],speed}))}catch(e){}};
-const off=new Set(save.off||[]);if(!(save.v>=58)){off.add("b");off.add("x")} // births and deaths start switched off
+const store=()=>{try{localStorage.setItem("tunnel80",JSON.stringify({v:59,pick:[...pick],speed}))}catch(e){}};
+/* filters: nothing picked = everything but births and deaths. The first chip you pick shows only that category;
+   each further pick adds one, picking it again removes it, and "All" goes back to everything. */
+const DEF_OFF=["b","x"];
+const pick=new Set(save.v>=59?save.pick||[]:[]),off=new Set();
+function syncOff(){off.clear();for(const k of ORDER)if(pick.size?!pick.has(k):DEF_OFF.includes(k))off.add(k)}
+syncOff();
+function reveal(k){if(!off.has(k))return false;if(!pick.size)for(const c of ORDER)if(!DEF_OFF.includes(c))pick.add(c);pick.add(k);syncOff();store();return true}
 let speed=save.speed||1;
 
 async function getJSON(url,label){
@@ -578,7 +588,8 @@ function scrubBars(){
  lastMonth=-1;
 }
 function chips(){
- $("chips").innerHTML=BARS.map(k=>`<button class="chip" data-k="${k}" aria-pressed="${!off.has(k)}" style="--k:${COL[k]};--kt:${TXT[k]}">${CATS[k]}</button>`).join("");
+ $("chips").innerHTML=BARS.map(k=>`<button class="chip" data-k="${k}" aria-pressed="${!off.has(k)}" style="--k:${COL[k]};--kt:${TXT[k]}">${CATS[k]}</button>`).join("")+`<button class="chip all" data-k="all" aria-pressed="${!pick.size}" title="Show every category except births and deaths">All</button>`;
+ $("chips").classList.toggle("picked",pick.size>0);
 }
 
 /* ---------- panels ---------- */
@@ -744,7 +755,9 @@ function bind(){
  $("speed").onclick=()=>{speed=SP[(SP.indexOf(speed)+1)%SP.length];spl();store()};
  $("close").onclick=closeP;
  $("prev").onclick=()=>step(-1);$("next").onclick=()=>step(1);
- $("chips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.k;off.has(k)?off.delete(k):off.add(k);b.setAttribute("aria-pressed",!off.has(k));store();scrubBars();relayout(false);if(sel&&!shown(sel))closeP()};
+ $("chips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.k;
+  if(k==="all")pick.clear();else if(pick.has(k))pick.delete(k);else pick.add(k);
+  syncOff();store();chips();$("chips").querySelector(`[data-k="${k}"]`).focus();scrubBars();relayout(false);if(sel&&!shown(sel))closeP()};
  const sc=$("scrub");let sd=false;
  const seek=e=>{const r=sc.getBoundingClientRect();target=clampD((e.clientX-r.left)/r.width*DAYS);if(reduce)day=target};
  sc.addEventListener("pointerdown",e=>{sd=true;sc.setPointerCapture(e.pointerId);seek(e)});
@@ -758,11 +771,11 @@ function bind(){
   else if(m.length<10)for(const id in PEOPLE){for(const p of PEOPLE[id])if(p.n.toLowerCase().includes(s)&&!m.some(x=>x.title.startsWith(p.n+" "))){const e=EVID[id];if(e)m.push({...e,title:p.n,ev:e,who:p.n,kind:e.rollup.kind,pd:p.d});if(m.length>=10)break}if(m.length>=10)break}
   res.innerHTML=m.length?m.map(e=>`<li><button data-id="${esc(e.id)}"${e.who?` data-who="${esc(e.who)}"`:""}><span class="dot" style="--k:${COL[e.cat]}"></span>${esc(e.title)}<small>${e.who?(e.kind==="birth"?"Born ":"Died ")+(e.pd?e.pd+" ":"")+esc(fmt(e.ev)):esc(osd(e))}</small></button></li>`).join(""):`<li><small style="padding:8px 10px;display:block">No events match</small></li>`;return m};
  q.addEventListener("input",find);
- q.addEventListener("keydown",e=>{if(e.key==="Enter"){const m=find().map(x=>{if(x.who){hitName=x.who;return x.ev}return x});if(m[0]){if(off.has(m[0].cat)){off.delete(m[0].cat);chips();scrubBars();relayout(true);sceneZ()}open(m[0]);res.innerHTML="";q.blur()}}else if(e.key==="Escape"){q.value="";res.innerHTML=""}});
- res.onclick=e=>{const b=e.target.closest("button");if(!b)return;const ev=EV.find(x=>x.id===b.dataset.id);hitName=b.dataset.who||"";if(off.has(ev.cat)){off.delete(ev.cat);chips();scrubBars();relayout(true);sceneZ()}open(ev);res.innerHTML="";q.value=""};
+ q.addEventListener("keydown",e=>{if(e.key==="Enter"){const m=find().map(x=>{if(x.who){hitName=x.who;return x.ev}return x});if(m[0]){if(reveal(m[0].cat)){chips();scrubBars();relayout(true);sceneZ()}open(m[0]);res.innerHTML="";q.blur()}}else if(e.key==="Escape"){q.value="";res.innerHTML=""}});
+ res.onclick=e=>{const b=e.target.closest("button");if(!b)return;const ev=EV.find(x=>x.id===b.dataset.id);hitName=b.dataset.who||"";if(reveal(ev.cat)){chips();scrubBars();relayout(true);sceneZ()}open(ev);res.innerHTML="";q.value=""};
  addEventListener("hashchange",fromHash);
 }
-function fromHash(){const id=decodeURIComponent(location.hash.slice(1));const e=id&&EV.find(x=>x.id===id);if(e&&e!==sel){if(off.has(e.cat)){off.delete(e.cat);chips();scrubBars();relayout(true);sceneZ()}day=target=dayFor(e);open(e,false)}}
+function fromHash(){const id=decodeURIComponent(location.hash.slice(1));const e=id&&EV.find(x=>x.id===id);if(e&&e!==sel){if(reveal(e.cat)){chips();scrubBars();relayout(true);sceneZ()}day=target=dayFor(e);open(e,false)}}
 
 async function start(data){
  try{

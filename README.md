@@ -116,3 +116,12 @@ under the same license. Pictures keep the license shown on their Wikimedia Commo
 - `data/people.json`: the names behind the roll-ups, loaded only when a roll-up opens or a search runs. Search finds them.
 Older pages under versions/ keep reading `data/events.json`. Edit curated events with `tools/ingest.py` as before, then
 rerun `npm run timeline -- --offline` to rebuild `data/tunnel.json`.
+
+### Step 3: videos (v5.9+)
+`tools/timeline/videos.mjs` then gives cards in `data/tunnel.json` that have no video a YouTube one, when a search finds a
+match under strict rules: #1 songs get the official video, cards about a film get its trailer, TV series their intro,
+deaths a news report, other events a clip whose title names the same year and shares at least two specific keywords.
+Lyric videos, covers, reactions, Shorts and videos that cannot be embedded are never picked. Searches and checks are
+cached in `data/raw/youtube/`, and every pick is listed in `reports/videos.txt` for review. To fix a pick, put
+`{"<card id>": "<video id>"}` (or `null` to remove it) in `tools/timeline/video-overrides.json` and rerun with `--offline`.
+Births and roll-up cards get no video.
