@@ -1,16 +1,16 @@
 Videos: 2976 cards had none, searched 2592 event, 212 song, 4 film, 88 death, 1 tv, 1 game
-  added 1083: 818 event, 190 song, 4 film, 70 death, 1 tv  (0 fetches)
-  cards with a video now: 2146 of 4279
+  added 1139: 845 event, 212 song, 4 film, 76 death, 1 tv, 1 game  (273 fetches)
+  cards with a video now: 2202 of 4279
 
 event  1980-01-01-1980-azores-islands-earthquake
        1980 Azores Islands earthquake
     -> c9JpKHX5fPo  Santa Bárbara - Terceira Island - Azores, After the January 1, 1980 Earthquake (Video by A. Furtado)  [Kanal das Nove - K9 - Jose Correia]
 song   1980-01-05-no-1-please-don-t-go-kc-and-the-sunshine-band
        No. 1: "Please Don't Go", KC And The Sunshine Band
-    -> -_hBXvvTjvM  Please Don't Go  [KC & The Sunshine Band]
+    -> PwrVePMx6t0  KC & The Sunshine Band - Please Don't Go (1979) • TopPop  [TopPop]
 song   1980-01-12-no-1-escape-the-pina-colada-song-rupert-holmes
        No. 1: "Escape (The Pina Colada Song)", Rupert Holmes
-    -> _f1IrtS83EA  Escape (The Pina Colada Song) (Single Version)  [Rupert Holmes - Topic]
+    -> zROIlspgOjM  Rupert Holmes - Escape (The Pina Colada Song) • TopPop  [TopPop]
 song   1980-01-19-no-1-rock-with-you-michael-jackson
        No. 1: "Rock With You", Michael Jackson
     -> 5X-Mrc2l1d0  Michael Jackson - Rock With You (Official Video - Upscaled)  [Michael Jackson]
@@ -37,7 +37,7 @@ event  1980-01-31-the-spanish-embassy-in-guatemala-is-invaded-and-set-on-fire
     -> HFeBZM37gqY  Fire at the Spanish Embassy in Guatemala 1980  [Quetzal Relata]
 song   1980-02-16-no-1-do-that-to-me-one-more-time-captain-tennille
        No. 1: "Do That To Me One More Time", Captain & Tennille
-    -> Z8f4FT2yL1M  Do That To Me One More Time  [Captain & Tennille - Topic]
+    -> z_XfJyrNLRQ  Captain & Tennille - Do That To Me One More Time  - 1979 - HD - HQ (Lossless) Audio  [Popcollection]
 event  1980-02-22-the-us-upset-the-ussr-in-the-olympics
        The US upset the USSR in the Olympics
     -> NuBcvNmsVvs  Men's Ice Hockey - Lake Placid 1980 Winter Olympic Games  [Olympic Games]
@@ -206,6 +206,9 @@ event  1980-09-03-zimbabwe-cuts-ties-with-south-africa
 song   1980-09-06-no-1-upside-down-diana-ross
        No. 1: "Upside Down", Diana Ross
     -> Po0BbGMSX4g  Diana Ross - Upside Down (Official Video)  [DianaRossTV]
+event  1980-09-12-kenan-evren-stages-a-military-coup-in-turkey-it-stops
+       Kenan Evren stages a military coup in Turkey. It stops…
+    -> 08UUp7dbC8I  Turkey's 1980 military coup mastermind Kenan Evren dies  [VideoNews]
 event  1980-09-17-after-weeks-of-strikes-at-the-lenin-shipyard-in-gdansk
        After weeks of strikes at the Lenin Shipyard in Gdańsk…
     -> DYjQt3E-ggg  Gdańsk Shipyard Strike (1980): The 18 Days That Created Solidarity  [Retold in Motion]
@@ -215,6 +218,9 @@ event  1980-09-17-former-nicaraguan-president-anastasio-somoza-debayle-is
 event  1980-09-18-a-fuel-leak-from-a-titan-ii-intercontinental-ballistic
        A fuel leak from a Titan II intercontinental ballistic…
     -> TG8NCX-s-L8  Nuclear Missile Explodes Inside Silo - The Arkansas Titan 2 Incident (1980)  [The Raven's Eye]
+event  1980-09-22-the-command-council-of-iraq-orders-its-army-to-deliver-its
+       The command council of Iraq orders its army to "deliver its…
+    -> Bg2hrjUcqB8  Iran–Iraq War | Intense Frontline Footage of the Conflict That Changed History (1980)  [Frontline by ITN]
 event  1980-09-26-the-mariel-boatlift-in-cuba-officially-ends
        The Mariel boatlift in Cuba officially ends
     -> gwuuAplCSpc  Cuba Mariel Boatlift: Crime Wave (1980’s)  [MOBFAX]
@@ -233,6 +239,9 @@ event  1980-10-14-the-6th-congress-of-the-workers-party-ended
 event  1980-10-18-malcolm-fraser-s-liberal-national-country-coalition
        Malcolm Fraser's Liberal/National Country Coalition…
     -> VxKgJLSDJj0  ABC News coverage of Prime Minister Malcolm Fraser's policy speech for the 1980 federal election  [TheScrubby]
+song   1980-10-25-no-1-woman-in-love-barbra-streisand
+       No. 1: "Woman In Love", Barbra Streisand
+    -> hQLGCX8D-1Y  Barbra Streisand - Woman in Love (Official Audio)  [Barbra Streisand]
 event  1980-10-25-proceedings-on-the-hague-convention-on-the-civil-aspects-of
        Proceedings on the Hague Convention on the Civil Aspects of…
     -> qz5Oq7TbBK4  Principles of the 1980 Hague Convention on Child Abduction  [International Academy of Family Lawyers]
@@ -245,6 +254,12 @@ event  1980-10-31-reza-pahlavi-eldest-son-of-the-shah-of-iran-proclaims
 event  1980-11-03-a-latin-carga-convair-cv-880-crashes-at-simon-bolivar
        A Latin Carga Convair CV-880 crashes at Simón Bolívar…
     -> zzkXegjkZ8A  1980 Latin carga Convair cv-880 crash-crash animation  [Zeytincibaba3D]
+event  1980-11-10-the-nasa-space-probe-voyager-i-makes-its-closest-approach
+       The NASA space probe Voyager I makes its closest approach…
+    -> bn-urn_02zE  On 12 November 1980, NASA's Voyager 1 made its closest approach to Saturn. #SpaceHistory  [History Unboxed]
+event  1980-11-10-the-nasa-space-probe-voyager-i-makes-its-closest-approach-2
+       The NASA space probe Voyager I makes its closest approach…
+    -> bn-urn_02zE  On 12 November 1980, NASA's Voyager 1 made its closest approach to Saturn. #SpaceHistory  [History Unboxed]
 song   1980-11-15-no-1-lady-kenny-rogers
        No. 1: "Lady", Kenny Rogers
     -> 0T1J8JuTtR8  Kenny Rogers - Lady (Audio)  [Kenny Rogers]
@@ -308,6 +323,9 @@ event  1981-02-12-moslem-rebels-attack-a-philippine-army-unit-in-pata-island
 event  1981-02-17-first-papal-visit-of-pope-john-paul-ii-in-the-country
        First papal visit of Pope John Paul II in the country
     -> nAVJ92euxBY  TODAY IN HISTORY - FEBRUARY 18, 1981 | Lorenzo Ruiz was beatified by Pope John Paul II  [Panahon TV]
+event  1981-02-17-pope-john-paul-ii-visits-the-philippines
+       Pope John Paul II visits the Philippines
+    -> dkZz2ybnWu8  Pope John Paul II flying with Philippine Airlines (1981) | AP Archive footage  [PAT - Philippine Aviation Throwback]
 song   1981-02-21-no-1-9-to-5-dolly-parton
        No. 1: "9 To 5", Dolly Parton
     -> UbxUSsFXYo4  Dolly Parton - 9 To 5 (Official Video)  [Dolly Parton]
@@ -356,6 +374,9 @@ event  1981-04-03-after-two-days-the-attempted-coup-d-etat-was-put-down-as
 event  1981-04-03-the-osborne-1-the-first-successful-portable-computer-is
        The Osborne 1, the first successful portable computer, is…
     -> xgd9ZQBAmtM  1981 Osborne Laptop Flashbacks of the first "portable" computer!  [JPMcFly1985 Retro Videos]
+event  1981-04-04-representing-luxembourg
+       Representing Luxembourg
+    -> haO5nHrqbYs  Jean Claude Pascal - C'est peut être pas l'Amérique - Luxembourg - Eurovision Song Contest 1981  [EuroTiggESC]
 event  1981-04-05-hennie-kuiper-wins-tour-of-flanders-cycling-race
        Hennie Kuiper wins Tour of Flanders cycling race
     -> akLzSl37DSc  Hennie Kuiper wins the 1981 Tour of Flanders solo  [Retro Cycling]
@@ -368,6 +389,9 @@ event  1981-04-10-imprisoned-ira-hunger-striker-bobby-sands-is-elected-to
 event  1981-04-11-a-massive-riot-in-brixton
        A massive riot in Brixton
     -> 60v9HmG9anw  April 11, 1981 Brixton riots leave more than 300 people injured  [This Day In History]
+song   1981-04-11-no-1-kiss-on-my-list-daryl-hall-john-oates
+       No. 1: "Kiss On My List", Daryl Hall John Oates
+    -> lsHld-iArOc  Daryl Hall & John Oates - Kiss On My List (Official Video)  [Daryl Hall & John Oates]
 death  1981-04-12-joe-louis-dies
        Joe Louis dies
     -> 2HMFPi0vgCw  THE DEATH OF JOE LOUIS  [Nitrivia Oshawa]
@@ -572,6 +596,9 @@ event  1981-10-27-the-soviet-submarine-s-363-runs-aground-on-the-east-coast
 event  1981-11-03-3-november-former-prime-minister-bulent-ecevit-receives
        3 November – Former prime minister Bülent Ecevit receives…
     -> -c58g1T8QF4  🏛️ The 1981 Crisis: Bülent Ecevit Sentenced to Four Months in Prison  [X Time Epoch]
+song   1981-11-07-no-1-private-eyes-daryl-hall-john-oates
+       No. 1: "Private Eyes", Daryl Hall John Oates
+    -> JsntlJZ9h1U  Daryl Hall & John Oates - Private Eyes (Official HD Video)  [Daryl Hall & John Oates]
 event  1981-11-11-antigua-and-barbuda-joins-the-united-nations
        Antigua and Barbuda joins the United Nations
     -> uoYpEHgMI7I  The anthem 🇦🇬 Antigua and Barbuda 🇦🇬 Independence Day,1st Nov.1981.Independence from United Kingdom  [Larysa Smirnoff]
@@ -632,6 +659,9 @@ event  1982-01-24-the-san-francisco-49ers-defeat-the-cincinnati-bengals-to
 event  1982-01-28-us-army-general-james-l-dozier-is-rescued-by-italian
        US Army General James L. Dozier is rescued by Italian…
     -> jdN8kSoLhg4  The Kidnapping of U.S. Army General James Dozier (February 1, 1982)  [Quentin Melson]
+song   1982-01-30-no-1-i-can-t-go-for-that-no-can-do-daryl-hall-john-oates
+       No. 1: "I Can't Go For That (No Can Do)", Daryl Hall John Oates
+    -> ccenFp_3kq8  Daryl Hall & John Oates - I Can't Go For That (No Can Do) (Official Video)  [Daryl Hall & John Oates]
 event  1982-02-02-the-government-of-syria-attacks-the-town-of-hama
        The government of Syria attacks the town of Hama
     -> HB1ZNOIxdDk  Syria: How the 1982 Hama massacre became a turning point | Joshua Landis | Real Talk  [Middle East Eye]
@@ -641,6 +671,9 @@ event  1982-02-15-the-drilling-rig-ocean-ranger-sinks-during-a-storm-off-the
 event  1982-02-first-reported-cases-of-aids-in-canada
        First reported cases of AIDS in Canada
     -> 0SPa3CKkOcY  In 1982, the first case of AIDS was identified in Stockholm, and with this discovery, everything cha  [Dekkoo]
+death  1982-02-17-lee-strasberg-dies
+       Lee Strasberg dies
+    -> 4DDuWBQmqLc  Lee Strasberg Interviewed About Marilyn Monroe Within 5 Days Of Her Death On August 4th 1962  [Marilyn Monroe Video Archives]
 event  1982-02-19-the-boeing-757-is-flown-for-the-first-time
        The Boeing 757 is flown for the first time
     -> NVvCFdlXg_c  First Flight of the Boeing 757, February 19, 1982 | Boeing Classics  [Boeing Classics]
@@ -710,9 +743,15 @@ event  1982-05-02-the-government-affirmed-its-neutrality-in-the-falklands-war
 event  1982-05-04-twenty-sailors-are-killed-when-the-british-type-42
        Twenty sailors are killed when the British Type 42…
     -> X311emtfWPI  1982: HMS Sheffield Hit by Exocet Missile  [Frontline by ITN]
+song   1982-05-08-no-1-chariots-of-fire-titles-vangelis
+       No. 1: "Chariots Of Fire - Titles", Vangelis
+    -> T8-Uf092OgQ  Vangelis - Chariots Of Fire (official video reworked)  [Oxygene 80]
 song   1982-05-15-no-1-ebony-and-ivory-paul-mccartney-and-stevie-wonder
        No. 1: "Ebony And Ivory", Paul McCartney And Stevie Wonder
     -> AEjhVYXwq9w  Paul McCartney & Stevie Wonder - Ebony and Ivory (Official Music Video, Remastered)  [Good9tTo9t]
+event  1982-05-raid-on-pebble-island
+       Raid on Pebble Island
+    -> tuSXwOKsjdA  SAS Raid - Pebble Island 1982  [Mark Felton Productions]
 event  1982-05-16-the-new-york-islanders-sweep-the-vancouver-canucks-in-four
        The New York Islanders sweep the Vancouver Canucks in four…
     -> Wgt5RKYguaY  1982 NHL Playoffs Film — Islanders vs Canucks | Stanley Cup Final (May 8–16, 1982)  [Mid-Life Crisis Gamer]
@@ -830,6 +869,9 @@ event  1982-08-21-the-first-troops-of-a-multinational-force-lands-in-beirut
 death  1982-08-29-ingrid-bergman-dies
        Ingrid Bergman dies
     -> gDCAfKEgay8  Ingrid Bergman:  News Report of Her Death - August 29, 1982  [Joseph Hewes]
+song   1982-09-04-no-1-abracadabra-the-steve-miller-band
+       No. 1: "Abracadabra", The Steve Miller Band
+    -> tY8B0uQpwZs  Steve Miller Band - Abracadabra (Official Music Video)  [Steve Miller Band]
 event  1982-09-05-johnny-gosch-disappears
        Johnny Gosch disappears
     -> yUDvW23R-m8  The Paperboy Who Never Came Home | Johnny Gosch, West Des Moines 1982  [Vanished in America TV]
@@ -848,6 +890,9 @@ event  1982-09-18-a-lebanese-christian-militia-the-phalange-kill-thousands
 event  1982-09-18-the-funeral-of-princess-grace-of-monaco-takes-place
        The funeral of Princess Grace of Monaco takes place
     -> wZ-Y8AiZg4o  Princess Diana at Princess Grace's Funeral (1982)  [Oztrose]
+song   1982-09-25-no-1-abracadabra-the-steve-miller-band
+       No. 1: "Abracadabra", The Steve Miller Band
+    -> tY8B0uQpwZs  Steve Miller Band - Abracadabra (Official Music Video)  [Steve Miller Band]
 event  1982-10-01-epcot-center-experimental-prototype-community-of-tomorrow
        EPCOT Center (Experimental Prototype Community of Tomorrow)…
     -> ga_U-Urc0lg  Walt Disney World - Epcot Center Grand Opening (1982) [FTD-0408]  [FT Depot]
@@ -856,7 +901,7 @@ event  1982-10-01-sony-and-phillips-launch-the-compact-disc-in-japan
     -> ow1QsJpyUGY  カタログ　ソニー　コンパクトディスクプレーヤー　CDP-101   1982年9月　SONY COMPACT DISC DIGITAL AUDIO  [しょうろぼ]
 song   1982-10-02-no-1-jack-diane-john-cougar
        No. 1: "Jack & Diane", John Cougar
-    -> YLLXhQisdsA  006 - John Cougar - Jack & Diane  [Utility Productions, LLC (@UtilityPro)]
+    -> h04CH9YZcpI  John Mellencamp - Jack & Diane (Official Music Video)  [John Mellencamp]
 event  1982-10-05-tylenol-products-are-recalled-after-bottles-in-chicago
        Tylenol products are recalled after bottles in Chicago…
     -> p0Nt5P0PPgw  The Chicago Tylenol Murders: 7 Deaths, One Unsolved Mystery (1982)  [The Crime Archives]
@@ -866,6 +911,9 @@ event  1982-10-14-u-s-president-ronald-reagan-proclaims-a-war-on-drugs
 event  1982-10-20-during-the-uefa-cup-match-between-fc-spartak-moscow-and-hfc
        During the UEFA Cup match between FC Spartak Moscow and HFC…
     -> LiK02dpL1kw  UEFA Cup 2nd round 2nd leg Haarlem - Spartak Moscow 1-3 (3 November 1982)  [Voetballegends1]
+song   1982-10-30-no-1-who-can-it-be-now-men-at-work
+       No. 1: "Who Can It Be Now?", Men At Work
+    -> SECVGN4Bsgg  Men At Work - Who Can It Be Now? (Official Video)  [Men At Work]
 event  1982-11-01-honda-builds-in-ohio
        Honda builds in Ohio
     -> 8DFFKxV5pZI  Honda Accord Leaves Its Ohio Factory for First Time Since 1982  [auto news]
@@ -929,6 +977,9 @@ event  1982-12-11-swedish-pop-group-abba-make-their-final-public-performance
 event  1982-12-12-sentry-armored-car-heist
        Sentry armored car heist
     -> QC7hBdVeZrw  Sentry Armored Car Heist (1982)  [American History 101]
+song   1982-12-18-no-1-maneater-daryl-hall-john-oates
+       No. 1: "Maneater", Daryl Hall John Oates
+    -> yRYFKcMa_Ek  Daryl Hall & John Oates - Maneater (Official Video)  [Daryl Hall & John Oates]
 event  1982-12-22-a-national-referendum-was-held
        A national referendum was held
     -> DP33W-r8IXA  ලාම්පු  කළගෙඩි සෙල්ලම - 1982 Sri Lankan National Referendum - 1982 ජනමත විචාරණය  [Hasi Bro Lk]
@@ -956,6 +1007,9 @@ event  1983-01-29-panamanian-registered-oil-rig
 event  1983-02-03-prime-minister-of-australia-malcolm-fraser-is-granted-a
        Prime Minister of Australia Malcolm Fraser is granted a…
     -> _7MBKqFw5vc  Prime Minister Malcolm Fraser announcing an early 1983 election that he would lose in a landslide  [TheScrubby]
+song   1983-02-05-no-1-africa-toto
+       No. 1: "Africa", Toto
+    -> FTQbiNvZqaY  Toto - Africa (Official HD Video)  [TOTO]
 event  1983-02-05-the-team-of-a-j-foyt
        The team of A. J. Foyt
     -> GC7fCMzLdfA  Bob Wollek Interviewed at the 1983 Daytona 24 Hours  [Historic Racing News]
@@ -974,6 +1028,9 @@ event  1983-02-13-a-cinema-fire-in-turin-italy-kills-64-people
 event  1983-02-13-the-launching-of-ang-iglesia-ni-cristo-the-first-religious
        The launching of Ang Iglesia ni Cristo the first religious…
     -> svg3it1n9S8  Ang Iglesia Ni Cristo OBB (1983)  [Joshua Jimenez]
+song   1983-02-19-no-1-baby-come-to-me-patti-austin-a-duet-with-james-ingram
+       No. 1: "Baby, Come To Me", Patti Austin A Duet With James Ingram
+    -> fbPb9_KkI9I  Patti Austin feat. James Ingram - Baby, Come To Me (Official Audio)  [Craft Recordings]
 death  1983-02-25-tennessee-williams-dies
        Tennessee Williams dies
     -> EFreJjJGgiw  Famous People Who Died in 1983 | Karen Carpenter, David Niven, Tennessee Williams & More  [StarArchiveHub]
@@ -1049,9 +1106,18 @@ event  1983-06-05-the-second-sudanese-civil-war-begins-in-sudan
 event  1983-06-08-reeve-aleutian-airways-flight-8-loses-one-of-its-propellers
        Reeve Aleutian Airways Flight 8 loses one of its propellers…
     -> 4vJbZCTQIJ4  Reeve Aleutian Airways Flight 8 Incident Footage | 8 June 1983 Anchorage, Alaska  [Air Crash Daily]
+event  1983-06-09-the-1983-cricket-world-cup-is-held-in-england-with-india
+       The 1983 Cricket World Cup is held in England with India…
+    -> HQOfsq_ruGo  India vs West Indies cricket world cup final 1983. 83 movie clip part-1  [Jyotikumar Haldar]
+event  1983-06-13-the-first-worldwide-mobile-telephone-the-motorola-dynatac
+       The first worldwide mobile telephone, the Motorola DynaTAC…
+    -> 9K-Aq2GiTyc  Motorola DynaTAC 8000X (1983) – The Legendary First Mobile Phone! 📱 | Vintage Phone History  [Phone Master]
 tv     1983-06-15-blackadder-begins
        Blackadder begins
     -> mUKdS_oNe9o  Blackadder goes Forth Theme  [Stefanos Fereos]
+event  1983-06-22-emanuela-orlandi-a-15-year-old-vatican-girl-mysteriously
+       Emanuela Orlandi, a 15-year-old Vatican girl, mysteriously…
+    -> 9MmITK0Jq8s  1983: She Left Music Class in Rome and Never Came Home: Emanuela Orlandi  [UNANSWERED MYSTERIES rc]
 event  1983-06-25-india-wins-the-cricket-world-cup
        India wins the Cricket World Cup
     -> HQOfsq_ruGo  India vs West Indies cricket world cup final 1983. 83 movie clip part-1  [Jyotikumar Haldar]
@@ -1073,6 +1139,9 @@ event  1983-07-11-fandi-ahmad-signs-for-fc-groningen
 event  1983-07-11-reading-rainbow-debuts-on-pbs
        Reading Rainbow debuts on PBS
     -> 2GuUVD5Cu10  Reading Rainbow S1 Ep1 Tight Times July 11, 1983, PBS, Premiere Episode Rare Preservation  [The_Back_When_Vibe]
+game   1983-07-15-nintendo-and-sega-enter-the-console-market-with-the
+       Nintendo and Sega enter the console market with the…
+    -> wN-4LVTxcKE  Nintendo Game And Watch - "Pocket Power!" (Commercial, 1983)  [The Museum of Classic Chicago Television (www.FuzzyMemories.TV)]
 event  1983-07-15-nintendo-s-family-computer
        Nintendo's Family Computer
     -> L0q1A08LDMY  Very first Nintendo Family Computer Commercial [1983]  [Satoshi Matrix]
@@ -1082,6 +1151,9 @@ event  1983-07-19-the-first-three-dimensional-reconstruction-of-a-human-head
 event  1983-07-24-the-black-july-anti-tamil-riots-begin-in-sri-lanka
        The Black July anti-Tamil riots begin in Sri Lanka
     -> kZSfxw3VUs0  Black July 1983 – Sri Lanka’s Darkest Hour black july 1983 #srilanka #tamilhistory #civilwar  [HistoryInMinutes]
+event  1983-07-25-thirty-seven-tamil-political-prisoners-at-the-welikada-high
+       Thirty-seven Tamil political prisoners at the Welikada high…
+    -> ot1q4mYZSt0  1983 Black July | Massacre of Tamils | What happened inside Welikada Prison? Testimony of a Survivor  [LANKA FILES]
 event  1983-07-27-eighteen-tamil-political-prisoners-at-the-welikada-high
        Eighteen Tamil political prisoners at the Welikada high…
     -> ot1q4mYZSt0  1983 Black July | Massacre of Tamils | What happened inside Welikada Prison? Testimony of a Survivor  [LANKA FILES]
@@ -1091,6 +1163,9 @@ death  1983-07-29-david-niven-dies
 event  1983-08-04-jean-baptiste-ouedraogo
        Jean-Baptiste Ouédraogo
     -> py3qqmvwB40  4th of August, 1983 - Jean-Baptiste Ouedrago President of Upper Volta is ousted by Thomas Sankara.  [Standard Presenter]
+event  1983-08-14-the-1983-austrian-grand-prix-is-held-at-the-osterreichring
+       The 1983 Austrian Grand Prix is held at the Österreichring
+    -> Azt6KAIiZLM  Alain Prost and Nelson Piquet's Crash - All The Angles | 1983 Dutch Grand Prix  [FORMULA 1]
 event  1983-08-21-former-senator-benigno-aquino-jr-and-ronaldo-galman-are
        Former Senator Benigno Aquino Jr. and Ronaldo Galman are…
     -> eBD4vJS0dPk  Full Airplane interview: Opposition leader Senator Benigno "Ninoy" Aquino Jr. 21 August 1983  [Jim Laurie]
@@ -1148,6 +1223,9 @@ event  1983-10-23-the-u-s-marines-corps-barracks-in-beirut-is-hit-by-a-truck
 event  1983-10-25-invasion-of-grenada-by-united-states-troops-at-the-behest
        Invasion of Grenada by United States troops at the behest…
     -> P6Iq54gq7dQ  Invasion of Grenada 1983: Why America Sent Troops to a Caribbean Island | Operation Urgent Fury  [Untold Tales of History]
+song   1983-10-29-no-1-islands-in-the-stream-kenny-rogers-duet-with-dolly-part
+       No. 1: "Islands In The Stream", Kenny Rogers Duet With Dolly Parton
+    -> UaNGtgYwSsU  Dolly Parton, Kenny Rogers - Islands In the Stream (Official Audio)  [Dolly Parton]
 event  1983-11-07-a-bomb-explodes-inside-the-united-states-capitol-no-one-is
        A bomb explodes inside the United States Capitol. No one is…
     -> Hh5nZ1_X5D4  Who Bombed the US Senate? | The 1983 Capitol Bombing  [The Terrorism Archive]
@@ -1205,6 +1283,9 @@ event  1984-01-28-tropical-storm-domoina-makes-landfall-in-southern-mozambique
 event  1984-02-03-sts-41-b-is-launched-using-space-shuttle-challenger
        STS-41-B is launched using Space Shuttle Challenger
     -> jTvZ_d2f-oI  NASA SPACE SHUTTLE CHALLENGER FLIGHT STS-41-B LAUNCH REPORT   FEBRUARY, 1984  GG49395  [PeriscopeFilm]
+event  1984-02-08-american-vice-president-george-h-w-bush-begins-a-two-day
+       American Vice President George H. W. Bush begins a two-day…
+    -> BuqxjrNesXc  1984 John Warner/Vice President George Bush in Williamsburg WAVY Archive  [WAVY TV 10]
 death  1984-02-09-yuri-andropov-dies
        Yuri Andropov dies
     -> vEQnnFfpTjM  CBS Evening News - 1984-02-10 - Andropov death  [Andrew Norcross]
@@ -1232,6 +1313,9 @@ event  1984-03-29-germany-in-the-eurovision-song-contest-1984
 event  1984-03-29-the-baltimore-colts-load-their-possessions-onto-fifteen
        The Baltimore Colts load their possessions onto fifteen…
     -> W7ttyXJ5Zo8  The 15 Mayflower Trucks That Stole an NFL Team Overnight in 1984.  [Baltimore Maryland Uncovered]
+song   1984-03-31-no-1-footloose-kenny-loggins
+       No. 1: "Footloose", Kenny Loggins
+    -> ltrMfT4Qz5Y  Kenny Loggins - Footloose (Official Video)  [Kenny Loggins]
 film   1984-04-01-the-6-million-tip
        The $6 million tip
     -> 8ZAfzdzZqRA  It Could Happen to You 1994 Movie Trailer (Bridget Fonda, Nicolas Cage, Rosie Perez)  [CappaZack]
@@ -1330,7 +1414,7 @@ death  1984-08-05-richard-burton-dies
     -> ik0oyjAFJII  Richard Burton's Funeral - BBC News (1984)  [WALES in the MOVIES]
 song   1984-08-11-no-1-ghostbusters-ray-parker-jr
        No. 1: "Ghostbusters", Ray Parker Jr.
-    -> TaV1r341wYk  Ghostbusters  [Ray Parker Jr. - Topic]
+    -> Y_-lbtXhOJQ  Ray Parker Jr. - Ghostbusters - Iris Face Remaster  [Nepo remaster]
 event  1984-08-12-an-infamous-brawl-takes-place-at-the-atlanta-fulton-county
        An infamous brawl takes place at the Atlanta-Fulton County…
     -> vm0F1BD8Qug  Crazy Brawl Atlanta Braves vs San Diego Padres 1984  [J.D. Drummond]
@@ -1394,6 +1478,9 @@ event  1984-12-01-nasa-conducts-the-controlled-impact-demonstration
 event  1984-12-02-bob-hawke-s-labor-government-is-re-elected-with-a-reduced
        Bob Hawke's Labor government is re-elected with a reduced…
     -> ntwRSoTqiAA  Prime Minister Bob Hawke and Opposition Leader Andrew Peacock voting in the 1984 federal election  [TheScrubby]
+song   1984-12-08-no-1-out-of-touch-daryl-hall-john-oates
+       No. 1: "Out Of Touch", Daryl Hall John Oates
+    -> D00M2KZH1J0  Daryl Hall & John Oates - Out Of Touch (Official HD Video)  [Daryl Hall & John Oates]
 event  1984-12-20-disappearance-of-jonelle-matthews-from-greeley
        Disappearance of Jonelle Matthews from Greeley
     -> CSX05swNZnU  Jonelle Matthews 1984, Colorado  [StorySprig]
@@ -1432,7 +1519,7 @@ event  1985-02-16-israel-begins-withdrawing-troops-from-lebanon
     -> LJF0GNQR9GE  Lebanon | Israel | Conflict |The Iron Fist | TV Eye | 1985  [ThamesTv]
 song   1985-02-16-no-1-careless-whisper-wham-featuring-george-michael
        No. 1: "Careless Whisper", Wham! Featuring George Michael
-    -> dODb9vQnvMk  Wham -- Careless whisper  [infotabasco]
+    -> izGwDsrQ1eQ  George Michael - Careless Whisper (Official Video)  [George Michael]
 event  1985-02-19-china-airlines-flight-006-experiences-an-aircraft-upset
        China Airlines Flight 006 experiences an aircraft upset…
     -> 1gotTJlXMQc  China Airlines Flight 006, February 19, 1985  [The History Guy: History Deserves to Be Remembered]
@@ -1592,12 +1679,18 @@ event  1985-08-14-the-accomarca-massacre-takes-place-in-ayacucho-peru
 event  1985-08-17-the-1985-86-hormel-strike-begins-in-austin-minnesota
        The 1985–86 Hormel strike begins in Austin, Minnesota
     -> 8CJjdPyvsYw  Behind the curtain: "Spamtown, USA" revisits 1985 Hormel strike  [ABC 6 News - KAAL TV]
+event  1985-08-22-british-airtours-flight-28m-suffers-an-engine-fire-during
+       British Airtours Flight 28M suffers an engine fire during…
+    -> yu5plqjVVt4  British Airtours Flight 28M 1985 — The Right Call That Killed 55  [AVERTED]
 song   1985-08-24-no-1-the-power-of-love-huey-lewis-the-news
        No. 1: "The Power Of Love", Huey Lewis & The News
     -> wBl2QGAIx1s  Huey Lewis & The News - The Power Of Love (Official Music Video)  [hueylewisofficial]
 event  1985-08-25-22-september-the-indian-cricket-team-tours-in-sri-lanka
        22 September – The Indian cricket team tours in Sri Lanka
     -> X0lpAzc4wmY  Sri Lanka Vs India Cricket match - 1985  [GFU Sri Lanka]
+event  1985-08-27-major-general-muhammadu-buhari
+       Major General Muhammadu Buhari
+    -> NUIbp9qUyf4  The Night Babangida BETRAYED Buhari | Nigeria's 1985 Palace Coup  [ADIZA BABA]
 event  1985-09-06-midwest-express-airlines-flight-105-crashes-near-milwaukee
        Midwest Express Airlines Flight 105 crashes near Milwaukee…
     -> DkXBM10shs8  Midwest Express Airlines Flight 105 Crash 1985 News Report  [80's TV & Found Footage!]
@@ -1673,6 +1766,9 @@ event  1985-10-29-major-general-samuel-k-doe-is-announced-as-the-winner-of
 event  1985-10-30-space-shuttle-challenger-lifts-off-for-mission-sts-61-a
        Space Shuttle Challenger lifts off for mission STS-61-A
     -> p67jr0fLEk8  STS-51-F Space Shuttle Challenger Launch Abort (July 12, 1985)  [AstroZane97]
+song   1985-11-02-no-1-part-time-lover-stevie-wonder
+       No. 1: "Part-Time Lover", Stevie Wonder
+    -> 74mL5f7tr5w  Stevie Wonder - Part Time Lover Official Video  [Video hits]
 event  1985-11-06-leftist-guerrillas-of-the-19th-of-april-movement-seize
        Leftist guerrillas of the 19th of April Movement seize…
     -> f3JbSXlXBe4  Guerrillas seize Colombia's Palace of Justice — November 6, 1985  [Today In History]
@@ -1691,6 +1787,9 @@ event  1985-11-18-the-first-comic-of-calvin-and-hobbes-is-published-in-ten
 event  1985-11-19-the-memali-incident-took-place-in-the-remote-village-of
        The Memali Incident took place in the remote village of…
     -> hbIbajmiquk  #PUSTAKAFAKTA: PERISTIWA MEMALI 1985 | PERISTIWA PAHIT DI BALING KEDAH  [PUSTAKA FAKTA]
+event  1985-11-23-egyptair-flight-648-was-hijacked-by-the-palestinian
+       EgyptAir Flight 648 was hijacked by the Palestinian…
+    -> Y_HjM1TlbvA  11/26/1985 NBC News Digest EgyptAir Flight 648 Update  [ewjxn]
 event  1985-11-23-gunmen-hijack-egyptair-flight-648-en-route-from-athens-to
        Gunmen hijack EgyptAir Flight 648 en route from Athens to…
     -> BlyJrvF1N80  Hijacking of EgyptAir Flight 648 (1985) — Malta Massacre  [HFY STORIES  creators ]
@@ -1790,6 +1889,9 @@ song   1986-03-01-no-1-kyrie-mr-mister
 event  1986-03-05-president-aquino-frees-four-suspected-communist-leaders
        President Aquino frees four suspected communist leaders
     -> doMGwm5EOjI  CORY AQUINO CALLS ON MARCOS TO RESIGN DURING EDSA REVOLUTION | February 1986 - Philippine History  [DemokrasyaTV]
+event  1986-03-07-divers-from-the-uss-preserver-locate-the-crew-cabin-of
+       Divers from the USS Preserver locate the crew cabin of…
+    -> DZo8wurTs2g  Navy Divers Off Florida Found Challenger's Crew Cabin in 1986 — Someone Turned On the Pilot's Air  [Evelyn Lehnen]
 event  1986-03-08-the-japanese-suisei-probe-flies-by-halley-s-comet
        The Japanese Suisei probe flies by Halley's Comet
     -> WzMm4Y03RQI  What NASA Found Inside Halley's Comet in 1986  [Survive The Solar System]
@@ -1817,6 +1919,12 @@ event  1986-03-halley-s-comet-reaches-the-closest-point-to-the-earth
 event  1986-03-21-debi-thomas-becomes-the-first-african-american-to-win-the
        Debi Thomas becomes the first African American to win the…
     -> uXEh6y1UWiI  Debi Thomas Wins U.S. National Figure Skating Championship: February 8, 1986  [theGrio]
+song   1986-03-22-no-1-these-dreams-heart
+       No. 1: "These Dreams", Heart
+    -> 41P8UxneDJE  Heart - These Dreams (Official Music Video)  [Heart]
+event  1986-03-24-the-58th-academy-awards-are-held-in-los-angeles
+       The 58th Academy Awards are held in Los Angeles
+    -> PbX11604bZQ  Out of Africa Wins Best Picture: 1986 Oscars  [Oscars]
 event  1986-03-26-an-article-in-the-new-york-times-charges-that-kurt-waldheim
        An article in The New York Times charges that Kurt Waldheim
     -> R97kxi1InWc  WNBC: Kurt Waldheim was listed by the UN War Crimes Commission as wanted for murder, March 23, 1986  [Karina]
@@ -1847,6 +1955,9 @@ event  1986-04-15-at-least-15-people-die-after-united-states-planes-bomb
 song   1986-04-19-no-1-kiss-prince-and-the-revolution
        No. 1: "Kiss", Prince And The Revolution
     -> H9tEvfIsDyo  Prince and the Revolution - Kiss (Official Music Video)  [Prince]
+death  1986-04-24-wallis-simpson-dies
+       Wallis Simpson dies
+    -> jmVW-ccH7P0  ITN report on death of Duchess of Windsor (Wallis Simpson), 24 April 1986  [MarkPBerne]
 event  1986-04-29-an-assembly-of-sikhs
        An assembly of Sikhs
     -> nHNarGiGsr8  Sarbat Khalsa Khalistan Declaration Of Independence 1986 Part 2  [sarpanch247]
@@ -1892,6 +2003,9 @@ event  1986-05-25-the-1986-colombian-presidential-election-is-held
 event  1986-05-26-swedish-rock-band-europe-releases-its-third-studio-album
        Swedish rock band Europe releases its third studio album
     -> OS-StblN9IQ  Europe - The Final Countdown (Album Version Countdown Mixx) (1986)  [Filipe Colebrooke]
+song   1986-06-07-no-1-live-to-tell-madonna
+       No. 1: "Live To Tell", Madonna
+    -> qrlytbdWpt0  Live to Tell  [Madonna]
 event  1986-06-08-waldheim-elected-in-austria
        Waldheim elected in Austria
     -> R97kxi1InWc  WNBC: Kurt Waldheim was listed by the UN War Crimes Commission as wanted for murder, March 23, 1986  [Karina]
@@ -2027,6 +2141,9 @@ song   1986-10-25-no-1-true-colors-cyndi-lauper
 event  1986-10-26-the-state-funeral-of-president-samora-machel-of-mozambique
        The state funeral of President Samora Machel of Mozambique…
     -> 6cEg-FHEQ9U  ANC leadership at the funeral of President Samora Machel, October 1986.   [Unfiltered History SA]
+event  1986-10-27-the-british-government-suddenly-deregulates-financial-market
+       The British government suddenly deregulates financial markets
+    -> T6CRVsu6OW4  The UK’s Financial Deregulation Explained | Big Bang 1986 & Its Lasting Impact  [Finstory]
 event  1986-10-27-the-new-york-mets-win-4-games-to-3-in-the-1986-world-series
        The New York Mets win 4 games to 3 in the 1986 World Series…
     -> oLHidTxSbVw  1986 World Series Game 7 Highlights  [New York Mets]
@@ -2084,6 +2201,9 @@ event  1986-12-23-rutan-voyager-completes-the-first-nonstop-circumnavigation
 event  1986-12-23-voyager-piloted-by-dick-rutan-and-jeana-yeager-lands-at
        Voyager, piloted by Dick Rutan and Jeana Yeager, lands at…
     -> 3raieJlw8bQ  Rutan Voyager takes off for round the world trip, with Dick Rutan and Jeana Yeager - 14 Dec 1986  [MechDesignTV]
+death  1986-12-26-elsa-lanchester-dies
+       Elsa Lanchester dies
+    -> GH-3pexOmnU  A Tribute to Elsa Lanchester  [Comic Book and Movie Reviews (Reborn)]
 death  1986-12-29-andrei-tarkovsky-dies
        Andrei Tarkovsky dies
     -> aMb5YGQ_TUQ  Andrei Tarkovsky's Funeral | One Day in the Life of Andrei Arsenevich (2000)  [Guillaume-en-Égypte]
@@ -2102,6 +2222,9 @@ event  1987-01-06-iran-contra-investigation
 event  1987-01-16-leon-febres-cordero
        León Febres Cordero
     -> d2bWpN3HXB4  Secuestro del Presidente de Ecuador León Febres-Cordero 1987  [Guillermo Perez Verduzco]
+song   1987-01-17-no-1-shake-you-down-gregory-abbott
+       No. 1: "Shake You Down", Gregory Abbott
+    -> WDiEiXHMtxQ  Gregory Abbott   Shake You Down Official Video  [Gaslightening]
 event  1987-01-20-terry-waite-the-special-envoy-of-the-archbishop-of
        Terry Waite, the special envoy of the Archbishop of…
     -> BT9WgEN4Jl0  Terry Waite Arrives in Lebanon - 1987 | Today In History | 12 Jan 19  [AP Archive]
@@ -2110,7 +2233,7 @@ event  1987-01-24-about-20-000-protestors-march-in-a-civil-rights
     -> 8PLCinF8p0A  11Alive coverage of the 1987 racial justice march in Forsyth County  [11Alive]
 song   1987-01-24-no-1-at-this-moment-billy-vera-the-beaters
        No. 1: "At This Moment", Billy Vera & The Beaters
-    -> UauWMguMlvY  At This Moment  [The Billy Vera Story - Topic]
+    -> LO01sRRLKkk  Billy Vera - At This Moment at The Wiltern Theater 1988  [Billy Vera]
 event  1987-02-02-after-the-1986-people-power-revolution-the-philippines
        After the 1986 People Power Revolution, the Philippines…
     -> 5ksBoJRiKzY  [Today in History] 2 February 1987 – Philippines Enacts New Constitution  [Qrio]
@@ -2156,6 +2279,9 @@ event  1987-03-18-a-marathon-session-of-the-american-physical-society-s
 song   1987-03-21-no-1-lean-on-me-club-nouveau
        No. 1: "Lean On Me", Club Nouveau
     -> qs_pHdjb6bo  Club Nouveau - Lean On Me Official Video HD  [Club Nouveau]
+event  1987-03-29-the-world-wrestling-federation-later-wwe-produces
+       The World Wrestling Federation (later WWE) produces…
+    -> i40u6kvXpss  Wrestlemania III at the Silverdome Commercial (1987)  [Ryan Van Dusen]
 event  1987-03-30-the-59th-academy-awards-take-place-in-los-angeles
        The 59th Academy Awards take place in Los Angeles
     -> kezSTBDgQig  Platoon Wins Best Motion Picture Drama - Golden Globes 1987  [Awards Show Network]
@@ -2168,6 +2294,9 @@ event  1987-04-05-i-90-bridge-collapse-near-fort-hunter-leaves-10-people
 song   1987-04-18-no-1-i-knew-you-were-waiting-for-me-aretha-franklin-george-m
        No. 1: "I Knew You Were Waiting (For Me)", Aretha Franklin & George Michael
     -> fDxzQJaA228  George Michael, Aretha Franklin - I Knew You Were Waiting (For Me) (Official Video)  [George Michael]
+event  1987-04-19-last-wild-condor-captured
+       Last wild condor captured
+    -> 7E9jCmzVRBs  What Happened After Every Wild California Condor Was Captured in 1987 — All 27 of Them  [AMERICAN WILDLAND]
 event  1987-04-21-in-colombo-sri-lanka-the-central-bus-station-bombing
        In Colombo, Sri Lanka, the Central Bus Station Bombing…
     -> zyAesxOoEAQ  1987 | Colombo Bus Station Bombing | The Deadly Attack in Sri Lanka  [From Archive]
@@ -2183,6 +2312,9 @@ song   1987-05-02-no-1-i-just-died-in-your-arms-cutting-crew
 event  1987-05-03-a-crash-by-bobby-allison-at-the-talladega-superspeedway
        A crash by Bobby Allison at the Talladega Superspeedway
     -> bLaDYv7oO7g  How Bobby Allison's 1987 Horrific Talladega Crash Led To Birth Of Restrictor Plate Races  [Techbotics]
+event  1987-05-05-start-of-congressional-televised-hearings-in-the-united-stat
+       Start of Congressional televised hearings in the United States
+    -> iOlVfoBouus  President Reagan's television address on the Iran-Contra Affair - 1987  [US National Archives]
 event  1987-05-08-the-sas-kills-eight-provisional-irish-republican-army
        The SAS kills eight Provisional Irish Republican Army…
     -> YMitdH8D2mo  SAS ambush IRA unit killing 8 and civilian - Loughgall, May 1987  [Northern Ireland Troubles Archive]
@@ -2341,7 +2473,7 @@ event  1987-09-25-fijian-governor-general-penaia-ganilau-is-overthrown-in-a
     -> M2V8YfMw3Ak  Colonel Sitiveni Rabuka Announces Fiji’s Second Coup — Rare Archival Radio Audio | 25 September 1987  [Fiji History Channel ]
 song   1987-09-26-no-1-didn-t-we-almost-have-it-all-whitney-houston
        No. 1: "Didn't We Almost Have It All", Whitney Houston
-    -> dzBhGheAIYo  Whitney Houston - Didn't We Almost Have It All (HD Tribute Music Video)  [Groovnic Records ]
+    -> i_4PlM85NJo  Whitney Houston - Didn't We Almost Have It All (Official Live Video)  [Whitney Houston]
 event  1987-10-03-the-canada-united-states-free-trade-agreement-is-reached
        The Canada–United States Free Trade Agreement is reached…
     -> jHglkGlZtSA  President Reagan's Remarks at Briefing on the Canada-US Free Trade Agreement on November 4, 1987  [Reagan Library]
@@ -2417,8 +2549,14 @@ event  1987-11-07-the-soviet-union-celebrates-the-70th-anniversary-of-the
 event  1987-11-15-in-brasov-romania-workers-rebel-against-the-communist
        In Brașov, Romania, workers rebel against the communist…
     -> OPeVdzXBdtg  The 1987 Brașov Revolt: The workers who defied the regime  [BrainBites Romania]
+song   1987-11-21-no-1-mony-mony-billy-idol
+       No. 1: "Mony Mony", Billy Idol
+    -> ZF6JZsOv5BM  Billy Idol : Mony Mony (1981) (Official Music Video) (HD)  [j par]
 event  1987-11-22-max-headroom-broadcast-signal-intrusion
        Max Headroom broadcast signal intrusion
+    -> dBOhFGmbSIs  News reports on 1987 Max Headroom tv broadcast signal intrusion (the “Max Headroom Incident”)  [vson8]
+event  1987-11-22-the-max-headroom-signal-hijacking-incident-takes-place
+       The Max Headroom signal hijacking incident takes place
     -> dBOhFGmbSIs  News reports on 1987 Max Headroom tv broadcast signal intrusion (the “Max Headroom Incident”)  [vson8]
 event  1987-11-25-typhoon-nina-pummels-the-philippines-with-category-5-winds
        Typhoon Nina pummels the Philippines with category 5 winds…
@@ -2429,6 +2567,9 @@ song   1987-11-28-no-1-i-ve-had-the-time-of-my-life-bill-medley-jennifer-warne
 event  1987-11-29-korean-air-858-bombed
        Korean Air 858 bombed
     -> vMpHaw2TJsM  [Peace & Prosperity] Explosion of Korean Air Flight 858 in 1987  [Arirang TV]
+death  1987-12-01-james-baldwin-dies
+       James Baldwin dies
+    -> szvYIhJdY94  Amiri Baraka speaks at James Baldwin's Funeral (1987)  [fattonyrap]
 song   1987-12-05-no-1-heaven-is-a-place-on-earth-belinda-carlisle
        No. 1: "Heaven Is A Place On Earth", Belinda Carlisle
     -> j2F4INQFjEI  Belinda Carlisle - Heaven Is A Place On Earth (Official Music Video) (4K Remaster)  [Belinda Carlisle]
@@ -2477,6 +2618,9 @@ song   1988-01-23-no-1-the-way-you-make-me-feel-michael-jackson
 song   1988-01-30-no-1-need-you-tonight-inxs
        No. 1: "Need You Tonight", INXS
     -> F93ywiGMDnQ  INXS - Need You Tonight (Official Music Video)  [INXS]
+event  1988-01-31-doug-williams-becomes-the-first-african-american
+       Doug Williams becomes the first African American…
+    -> vBL0QWaFba8  QB Doug Williams, Grambling Alum Washington Redskins vs. Denver Broncos Super Bowl XXII Jan 30, 1988  [HBCU History]
 song   1988-02-06-no-1-could-ve-been-tiffany
        No. 1: "Could've Been", Tiffany
     -> sDZzlmGkb18  Tiffany - Could've Been  [Tiffany]
@@ -2492,6 +2636,9 @@ event  1988-02-17-a-bomb-explodes-outside-the-first-national-bank-in-oshakati
 song   1988-02-20-no-1-seasons-change-expose
        No. 1: "Seasons Change", Expose
     -> Yqk6y5Hmy9s  Exposé - Seasons Change (Official Video)  [ExposeOnline]
+event  1988-02-24-hustler-v-falwell
+       Hustler v. Falwell
+    -> NVo1QzdM9SY  Hustler Magazine, Inc. v. Falwell (1988) Overview | LSData Case Brief Video Summary  [Law School Data]
 song   1988-02-27-no-1-father-figure-george-michael
        No. 1: "Father Figure", George Michael
     -> m_9hfHvQSNo  George Michael - Father Figure (Official Video)  [George Michael]
@@ -2573,6 +2720,9 @@ song   1988-05-07-no-1-wishing-well-terence-trent-d-arby
 death  1988-05-08-robert-a-heinlein-dies
        Robert A. Heinlein dies
     -> qJcPBwtIE4k  Robert.A.Heinlein.Tribute  [ultasc]
+death  1988-05-13-chet-baker-dies
+       Chet Baker dies
+    -> 1pb3XzBqyHk  The Death of Chet Baker (2009)  [Horror Special Features]
 event  1988-05-14-carrollton-bus-crash
        Carrollton bus crash
     -> oGGLlxklUUU  Prosecutor says 1988 Carrollton bus crash strengthened drunk driving laws  [WHAS11]
@@ -2717,6 +2867,9 @@ event  1988-09-17-the-1988-summer-olympics-are-held-in-seoul-south-korea
 event  1988-09-18-the-8888-uprising-in-myanmar-comes-to-an-end
        The 8888 Uprising in Myanmar comes to an end
     -> lhKV85auL7A  The Forgotten Uprising.  In August 1988, Myanmar was shaken by what became known as the 8888 Uprisin  [Null District]
+song   1988-09-24-no-1-don-t-worry-be-happy-from-cocktail-bobby-mcferrin
+       No. 1: "Don't Worry, Be Happy (From "Cocktail")", Bobby McFerrin
+    -> d-diB65scQU  Bobby McFerrin - Don't Worry Be Happy (Official Music Video)  [The Real Bobby McFerrin]
 event  1988-09-27-the-national-league-for-democracy-is-formed-by-aung-san-suu
        The National League for Democracy is formed by Aung San Suu…
     -> gJV7fw577wk  Daw Aung San Suu Kyi's firt ever public speech 1988  [DVB TV News]
@@ -2753,6 +2906,9 @@ event  1988-10-26-steaua-plays-against-spartak-moscow
 event  1988-10-27-ronald-reagan-suspends-construction-of-the-new-u-s-embassy
        Ronald Reagan suspends construction of the new U.S. Embassy…
     -> brqvNhTem5A  27th October 1988: Ronald Reagan halts construction of the Moscow embassy  [HistoryPod]
+song   1988-11-05-no-1-kokomo-from-cocktail-the-beach-boys
+       No. 1: "Kokomo (From"Cocktail" )", The Beach Boys
+    -> Ke1Us_3qfkg  The Beach Boys - Kokomo (Official Video), Full HD (Digitally Remastered and Upscaled)  [Enhanced Music Videos]
 event  1988-11-07-the-tower-of-power-transmitter-was-inaugurated-by-president
        The Tower of Power transmitter was inaugurated by President…
     -> ELWoZYQY0xw  GMA Tower Of Power Station ID (1988-89)  [DanteBrooklynAvenue]
@@ -2819,6 +2975,9 @@ event  1989-01-11-the-lexus-and-infiniti-luxury-car-brands-are-launched-at
 song   1989-01-14-no-1-my-prerogative-bobby-brown
        No. 1: "My Prerogative", Bobby Brown
     -> SbwSVatg25Y  Bobby Brown - My Prerogative (Official Music Video)  [The R&B Love Song [PartyMix]]
+song   1989-01-21-no-1-two-hearts-phil-collins
+       No. 1: "Two Hearts", Phil Collins
+    -> SidxJz94Svs  Phil Collins - Two Hearts (Official Music Video)  [Phil Collins]
 event  1989-01-30-the-american-embassy-in-kabul-afghanistan-is-closed
        The American embassy in Kabul, Afghanistan is closed
     -> 8699HdOKti8  Kabul under siege | Afghanistan | Taliban | This Week | 1989  [ThamesTv]
@@ -2918,6 +3077,9 @@ event  1989-04-15-upon-hu-yaobang-s-death
 event  1989-04-19-central-park-jogger-case
        Central Park jogger case
     -> d2kYUctawvg  1989 Central Park jogger rape case causes frenzy in media  [ABC News]
+death  1989-04-19-daphne-du-maurier-dies
+       Daphne du Maurier dies
+    -> isKLKQrPpO4  April 19, 1989: Death Anniversary of Daphne du Maurier  [Kalenderblatt]
 event  1989-04-19-trisha-meili-is-seriously-assaulted-and-raped-whilst
        Trisha Meili is seriously assaulted and raped whilst…
     -> d2kYUctawvg  1989 Central Park jogger rape case causes frenzy in media  [ABC News]
@@ -3014,6 +3176,9 @@ event  1989-06-04-in-the-1989-iranian-supreme-leader-election-ali-khamenei
 event  1989-06-04-solidarity-s-victory-in-the-1989-polish-legislative
        Solidarity's victory in the 1989 Polish legislative…
     -> zxwe2DfDR6M  Solidarity victory in Polish elections: 1989  [Richard Stilliard]
+event  1989-06-04-the-1989-tiananmen-square-protests-are-suppressed-in
+       The 1989 Tiananmen Square protests are suppressed in…
+    -> S3RzKKfNkTk  Tiananmen Square: What happened in the protests of 1989? - BBC News  [BBC News]
 song   1989-06-10-no-1-wind-beneath-my-wings-from-beaches-bette-midler
        No. 1: "Wind Beneath My Wings (From "Beaches")", Bette Midler
     -> 0iAzMRKFX3c  Bette Midler - Wind Beneath My Wings (Official Music Video)  [RHINO]
@@ -3080,6 +3245,9 @@ event  1989-08-07-u-s-congressman-mickey-leland-d-tx-and-15-others-die-in
 event  1989-08-08-prime-minister-of-new-zealand-david-lange-resigns-for
        Prime Minister of New Zealand David Lange resigns for…
     -> py6KIkJLmSU  News New Zealand update 1989 David Lange resignation  [Realgroovy24]
+event  1989-08-09-the-financial-institutions-reform
+       The Financial Institutions Reform
+    -> zuD6u2QWPdA  Financial Institutions Reform, Recovery, and Enforcement Act of 1989  [Audiopedia]
 song   1989-08-12-no-1-right-here-waiting-richard-marx
        No. 1: "Right Here Waiting", Richard Marx
     -> S_E2EHVxNAE  Richard Marx - Right Here Waiting (Official Music Video)  [Richard Marx]

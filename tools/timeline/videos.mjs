@@ -63,7 +63,8 @@ async function search(q) {
         }
         for (const k in o) walk(o[k]);
       })(JSON.parse(m[1]));
-      fs.writeFileSync(f, JSON.stringify({ q, r: out }));
+      if (!out.length && t < 2) { await sleep(5000); continue; } // an empty page is usually a hiccup: retry, and never cache it
+      if (out.length) fs.writeFileSync(f, JSON.stringify({ q, r: out }));
       return out;
     } catch { await sleep(10000); }
   }
@@ -127,11 +128,14 @@ function plan(e) {
   return event(e, y, w);
 }
 function song(title, artist) {
-  const main = artist.split(/\s+(?:and|&|featuring|feat\.?|with|x)\s+|,\s*/i)[0];
-  const t = title.replace(/\s*\(.*?\)\s*/g, " ").trim();
+  const main = artist.split(/\s+(?:and|&|featuring|feat\.?|with|x|duet)\s+|,\s*/i)[0].replace(/^the\s+/i, "");
+  const t = title.replace(/\s*\(.*?\)\s*/g, " ").replace(/\s+-\s+.*$/, "").trim();
+  // any distinctive artist word counts ("Hall & Oates" for "Daryl Hall John Oates", "Steve Miller" for "The Steve Miller Band")
+  const aw = norm(artist).trim().split(" ").filter((w) => w.length > 3 && !/^(band|with|duet|from|featuring|cocktail|orchestra)$/.test(w));
+  const byArtist = (v) => has(v.t, main) || has(v.ch, main) || has(v.ch.replace(/vevo$/i, ""), main.replace(/\s+/g, "")) || aw.some((w) => has(v.t + " " + v.ch, w));
   return { kind: "song", music: true, q: `${main} ${t} official video`,
-    ok: (v) => has(v.t, t) && (has(v.t, main) || has(v.ch, main) || has(v.ch.replace(/vevo$/i, ""), main.replace(/\s+/g, ""))) && !/\blive\b/i.test(v.t),
-    rank: (v) => (/\bofficial\b/i.test(v.t) ? 2 : 0) + (/vevo|official|records/i.test(v.ch) || has(v.ch, main) ? 1 : 0) };
+    ok: (v) => has(v.t, t) && byArtist(v) && !/\blive (at|in|on|from)\b|\(live\)|- live\b/i.test(v.t),
+    rank: (v) => (/\bofficial\b/i.test(v.t) ? 2 : 0) + (/vevo|official|records/i.test(v.ch) || has(v.ch, main) ? 1 : 0) + (has(v.t, main) ? 1 : 0) };
 }
 // Generic words (offices, countries, the most-filmed leaders) never count toward a news match on their own.
 const GENERIC = new Set(("president prime minister government united states state american soviet union ussr british britain kingdom " +
@@ -182,6 +186,26 @@ for (const e of todo) {
   const k = p ? p.kind : "override"; count[k] = (count[k] || 0) + 1;
   rep.push(`${k.padEnd(6)} ${e.id}\n       ${e.title}\n    -> ${pick.id}  ${pick.t}${pick.ch ? "  [" + pick.ch + "]" : ""}`);
 }
+// cards with a video but no picture show the video's thumbnail, kept as a local file in images/yt/
+let thumbs = 0;
+for (const e of cards) {
+  const v = (e.media || []).find((m) => m.type === "youtube");
+  if (!v || e.image || e.rollup) continue;
+  const rel = `images/yt/${v.id}.jpg`, abs = path.join(ROOT, rel);
+  if (!fs.existsSync(abs)) {
+    if (OFFLINE) continue;
+    try {
+      const r = await fetch(`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`); fetches++;
+      if (!r.ok) continue;
+      fs.writeFileSync(abs, Buffer.from(await r.arrayBuffer()));
+      await sleep(100);
+    } catch { continue; }
+  }
+  e.image = rel; v.poster = rel; thumbs++;
+  e.imageCredit = { page: `https://www.youtube.com/watch?v=${v.id}`, site: "YouTube", src: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg` };
+  e.prov = { ...(e.prov || {}), image: "youtube-thumbnail" };
+}
+console.log(`  pictures from video thumbnails: ${thumbs}`);
 saveCaches();
 fs.writeFileSync(file, "[\n" + cards.map((o) => JSON.stringify(o)).join(",\n") + "\n]\n");
 const total = Object.values(count).reduce((a, b) => a + b, 0);
