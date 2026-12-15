@@ -125,3 +125,5 @@ Lyric videos, covers, reactions, Shorts and videos that cannot be embedded are n
 cached in `data/raw/youtube/`, and every pick is listed in `reports/videos.txt` for review. To fix a pick, put
 `{"<card id>": "<video id>"}` (or `null` to remove it) in `tools/timeline/video-overrides.json` and rerun with `--offline`.
 Births and roll-up cards get no video.
+Cards with a video but no picture use the video's thumbnail (`images/yt/`); `tools/timeline/picture-overrides.json` sets a
+card's picture by hand.

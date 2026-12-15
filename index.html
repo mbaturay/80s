@@ -123,12 +123,30 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
 #vplay span.pl::after{content:"";position:absolute;left:54%;top:50%;transform:translate(-50%,-50%);border-style:solid;border-width:calc(14*var(--px)) 0 calc(14*var(--px)) calc(24*var(--px));border-color:transparent transparent transparent #fff}
 #vfs{position:absolute;left:calc(10*var(--px));bottom:calc(10*var(--px));z-index:2;width:calc(44*var(--px));height:calc(44*var(--px));padding:calc(9*var(--px));border:0;border-radius:calc(8*var(--px));background:rgba(0,0,0,.6);cursor:pointer}
 #vfs svg{display:block;width:100%;height:100%}#vfs:hover{background:var(--pink,#e0457b)}
+/* full screen: the video fills the screen above a strip with its own timeline (the strip exists only there) */
+#vbar{display:none}
+#vid:fullscreen{display:flex;flex-direction:column;width:100vw;height:100vh;aspect-ratio:auto;border-radius:0;background:#000}
+#vid:fullscreen iframe{position:static;flex:1;min-height:0}
+#vid:fullscreen #vbar{display:flex;align-items:center;gap:14px;height:56px;padding:0 18px;background:#0a0b1a;color:#f4f4ec;font:26px/1 var(--vt)}
+#vid:-webkit-full-screen{display:flex;flex-direction:column;width:100vw;height:100vh;aspect-ratio:auto;border-radius:0;background:#000}
+#vid:-webkit-full-screen iframe{position:static;flex:1;min-height:0}
+#vid:-webkit-full-screen #vbar{display:flex;align-items:center;gap:14px;height:56px;padding:0 18px;background:#0a0b1a;color:#f4f4ec;font:26px/1 var(--vt)}
+#vid:fullscreen #vfs{display:none}#vid:-webkit-full-screen #vfs{display:none}
+#vbar button{flex:none;min-width:44px;height:44px;padding:0 10px;border:0;border-radius:6px;background:transparent;color:inherit;font:inherit;text-transform:uppercase;cursor:pointer}
+#vbar button:hover{background:#1c2bd8}
+#vbar svg{display:block;width:22px;height:22px;margin:auto}
+#vbar output{flex:none;min-width:3.2em;text-align:center}
+#vseek{flex:1;min-width:0;height:44px;margin:0;appearance:none;-webkit-appearance:none;background:transparent;cursor:pointer}
+#vseek::-webkit-slider-runnable-track{height:8px;background:linear-gradient(to right,#ff4b3e var(--p,0%),#4a4d75 var(--p,0%))}
+#vseek::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:24px;margin-top:-8px;border:0;border-radius:2px;background:#f4f4ec}
+#vseek::-moz-range-track{height:8px;background:linear-gradient(to right,#ff4b3e var(--p,0%),#4a4d75 var(--p,0%))}
+#vseek::-moz-range-thumb{width:14px;height:24px;border:0;border-radius:2px;background:#f4f4ec}
 #vplay:hover span.pl{background:var(--pink,#e0457b)}
 #screen{display:flex;flex-direction:column;gap:calc(8*var(--px))}#screen[hidden]{display:none}
 #vid{border-radius:calc(14*var(--px))}
 #vplay span{font-size:calc(17*var(--px));padding:calc(12*var(--px)) calc(20*var(--px))}
 #vtitle{margin:0;font:700 calc(13*var(--px))/1.35 var(--type);color:var(--ink-mute)}
-#vtabs{display:flex;flex-wrap:wrap;gap:calc(8*var(--px))}
+#vtabs{display:flex;flex-wrap:wrap;gap:calc(8*var(--px))}#vtabs[hidden]{display:none}
 #vtabs button{min-height:calc(40*var(--px));padding:calc(6*var(--px)) calc(12*var(--px));border:calc(2*var(--px)) solid var(--ink);border-radius:calc(6*var(--px));background:transparent;color:var(--ink);font:700 calc(13*var(--px))/1.2 var(--type);text-align:left;cursor:pointer}
 #vtabs button[aria-selected=true]{background:var(--ink);color:var(--label)}
 .nav{display:flex;gap:calc(10*var(--px));margin-top:auto}
@@ -172,7 +190,7 @@ h1{margin:0;font:calc(30*var(--px))/1 var(--vt);color:var(--osd)}
  </div>
 </div>
 <div id="about" hidden role="dialog" aria-labelledby="aboutH">
- <div class="ttl"><h1 id="aboutH">1980s time tunnel</h1> <span class="ver">rewind v5.10</span></div>
+ <div class="ttl"><h1 id="aboutH">1980s time tunnel</h1> <span class="ver">rewind v5.11</span></div>
  <p id="count"></p>
  <p class="how">Scroll or drag to travel through the decade, or press Play. Click a card to open its story. Arrow keys step from event to event; Esc closes. Under the magnifier, pick a category to see only that one, pick more to add them, and All to see everything again.</p>
  <button class="btn" id="aboutX">Close</button>
@@ -629,6 +647,7 @@ const EMBED=!document.documentElement.hasAttribute("data-noembed");
 /* events with YouTube media show the video inside the article, under the story; several videos get tabs.
    The poster is the video's own thumbnail (m.poster when shipped as a file, else YouTube's). */
 function showMedia(e){
+ ytStop();
  const vs=(e.media||[]).filter(m=>m.type==="youtube"&&/^[\w-]{11}$/.test(m.id||""));
  $("vid").innerHTML="";$("screen").hidden=!vs.length;
  const tabs=$("vtabs");tabs.innerHTML="";tabs.hidden=vs.length<2;
@@ -642,12 +661,7 @@ function pickMedia(e,vs,i){
  let b;
  if(EMBED){
   b=document.createElement("button");b.type="button";b.innerHTML=`<span class="pl" aria-hidden="true"></span>`;
-  b.onclick=()=>{playing=false;syncPlay();box.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&controls=0&rel=0&iv_load_policy=3&playsinline=1&disablekb=1&cc_load_policy=0" title="${esc(v.title||e.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
-   // YouTube's own full-screen button lives in the control bar we hide, so the page adds one
-   const fs=document.createElement("button");fs.type="button";fs.id="vfs";fs.setAttribute("aria-label","Full screen");fs.title="Full screen";
-   fs.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6" fill="none" stroke="#fff" stroke-width="2.5"/></svg>`;
-   fs.onclick=()=>{const f=box.querySelector("iframe");if(!f)return;(f.requestFullscreen||f.webkitRequestFullscreen||(()=>{})).call(f)};
-   box.appendChild(fs)};
+  b.onclick=()=>{playing=false;syncPlay();playVideo(box,v.id,v.title||e.title)};
  }else{
   b=document.createElement("a");b.href="https://www.youtube.com/watch?v="+v.id;b.target="_blank";b.rel="noopener";
   b.innerHTML=`<span class="pl" aria-hidden="true"></span>`;
@@ -657,8 +671,50 @@ function pickMedia(e,vs,i){
  if(v.sprite){const S=v.sprite,c=S.i%S.cols,r=Math.floor(S.i/S.cols);b.style.backgroundSize=`${S.cols*100}% ${S.rows*100}%`;b.style.backgroundPosition=`${c/(S.cols-1)*100}% ${r/(S.rows-1)*100}%`}b.setAttribute("aria-label",`${verb}: ${v.title||e.title}`);
  box.appendChild(b);
 }
+/* the player is driven over YouTube's iframe message API: that is what keeps subtitles off and runs the full-screen timeline.
+   cc_load_policy is left out on purpose: YouTube can read its mere presence as "captions on". */
+const YT="https://www.youtube-nocookie.com",mmss=t=>{t=Math.max(0,Math.floor(t||0));const h=Math.floor(t/3600),m=Math.floor(t/60)%60,s=String(t%60).padStart(2,"0");return h?`${h}:${String(m).padStart(2,"0")}:${s}`:`${m}:${s}`};
+let ytStop=()=>{},ytKey=()=>{};
+function playVideo(box,id,title){
+ ytStop();
+ const org=/^https?:/.test(location.origin)?"&origin="+encodeURIComponent(location.origin):"";
+ box.innerHTML=`<iframe src="${YT}/embed/${id}?autoplay=1&controls=0&rel=0&iv_load_policy=3&playsinline=1&disablekb=1&enablejsapi=1${org}" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+  <button type="button" id="vfs" aria-label="Full screen" title="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6" fill="none" stroke="#fff" stroke-width="2.5"/></svg></button>
+  <div id="vbar"><button type="button" id="vpp" aria-label="Pause"></button><output id="vcur">0:00</output><input id="vseek" type="range" min="0" max="1" step="any" value="0" aria-label="Position in the video"><output id="vdur">0:00</output><button type="button" id="vexit">Exit</button></div>`;
+ const f=box.querySelector("iframe"),sk=$("vseek"),pp=$("vpp");
+ let dur=0,cur=0,state=-1,drag=false,hold=0,heard=false,tries=0;
+ const post=o=>{try{f.contentWindow.postMessage(JSON.stringify({...o,id,channel:"widget"}),YT)}catch(_){}};
+ const cmd=(func,...args)=>post({event:"command",func,args});
+ const noCC=()=>{cmd("unloadModule","captions");cmd("setOption","captions","track",{})};
+ const paint=()=>{const t=drag?+sk.value:cur;if(!drag)sk.value=cur;sk.style.setProperty("--p",(dur?t/dur*100:0)+"%");$("vcur").textContent=mmss(t);sk.setAttribute("aria-valuetext",`${mmss(t)} of ${mmss(dur)}`)};
+ const icon=()=>{const on=state===1||state===3;pp.setAttribute("aria-label",on?"Pause":"Play");pp.innerHTML=`<svg viewBox="0 0 22 22" aria-hidden="true"><path fill="currentColor" d="${on?"M4 2h5v18H4zM13 2h5v18h-5z":"M4 1l16 10L4 21z"}"/></svg>`};
+ const onMsg=ev=>{
+  if(ev.source!==f.contentWindow||ev.origin!==YT)return;
+  let d;try{d=typeof ev.data==="string"?JSON.parse(ev.data):ev.data}catch(_){return}
+  if(!d)return;heard=true;
+  if(d.event==="onApiChange")noCC(); // the captions module has just loaded
+  const i=d.info;if(!i||typeof i!=="object")return;
+  if(typeof i.duration==="number"&&i.duration>0&&i.duration!==dur){dur=i.duration;sk.max=dur;$("vdur").textContent=mmss(dur)}
+  if(typeof i.playerState==="number"&&i.playerState!==state){state=i.playerState;icon();if(state===1)noCC()}
+  if(typeof i.currentTime==="number"&&performance.now()>hold)cur=i.currentTime;
+  paint();
+ };
+ addEventListener("message",onMsg);
+ // the player answers only after it has been told someone is listening, and it may not be ready on the first try
+ const hello=setInterval(()=>{if(heard||++tries>60){clearInterval(hello);if(heard)cmd("addEventListener","onApiChange");return}post({event:"listening"})},250);
+ ytStop=()=>{removeEventListener("message",onMsg);clearInterval(hello);ytStop=()=>{}};
+ sk.oninput=()=>{drag=true;paint()};
+ const seekTo=t=>{cur=Math.max(0,Math.min(dur,t));drag=false;hold=performance.now()+700;cmd("seekTo",cur,true);paint()};
+ sk.onchange=()=>seekTo(+sk.value);
+ ytKey=e=>{const a=e.key==="ArrowRight"?5:e.key==="ArrowLeft"?-5:0;if(a){e.preventDefault();seekTo(cur+a)}else if(e.key===" "&&!e.target.matches("button")){e.preventDefault();pp.click()}};
+ pp.onclick=()=>cmd(state===1||state===3?"pauseVideo":"playVideo");
+ $("vexit").onclick=()=>(document.exitFullscreen||document.webkitExitFullscreen).call(document);
+ // the box goes full screen, not the iframe, so the timeline strip can come along
+ $("vfs").onclick=()=>{const go=box.requestFullscreen||box.webkitRequestFullscreen;if(go)Promise.resolve(go.call(box)).catch(()=>{})};
+ icon();
+}
 function tapeNo(){if(!sel)return;const vis=EV.filter(shown);$("idx").textContent=`Tape ${vis.indexOf(sel)+1} of ${vis.length}`}
-function closeP(){$("vid").innerHTML="";$("panel").classList.remove("open");document.body.classList.remove("po");sel=null;try{history.replaceState(null,"",location.pathname+location.search)}catch(_){}}
+function closeP(){ytStop();$("vid").innerHTML="";$("panel").classList.remove("open");document.body.classList.remove("po");sel=null;try{history.replaceState(null,"",location.pathname+location.search)}catch(_){}}
 function step(dir){const vis=EV.filter(shown);if(!vis.length)return;let i=sel?vis.indexOf(sel):-1;
  if(i<0){i=dir>0?vis.findIndex(e=>e.day>day+31):vis.findLastIndex(e=>e.day<day+29);if(i<0)i=dir>0?vis.length-1:0}else i=Math.max(0,Math.min(vis.length-1,i+dir));
  open(vis[i])}
@@ -733,6 +789,7 @@ function bind(){
  gl.addEventListener("pointerleave",()=>{ptr.set(9,9);sway.tx=sway.ty=0});
  addEventListener("wheel",e=>{if(e.target.closest(".side,#res"))return;e.preventDefault();target=clampD(stepZ(target,e.deltaY*(e.deltaMode?16:1)*.07))},{passive:false});
  addEventListener("keydown",e=>{
+  if(document.fullscreenElement||document.webkitFullscreenElement){ytKey(e);return} // keys drive the video, not the tunnel
   if(e.target.matches("input"))return;
   const k=e.key;
   if(k===" "&&!e.target.matches("button")){e.preventDefault();playing=!playing;syncPlay()}

@@ -212,7 +212,8 @@ function parseCsv(text) {
 async function loadBillboard() {
   const csv = await cached("billboard/hot-100-current.csv",
     "https://raw.githubusercontent.com/utdata/rwd-billboard-data/main/data-out/hot-100-current.csv");
-  const tops = parseCsv(csv).filter((r) => r.current_week === "1").sort((a, b) => a.chart_week.localeCompare(b.chart_week));
+  const NAMES = { "Daryl Hall John Oates": "Daryl Hall & John Oates" }; // the dataset drops this "&"
+  const tops = parseCsv(csv).filter((r) => r.current_week === "1").map((r) => ({ ...r, performer: NAMES[r.performer] || r.performer })).sort((a, b) => a.chart_week.localeCompare(b.chart_week));
   const perWeek = new Set(tops.map((r) => r.chart_week));
   if (perWeek.size !== tops.length) throw new Error("Billboard: more than one #1 in a chart week");
   // A run is consecutive chart weeks at #1 by the same song. A song that returns to #1 later starts a new run.

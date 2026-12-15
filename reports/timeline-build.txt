@@ -1,4 +1,4 @@
-Timeline build, years 1980-1990 (offline)
+Timeline build, years 1980-1990
 
 Read per source:
   slashyear        2801  {"event":2476,"death":226,"birth":99}

@@ -186,6 +186,9 @@ for (const e of todo) {
   const k = p ? p.kind : "override"; count[k] = (count[k] || 0) + 1;
   rep.push(`${k.padEnd(6)} ${e.id}\n       ${e.title}\n    -> ${pick.id}  ${pick.t}${pick.ch ? "  [" + pick.ch + "]" : ""}`);
 }
+// hand-picked pictures: { "<card id>": { image, imageCredit } }
+const PICS = JSON.parse(fs.readFileSync(path.join(ROOT, "tools/timeline/picture-overrides.json"), "utf8"));
+for (const e of cards) if (PICS[e.id]) Object.assign(e, PICS[e.id], { prov: { ...(e.prov || {}), image: "hand-picked" } });
 // cards with a video but no picture show the video's thumbnail, kept as a local file in images/yt/
 let thumbs = 0;
 for (const e of cards) {

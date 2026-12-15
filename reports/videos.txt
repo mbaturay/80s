@@ -1,6 +1,6 @@
-Videos: 2976 cards had none, searched 2592 event, 212 song, 4 film, 88 death, 1 tv, 1 game
-  added 1139: 845 event, 212 song, 4 film, 76 death, 1 tv, 1 game  (273 fetches)
-  cards with a video now: 2202 of 4279
+Videos: 2976 cards had none, searched 2592 event, 208 song, 4 film, 88 death, 1 tv, 1 game
+  added 1140: 846 event, 208 song, 4 film, 76 death, 1 tv, 1 game, 4 override  (61 fetches)
+  cards with a video now: 2203 of 4279
 
 event  1980-01-01-1980-azores-islands-earthquake
        1980 Azores Islands earthquake
@@ -390,7 +390,7 @@ event  1981-04-11-a-massive-riot-in-brixton
        A massive riot in Brixton
     -> 60v9HmG9anw  April 11, 1981 Brixton riots leave more than 300 people injured  [This Day In History]
 song   1981-04-11-no-1-kiss-on-my-list-daryl-hall-john-oates
-       No. 1: "Kiss On My List", Daryl Hall John Oates
+       No. 1: "Kiss On My List", Daryl Hall & John Oates
     -> lsHld-iArOc  Daryl Hall & John Oates - Kiss On My List (Official Video)  [Daryl Hall & John Oates]
 death  1981-04-12-joe-louis-dies
        Joe Louis dies
@@ -524,6 +524,9 @@ death  1981-09-01-albert-speer-dies
 event  1981-09-05-the-first-women-arrive-at-what-becomes-greenham-common
        The first women arrive at what becomes Greenham Common…
     -> _rEKxS7rYe4  Greenham Common - Interviews with Peace Women (1981) | BFI Replay  [BFI]
+event  1981-09-07-permodalan-nasional-berhad-leads-a-dawn-raid-on-the
+       Permodalan Nasional Berhad leads a "Dawn Raid" on the…
+    -> -6JRzn3WSVU  The Dawn Raid 1981: Saat Bursa Saham London Dipermalukan Malaysia🇲🇾  [petanomics]
 event  1981-09-15-the-senate-judiciary-committee-unanimously-approves-sandra
        The Senate Judiciary Committee unanimously approves Sandra…
     -> -GmMxbMTS5o  July 7, 1981: President Reagan nominates Sandra Day O'Connor to the Supreme Court  [ABC News]
@@ -597,7 +600,7 @@ event  1981-11-03-3-november-former-prime-minister-bulent-ecevit-receives
        3 November – Former prime minister Bülent Ecevit receives…
     -> -c58g1T8QF4  🏛️ The 1981 Crisis: Bülent Ecevit Sentenced to Four Months in Prison  [X Time Epoch]
 song   1981-11-07-no-1-private-eyes-daryl-hall-john-oates
-       No. 1: "Private Eyes", Daryl Hall John Oates
+       No. 1: "Private Eyes", Daryl Hall & John Oates
     -> JsntlJZ9h1U  Daryl Hall & John Oates - Private Eyes (Official HD Video)  [Daryl Hall & John Oates]
 event  1981-11-11-antigua-and-barbuda-joins-the-united-nations
        Antigua and Barbuda joins the United Nations
@@ -660,7 +663,7 @@ event  1982-01-28-us-army-general-james-l-dozier-is-rescued-by-italian
        US Army General James L. Dozier is rescued by Italian…
     -> jdN8kSoLhg4  The Kidnapping of U.S. Army General James Dozier (February 1, 1982)  [Quentin Melson]
 song   1982-01-30-no-1-i-can-t-go-for-that-no-can-do-daryl-hall-john-oates
-       No. 1: "I Can't Go For That (No Can Do)", Daryl Hall John Oates
+       No. 1: "I Can't Go For That (No Can Do)", Daryl Hall & John Oates
     -> ccenFp_3kq8  Daryl Hall & John Oates - I Can't Go For That (No Can Do) (Official Video)  [Daryl Hall & John Oates]
 event  1982-02-02-the-government-of-syria-attacks-the-town-of-hama
        The government of Syria attacks the town of Hama
@@ -978,7 +981,7 @@ event  1982-12-12-sentry-armored-car-heist
        Sentry armored car heist
     -> QC7hBdVeZrw  Sentry Armored Car Heist (1982)  [American History 101]
 song   1982-12-18-no-1-maneater-daryl-hall-john-oates
-       No. 1: "Maneater", Daryl Hall John Oates
+       No. 1: "Maneater", Daryl Hall & John Oates
     -> yRYFKcMa_Ek  Daryl Hall & John Oates - Maneater (Official Video)  [Daryl Hall & John Oates]
 event  1982-12-22-a-national-referendum-was-held
        A national referendum was held
@@ -1439,9 +1442,9 @@ event  1984-09-16-edgar-reitz-s-film-series-heimat-begins-release-in-germany
 event  1984-09-17-brian-mulroney-is-sworn-in-as-prime-minister-of-canada
        Brian Mulroney is sworn in as Prime Minister of Canada
     -> K6dGTM1121s  Le 4 septembre 1984, Brian Mulroney devient premier ministre du Canada  [Radio-Canada Archives]
-song   1984-09-22-no-1-missing-you-john-waite
+override 1984-09-22-no-1-missing-you-john-waite
        No. 1: "Missing You", John Waite
-    -> S-yN8XeOA9Q  Missing You by John Waite & Alison Krauss (Official Video)  [Rounder Records]
+    -> k9e157Ner90  John Waite - Missing You
 event  1984-09-26-the-united-kingdom-and-china-agree-to-a-transfer-of
        The United Kingdom and China agree to a transfer of…
     -> on_Z3Ifyyhs  Britain Signs Hong Kong Handover Agreement - 1984  | Today in History | 19 Dec 16  [AP Archive]
@@ -1479,7 +1482,7 @@ event  1984-12-02-bob-hawke-s-labor-government-is-re-elected-with-a-reduced
        Bob Hawke's Labor government is re-elected with a reduced…
     -> ntwRSoTqiAA  Prime Minister Bob Hawke and Opposition Leader Andrew Peacock voting in the 1984 federal election  [TheScrubby]
 song   1984-12-08-no-1-out-of-touch-daryl-hall-john-oates
-       No. 1: "Out Of Touch", Daryl Hall John Oates
+       No. 1: "Out Of Touch", Daryl Hall & John Oates
     -> D00M2KZH1J0  Daryl Hall & John Oates - Out Of Touch (Official HD Video)  [Daryl Hall & John Oates]
 event  1984-12-20-disappearance-of-jonelle-matthews-from-greeley
        Disappearance of Jonelle Matthews from Greeley
@@ -2168,9 +2171,9 @@ death  1986-11-08-vyacheslav-molotov-dies
 event  1986-11-17-the-flight-crew-of-japan-airlines-flight-1628-are-involved
        The flight crew of Japan Airlines Flight 1628 are involved…
     -> _10zDNP8cIM  Japan Airlines 1628 UFO Encounter, 1986  [Think Anomalous]
-song   1986-11-22-no-1-human-the-human-league
+override 1986-11-22-no-1-human-the-human-league
        No. 1: "Human", The Human League
-    -> uPudE8nDog0  The Human League - Don't You Want Me (Official Music Video)  [The Human League]
+    -> s1ysoohV_zA  The Human League - Human
 song   1986-11-29-no-1-you-give-love-a-bad-name-bon-jovi
        No. 1: "You Give Love A Bad Name", Bon Jovi
     -> XDg6dwDqdGI  Bon Jovi - You Give Love A Bad Name (official music video) - Upscaled to 4K UHD  [Rock Preservation Society]
@@ -2408,9 +2411,9 @@ event  1987-07-29-prime-minister-of-india-rajiv-gandhi-and-president-of-sri
 event  1987-07-31-docklands-light-railway-in-london
        Docklands Light Railway in London
     -> XAJLESlKJ5c  Docklands Light Railway | new ticketing system | East London | DLR | 1987  [Thames News]
-song   1987-08-01-no-1-shakedown-from-beverly-hills-cop-ii-bob-seger
+override 1987-08-01-no-1-shakedown-from-beverly-hills-cop-ii-bob-seger
        No. 1: "Shakedown (From "Beverly Hills Cop II")", Bob Seger
-    -> qUZ2EI4seBs  BOB SEGER - SHAKEDOWN | BEVERLY HILLS COP 2 (OFFICIAL MUSIC VIDEO) ft. TIFFANY STRATTON  [WWE KID 2200]
+    -> B8hL12fVHbA  Bob Seger - Shakedown (From "Beverly Hills Cop II")
 event  1987-08-04-the-world-commission-on-environment-and-development
        The World Commission on Environment and Development
     -> Cedre4xsUI8  Our Common Future (1987)  [EveryBodyShook]
@@ -3005,9 +3008,9 @@ event  1989-02-19-flying-tiger-line-flight-066-crashes-into-a-hill-near
 event  1989-02-24-iran-places-a-3-000-000-bounty-on-the-head-of-the-satanic
        Iran places a $3,000,000 bounty on the head of The Satanic…
     -> bchuQDVU2RQ  Salman Rushdie & 'The Satanic Verses' : Whose Freedom? Whose Speech? (1989) - The Fifth Estate  [the fifth estate]
-song   1989-03-04-no-1-lost-in-your-eyes-debbie-gibson
+override 1989-03-04-no-1-lost-in-your-eyes-debbie-gibson
        No. 1: "Lost In Your Eyes", Debbie Gibson
-    -> Vay7cp1RkZ8  Debbie Gibson & Joey McIntyre - Lost In Your Eyes, The Duet (Official Music Video)  [Debbie Gibson]
+    -> 8Ms3mJFkSeg  Debbie Gibson - Lost In Your Eyes (Official Music Video)
 event  1989-03-04-purley-rail-crash
        Purley rail crash
     -> hobDr2V2qtY  Purley station rail crash 1989 l Thames News  [Thames News]
